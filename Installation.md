@@ -131,6 +131,6 @@ Required libs & dependencies:
 
 Optional libs & dependencies:
 
-* **psutil**  If psutil (version >= 3.0; pip install -U psutil) installed, the memory cost of `get_organelle_from_reads.py` will be logged. 
+* **psutil**  If psutil (version >= 3.0; pip install -U psutil) was installed, the memory cost of `get_organelle_from_reads.py` will be logged. 
 * **matplotlib**  used for plot the evaluation with `evaluate_assembly_using_mapping.py` and `round_statistics.py`.
 * **<a href='http://rrwick.github.io/Bandage/'>Bandage</a >** is a fantastic tool to view the assembly graph (`*.fastg`/`*.gfa`). If you have Bandage correctly configured and add the binary folder of Bandage (which is `Bandage.app/Contents/MacOS` for MacOS) to the $PATH, get_organelle_from_*.py would automatically generate the a png formatted image of the assembly graph. 
