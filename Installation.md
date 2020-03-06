@@ -21,10 +21,14 @@ To get a specific version of GetOrganelle, such as `1.6.4`:
 Execute following curl commands to download a stable version (see more versions [here](https://github.com/Kinggerm/GetOrganelle/releases)). You can also use [git](https://www.atlassian.com/git/tutorials/install-git) to download the entire GetOrganelle repository as explained latter in the [In situ configuration](#3-in-situ-configuration).
 
     # To dowload GetOrganelle using curl and decompress it. 
-    # Supposing your system is linux, otherwise change the 'linux' into 'macOS'; If you do not need the attached dependency, change 'linux' into 'light';
+    # Supposing your system is linux, otherwise change the 'linux' into 'macOS';
     # Supposing you download GetOrganelle to ~/Downloads
     cd ~/Downloads
     curl -L https://github.com/Kinggerm/GetOrganelle/releases/download/v1.6.2e/v1.6.2e-linux.tar.gz | tar zx
+    # If you want to install the binaries of dependencies (SPAdes, Bowtie2, Blast) for GetOrganelle
+    cd GetOrganelle
+    curl -L https://github.com/Kinggerm/GetOrganelleDep/releases/download/v1.6.0/v1.6.0-linux.tar.gz | tar zx 
+    cd ..
     
 install [pip](https://pip.pypa.io/en/stable/installing/) and then install downloaded GetOrganelle with pip.
 
@@ -34,6 +38,8 @@ install [pip](https://pip.pypa.io/en/stable/installing/) and then install downlo
     
     # install GetOrganelle; add the option "--user" after "install" to install for current user
     pip install ./GetOrganelle
+    # install optional libs
+    pip install psutil matplotlib
     
 Alternatively, if you have Python library setuptools installed (`sudo apt install -y python-setuptools` or `sudo yum install -y python-setuptools`), you can install GetOrganelle with `cd GetOrganelle && python setup.py install`. 
     
@@ -48,6 +54,9 @@ You could use curl as explained above, however [git](https://www.atlassian.com/g
     GetOrganellePATH=~/Applications/bin
     cd $GetOrganellePATH
     git clone git://github.com/Kinggerm/GetOrganelle
+    # If you want to download the binaries of dependencies (SPAdes, Bowtie2, Blast) for GetOrganelle
+    cd GetOrganelle
+    git clone git://github.com/Kinggerm/GetOrganelleDep
     
 use following commands to make GetOrganelle scripts executable; and make blast-databases and bowtie2 indices for default seeds.
     
@@ -70,7 +79,10 @@ add GetOrganelle and GetOrganelle/Utilities to the $PATH.
     
 At last, install python libraries numpy, scipy, and sympy using [pip](https://pip.pypa.io/en/stable/installing/). Alternatively you could install package/environment management systems such as [conda](https://conda.io/en/latest/), which already have those python packages installed. [Pyenv](https://github.com/pyenv/pyenv) is highly suggested to control python versions/environments.
     
+    # install required libs
     pip install numpy scipy sympy
+    # install optional libs
+    pip install psutil matplotlib
 
 ### Updating GetOrganelle
 
@@ -88,9 +100,16 @@ You are always recommended to use the latest GetOrganelle, although you could fi
         cd ~/Applications/bin/GetOrganelle
         git stash
         git pull
+        # update dependencies
+        cd GetOrganelleDep
+        git pull
+        cd ..
+        # initialize it again
         python setup.py --in-situ
 
 ### Requirement & Dependencies
+
+If you are [Using conda](#1-using-conda), conda will cover all the required & optional dependencies except for the Bandage. Otherwise, if you are [Using the setup.py](#2-using-the-setuppy) or using [In situ configuration](#3-in-situ-configuration), you can install (SPAdes, Bowtie2, BLAST+) by yourself (using `sudo apt install spades bowtie2 ncbi-blast+` for Ubuntu) or via GetOrganelleDep as mentioned above. During the installing process mentioned above, GetOrganelle would add those dependencies (SPAdes, Bowtie2, BLAST+) to the GetOrganelle-*.egg rather than to the $PATH, thereby not influence your previously installed version if you have one. For example, if you already installed SPAdes v3.6.2, after installing GetOrganelle with GetOrganelleDep, the spades version for your system would still be v3.6.2, while only GetOrganelle uses the [version in GetOrganelleDep](https://github.com/Kinggerm/GetOrganelleDep/blob/master/linux/SPAdes/share/spades/VERSION). 
 
 "" | ""
 ---------------- | ---------------- 
@@ -101,12 +120,17 @@ DEPENDENCIES | SPAdes, Bowtie2, BLAST+, perl (used by Bowtie2)
 optional PYTHON LIBS | matplotlib, psutil
 optional DEPENDENCIES | Bandage
 
-If you are [Using conda](#1-using-conda), conda will cover all the requirements except for the optional tool, Bandage.
+Required libs & dependencies:
 
-If you are [Using the setup.py](#2-using-the-setuppy) or using [In situ configuration](#3-in-situ-configuration), since v1.6*, GetOrganelle included binary files of all dependencies (SPAdes, Bowtie2, BLAST+) in its repository. Although making GetOrganelle use your own installed dependencies is not suggested for compatibility consideration, but you could still do this. For example, if SPAdes v3.6.2 is already available in the $PATH and you would like GetOrganelle to use the installed SPAdes v3.6.2, you could remove the SPAdes folder before executing `pip install ./GetOrganelle`. If all dependencies were previously installed (using `sudo apt install spades bowtie2 ncbi-blast+` for Ubuntu), you could download the [light version](https://github.com/Kinggerm/GetOrganelle/releases/download/v1.6.2e/v1.6.2e-light.tar.gz) upon installing GetOrganelle. 
+* **Bowtie2**  used for recruiting seed reads.
+* **SPAdes**  used for assembly.
+* **BLAST+**  used for labeling contig tags.
+* **numpy**  used for calculating contig multiplicity.
+* **scipy**  used for calculating contig multiplicity.
+* **sympy**  used for calculating contig multiplicity.
 
-Besides, no worries about interference from GetOrganelle's dependencies. Because during the installing process mentioned above, GetOrganelle would add those dependencies (SPAdes, Bowtie2, BLAST+) to the GetOrganelle-*.egg rather than to the $PATH, thereby not influence your own usage. For example, if you already installed SPAdes v3.6.2, after installing GetOrganelle, the spades version for your system would still be v3.6.2, while only GetOrganelle uses the [version in GetOrganelleDep](https://github.com/Kinggerm/GetOrganelle/blob/master/GetOrganelleDep/linux/SPAdes/share/spades/VERSION). 
+Optional libs & dependencies:
 
-If you installed python library psutil (version >= 3.0; pip install -U psutil), the memory cost of get_organelle_from_reads.py will be automatically logged. If you want to evaluate your results and plot the evaluation with `evaluate_assembly_using_mapping.py` and `round_statistics.py`, you have to further install python library matplotlib (pip install matplotlib).
-
-<a href='http://rrwick.github.io/Bandage/'>Bandage</a > is a fantastic tool to view the assembly graph (`*.fastg`/`*.gfa`). If you have Bandage correctly configured and add the binary folder of Bandage (which is `Bandage.app/Contents/MacOS` for MacOS) to the $PATH, get_organelle_from_*.py would automatically generate the a png formatted image of the assembly graph. 
+* **psutil**  If psutil (version >= 3.0; pip install -U psutil) installed, the memory cost of `get_organelle_from_reads.py` will be logged. 
+* **matplotlib**  used for plot the evaluation with `evaluate_assembly_using_mapping.py` and `round_statistics.py`.
+* **<a href='http://rrwick.github.io/Bandage/'>Bandage</a >** is a fantastic tool to view the assembly graph (`*.fastg`/`*.gfa`). If you have Bandage correctly configured and add the binary folder of Bandage (which is `Bandage.app/Contents/MacOS` for MacOS) to the $PATH, get_organelle_from_*.py would automatically generate the a png formatted image of the assembly graph. 
