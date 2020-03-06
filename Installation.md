@@ -25,10 +25,13 @@ Execute following curl commands to download a stable version (see more versions 
     # Supposing you download GetOrganelle to ~/Downloads
     cd ~/Downloads
     curl -L https://github.com/Kinggerm/GetOrganelle/releases/download/v1.6.2e/v1.6.2e-linux.tar.gz | tar zx
-    # If you want to install the binaries of dependencies (SPAdes, Bowtie2, Blast) for GetOrganelle
+    
+    # If you want to use the binaries of dependencies (SPAdes, Bowtie2, Blast) from GetOrganelleDep
     cd GetOrganelle
-    curl -L https://github.com/Kinggerm/GetOrganelleDep/releases/download/v1.6.0/v1.6.0-linux.tar.gz | tar zx 
+    curl -L https://github.com/Kinggerm/GetOrganelleDep/releases/download/v1.6.0/v1.6.0-linux.tar.gz | tar zx
     cd ..
+    # Otherwise if you want to install dependencies by yourself in Ubuntu linux
+    # apt install spades bowtie2 ncbi-blast+
     
 install [pip](https://pip.pypa.io/en/stable/installing/) and then install downloaded GetOrganelle with pip.
 
@@ -54,9 +57,13 @@ You could use curl as explained above, however [git](https://www.atlassian.com/g
     GetOrganellePATH=~/Applications/bin
     cd $GetOrganellePATH
     git clone git://github.com/Kinggerm/GetOrganelle
-    # If you want to download the binaries of dependencies (SPAdes, Bowtie2, Blast) for GetOrganelle
+    
+    # If you want to use the binaries of dependencies (SPAdes, Bowtie2, Blast) from GetOrganelleDep
     cd GetOrganelle
     git clone git://github.com/Kinggerm/GetOrganelleDep
+    cd ..
+    # Otherwise if you want to install dependencies by yourself in Ubuntu linux
+    # apt install spades bowtie2 ncbi-blast+
     
 use following commands to make GetOrganelle scripts executable; and make blast-databases and bowtie2 indices for default seeds.
     
@@ -72,10 +79,10 @@ add GetOrganelle and GetOrganelle/Utilities to the $PATH.
     source ~/.bashrc
     
     ## for MacOS
-    echo "PATH=$GetOrganellePATH/GetOrganelle:\$PATH" >> ~/.bash_profile
-    echo "PATH=$GetOrganellePATH/GetOrganelle/Utilities:\$PATH" >> ~/.bash_profile
-    echo "export PATH" >> ~/.bash_profile
-    source ~/.bash_profile
+    ## echo "PATH=$GetOrganellePATH/GetOrganelle:\$PATH" >> ~/.bash_profile
+    ## echo "PATH=$GetOrganellePATH/GetOrganelle/Utilities:\$PATH" >> ~/.bash_profile
+    ## echo "export PATH" >> ~/.bash_profile
+    ## source ~/.bash_profile
     
 At last, install python libraries numpy, scipy, and sympy using [pip](https://pip.pypa.io/en/stable/installing/). Alternatively you could install package/environment management systems such as [conda](https://conda.io/en/latest/), which already have those python packages installed. [Pyenv](https://github.com/pyenv/pyenv) is highly suggested to control python versions/environments.
     
@@ -109,7 +116,7 @@ You are always recommended to use the latest GetOrganelle, although you could fi
 
 ### Requirement & Dependencies
 
-If you are [Using conda](#1-using-conda), conda will cover all the required & optional dependencies except for the Bandage. Otherwise, if you are [Using the setup.py](#2-using-the-setuppy) or using [In situ configuration](#3-in-situ-configuration), you can install (SPAdes, Bowtie2, BLAST+) by yourself (using `sudo apt install spades bowtie2 ncbi-blast+` for Ubuntu) or via GetOrganelleDep as mentioned above. During the installing process mentioned above, GetOrganelle would add those dependencies (SPAdes, Bowtie2, BLAST+) to the GetOrganelle-*.egg rather than to the $PATH, thereby not influence your previously installed version if you have one. For example, if you already installed SPAdes v3.6.2, after installing GetOrganelle with GetOrganelleDep, the spades version for your system would still be v3.6.2, while only GetOrganelle uses the [version in GetOrganelleDep](https://github.com/Kinggerm/GetOrganelleDep/blob/master/linux/SPAdes/share/spades/VERSION). 
+If you are [Using conda](#1-using-conda), conda will cover all the required & optional dependencies except for the Bandage. Otherwise, if you are [Using the setup.py](#2-using-the-setuppy) or using [In situ configuration](#3-in-situ-configuration), you can install (SPAdes, Bowtie2, BLAST+) by yourself (using `apt install spades bowtie2 ncbi-blast+` for Ubuntu) or via GetOrganelleDep as mentioned above. During the installing process mentioned above, GetOrganelle would add those dependencies (SPAdes, Bowtie2, BLAST+) to the GetOrganelle-*.egg rather than to the $PATH, thereby not influence your previously installed version if you have one. For example, if you already installed SPAdes v3.6.2, after installing GetOrganelle with GetOrganelleDep, the spades version for your system would still be v3.6.2, while only GetOrganelle uses the [version in GetOrganelleDep](https://github.com/Kinggerm/GetOrganelleDep/blob/master/linux/SPAdes/share/spades/VERSION). 
 
 "" | ""
 ---------------- | ---------------- 
