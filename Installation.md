@@ -10,11 +10,11 @@ There are several generally 3 ways to install GetOrganelle:
 Install [Anaconda](https://docs.anaconda.com/anaconda/install/) or [Miniconda](https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/index.html). 
 To get the latest stable version of GetOrganelle, execute the following command:
 
-    conda -c bioconda -c biojj getorganelle
+    conda -c bioconda getorganelle
 
 To get a specific version of GetOrganelle, such as `1.6.4`:
 
-    conda -c bioconda -c biojj getorganelle=1.6.4
+    conda -c bioconda getorganelle=1.6.4
 
 ### 2. Using the setup.py
 
