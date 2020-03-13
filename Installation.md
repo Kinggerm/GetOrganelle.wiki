@@ -21,10 +21,10 @@ To get a specific version of GetOrganelle, such as `1.6.4`:
 Execute following curl commands to download a stable version (see more versions [here](https://github.com/Kinggerm/GetOrganelle/releases)). You can also use [git](https://www.atlassian.com/git/tutorials/install-git) to download the entire GetOrganelle repository as explained latter in the [In situ configuration](#3-in-situ-configuration).
 
     # To dowload GetOrganelle using curl and decompress it. 
-    # Supposing your system is linux, otherwise change the 'linux' into 'macOS';
     # Supposing you download GetOrganelle to ~/Downloads
     cd ~/Downloads
-    curl -L https://github.com/Kinggerm/GetOrganelle/releases/download/v1.6.2e/v1.6.2e-linux.tar.gz | tar zx
+    curl -L https://github.com/Kinggerm/GetOrganelle/archive/1.6.4.tar.gz | tar zx
+    mv GetOrganelle-1.6.4 GetOrganelle
     
     # If you want to use the binaries of dependencies (SPAdes, Bowtie2, Blast) from GetOrganelleDep
     cd GetOrganelle
@@ -97,7 +97,7 @@ You are always recommended to use the latest GetOrganelle, although you could fi
 
 1. If you follow the way of [Using conda](#1-using-conda), to update:
 
-        conda update -c biojj getorganelle
+        conda update -c bioconda getorganelle
 
 2. If you follow the way of [Using the setup.py](#2-using-the-setuppy), to update, just do the same thing as the installation process, except that you need to change the version number to the latest one.
 
