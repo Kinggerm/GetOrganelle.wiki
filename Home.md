@@ -1,1 +1,4 @@
-Welcome to the GetOrganelle wiki!
+
+[Installation](https://github.com/Kinggerm/GetOrganelle/wiki/Installation)
+
+[Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
