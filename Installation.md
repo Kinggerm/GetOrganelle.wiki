@@ -3,7 +3,7 @@
 There are several generally 3 ways to install GetOrganelle:
 1) [<b>Using conda</b>](#1-using-conda)
 2) [<b>Using the setup.py</b>](#2-using-the-setuppy)
-3) [<b>In situ configuration</b>](#3-in-situ-configuration): no more suggested for most users.
+3) [<b>In situ configuration</b>](#3-in-situ-configuration): for developers.
 
 ### 1. Using conda
 
@@ -18,7 +18,7 @@ To get a specific version of GetOrganelle, such as `1.6.4`:
 
 ### 2. Using the setup.py
 
-Execute following curl commands to download a stable version (see more versions [here](https://github.com/Kinggerm/GetOrganelle/releases)). You can also use [git](https://www.atlassian.com/git/tutorials/install-git) to download the entire GetOrganelle repository as explained latter in the [In situ configuration](#3-in-situ-configuration).
+Execute following curl commands to download a stable version (see more versions [here](https://github.com/Kinggerm/GetOrganelle/releases)). You can also use [git](https://www.atlassian.com/git/tutorials/install-git) to download the entire GetOrganelle repository as explained later in the [In situ configuration](#3-in-situ-configuration).
 
     # To dowload GetOrganelle using curl and decompress it. 
     # Supposing you download GetOrganelle to ~/Downloads
@@ -35,7 +35,7 @@ Execute following curl commands to download a stable version (see more versions 
     
 install [pip](https://pip.pypa.io/en/stable/installing/) and then install downloaded GetOrganelle with pip.
 
-    # install pip, NOT neccessary if pip was already available
+    # install pip, NOT necessary if pip was already available
     curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
     python get-pip.py
     
@@ -50,7 +50,7 @@ For some fresh linux systems, after above commands you still cannot execute `get
     
 ### 3. In situ configuration
 
-You could use curl as explained above, however [git](https://www.atlassian.com/git/tutorials/install-git) would be more suggested for update and version control.
+You could use curl as explained above, however, [git](https://www.atlassian.com/git/tutorials/install-git) would be more suggested for update and version control.
 
     # Supposing you are going to install it at ~/Applications/bin
     mkdir ~/Applications && mkdir ~/Applications/bin  # create directories if not existed
@@ -65,10 +65,10 @@ You could use curl as explained above, however [git](https://www.atlassian.com/g
     # Otherwise if you want to install dependencies by yourself in Ubuntu linux
     # apt install spades bowtie2 ncbi-blast+
     
-use following commands to make GetOrganelle scripts executable; and make blast-databases and bowtie2 indices for default seeds.
+use following commands to make GetOrganelle scripts executable
     
-    cd GetOrganelle
-    python setup.py --in-situ
+    chmod +x GetOrganelle/get_organelle*py
+    chmod +x GetOrganelle/Utilities/*py
 
 add GetOrganelle and GetOrganelle/Utilities to the $PATH.
     
