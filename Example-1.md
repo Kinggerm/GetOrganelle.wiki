@@ -137,7 +137,7 @@ Explanations are added to highlighted items where you can put your mouse upon to
 
 Here's a brief summary of generated files in generating time order:
 
-File/Directory name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | Illustration | disk space |
+| <div style="width:1000px"> File/Directory name &nbsp; </div> | <div style="width:1000px">Illustration</div> | disk space |
 --------------------------------------------------------------------------------------------|----------------------------------------------------------|----------- |
 get_org.log.txt | the log file | 8.0K
 seed | subfolder of seed reads and parameter estimation temp files | 38M
