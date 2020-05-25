@@ -1,5 +1,3 @@
-* [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1)
+* [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1) - Using a one-minute mini-dataset to get started with GetOrganelle.
 
-  * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---quickstart)
-  * [Running](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---running-log)
-  * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---output-files)
+* [Example 2]
