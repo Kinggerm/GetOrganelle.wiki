@@ -131,7 +131,7 @@ then do the plastome assembly:
 > Total cost 50.65 s<br>
 > Thank you!
 
-## Output
+## Output files
 
 Example 2 generated the sample files/folders in the first level directory as in [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1), see [Example 1 - Output files](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---output-files) for a detailed illustration of output files.
 
