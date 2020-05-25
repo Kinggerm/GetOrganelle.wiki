@@ -40,8 +40,8 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > Find updates in `https://github.com/Kinggerm/GetOrganelle` and see README.md for more information.
 > 
 > Python 3.6.10 |Anaconda, Inc.| (default, Mar 25 2020, 23:51:54)  [GCC 7.3.0]<br>
-> PYTHON LIBS: numpy 1.18.1; sympy 1.5.1; scipy 1.4.1; psutil 5.7.0<br>
-> DEPENDENCIES: Bowtie2 2.3.5.1; SPAdes 3.12.0; Blast 2.9.0; Bandage 0.8.1<br>
+> PYTHON LIBS: <a href=#, title="required">numpy</a> 1.18.1; <a href=#, title="required">sympy</a> 1.5.1; <a href=#, title="required">scipy</a> 1.4.1; <a href=#, title="optional">psutil 5.7.0</a><br>
+> DEPENDENCIES: <a href=#, title="required">Bowtie2</a> 2.3.5.1; <a href=#, title="required">SPAdes</a> 3.12.0; <a href=#, title="required">Blast</a> 2.9.0; <a href=#, title="optional">Bandage</a> 0.8.1<br>
 > WORKING DIR: /home/data1<br>
 > /root/.pyenv/versions/miniconda3-4.3.30/bin/get_organelle_from_reads.py -1 Arabidopsis_simulated.1.fq.gz -2 Arabidopsis_simulated.2.fq.gz -t 1 -o Arabidopsis_simulated.plastome -F embplant_pt -R 10<br>
 >
