@@ -15,7 +15,7 @@
   * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#running-log)
   * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#output-files)
 
-* [Example 2](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2) - the same testing dataset with user seed.
+* [Example 2](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2) - the same testing dataset with a user-defined seed.
 
   * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#quickstart)
   * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#running-log)
