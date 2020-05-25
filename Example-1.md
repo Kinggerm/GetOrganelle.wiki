@@ -138,7 +138,7 @@ Explanations are added to highlighted items where you can put your mouse upon to
 Here's a brief summary of generated files in generating time order:
 
 File/Directory name | Illustration | disk space |
---------------------|--------------|----------- |
+--------------------------------------------------------------------------------------------|----------------------------------------------------------|----------- |
 get_org.log.txt | the log file | 8.0K
 seed | subfolder of seed reads and parameter estimation temp files | 38M
 filtered_1_paired.fq | target organelle associated reads - paired forward | 7.0M
