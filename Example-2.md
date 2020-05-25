@@ -136,23 +136,6 @@ then do the plastome assembly:
 Example 2 generated the sample files/folders in the first level directory as in [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1), see [Example 1 - Output files](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---output-files) for a more detailed illustration of output files.
 
 
-| File/Directory name &nbsp;                                               | Illustration                                                |
-|--------------------------------------------------------------------------|-------------------------------------------------------------|
-| get_org.log.txt                                                          | the log file                                                |
-| seed                                                                     | subfolder of seed reads and parameter estimation temp files |
-| filtered_1_paired.fq                                                     | target organelle associated reads - paired forward          |
-| filtered_1_unpaired.fq                                                   | target organelle associated reads - unpaired forward        |
-| filtered_2_paired.fq                                                     | target organelle associated reads - paired reverse          |
-| filtered_2_unpaired.fq                                                   | target organelle associated reads - unpaired reverse        |
-| filtered_spades                                                          | subfolder of SPAdes assemblies                              |
-| filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg | the original assembly graph file produced by SPAdes | 260K
-| filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg | target associated assembly graph file produced by slim_graph.py | 256K
-| filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage">csv</a> | a concomitant cognominal TAB-formatted file recording the contig label table | 8.0K
-| embplant_pt.K115.complete.graph1.1.path_sequence.fasta                   | complete genome sequence - isomer 1                         |
-| embplant_pt.K115.complete.graph1.2.path_sequence.fasta                   | complete genome sequence - isomer 2                         |
-| embplant_pt.K115.complete.graph1.selected_graph.gfa                      | GFA format organelle genome assembly graph                  |
-| embplant_pt.K115.complete.graph1.selected_graph.png                      | Bandage-visualized organelle genome assembly graph          |
-
 Let's compare the result of these two runs:
 
     diff Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.1.path_sequence.fasta Arabidopsis_simulated.plastome-user.seed/embplant_pt.K115.complete.graph1.1.path_sequence.fasta
