@@ -50,7 +50,7 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > /root/.pyenv/versions/miniconda3-4.3.30/bin/get_organelle_from_reads.py -1 Arabidopsis_simulated.1.fq.gz -2 Arabidopsis_simulated.2.fq.gz -t 1 -o Arabidopsis_simulated.plastome -F embplant_pt -R 10<br>
 >
 > 2020-05-24 20:36:30,994 - INFO: Pre-reading fastq ...<br>
-> 2020-05-24 20:36:30,994 - INFO: <a href=#, title="Roughly estimate how many raw reads could meet the a final organelle result with the coverage set by '--reduce-reads-for-coverage'. A rapid mapping and assembly based on a small piece of data (Tasting) will apply if raw reads seems to be big (not in this case)">Estimating reads to use ...</a> (to use all reads, set '<a href=#, title="Infinite - no coverage limit for output organelle genome. No matter how many reads are given (and allowed by '--max-reads'), use them all">--reduce-reads-for-coverage inf</a>')<br>
+> 2020-05-24 20:36:30,994 - INFO: <a href=#, title="The first rough estimation (Tasting) on how many raw reads could help ensure an expected organelle coverage (set by '--reduce-reads-for-coverage'). Only partial data will be used if there were too many raw reads. This dataset is too small and remain unchanged.">Estimating reads to use ...</a> (to use all reads, set '<a href=#, title="Infinite - no coverage limit for output organelle genome. If '--reduce-reads-for-coverage inf' used, no matter how many reads are given (and allowed by '--max-reads'), use them all">--reduce-reads-for-coverage inf</a>')<br>
 > 2020-05-24 20:36:31,748 - INFO: Estimating reads to use finished.<br>
 > 2020-05-24 20:36:31,748 - INFO: Unzipping reads file: Arabidopsis_simulated.1.fq.gz (8796915 bytes)<br>
 > 2020-05-24 20:36:31,926 - INFO: Unzipping reads file: Arabidopsis_simulated.2.fq.gz (9067061 bytes)<br>
@@ -60,7 +60,7 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > 2020-05-24 20:36:32,276 - INFO: Mean error rate = 0.0019<br>
 > 2020-05-24 20:36:32,277 - INFO: Counting read lengths ...<br>
 > 2020-05-24 20:36:32,485 - INFO: <a href=#, title="post trimming value, not the raw read length">Mean = 150.0 bp, maximum = 150 bp</a>.<br>
-> 2020-05-24 20:36:32,485 - INFO: Reads used = 91563+91563<br>
+> 2020-05-24 20:36:32,485 - INFO: Reads used = <a href=#, title="Number of reads used for downstream analysis. There will be a second estimation in the 'Checking seed reads and parameters' step. There will be a note if number of reads is further reduced.">91563+91563</a><br>
 > 2020-05-24 20:36:32,485 - INFO: Pre-reading fastq finished.<br>
 >
 > 2020-05-24 20:36:32,485 - INFO: Making seed reads ...<br>
@@ -76,43 +76,43 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > 2020-05-24 20:36:41,856 - INFO:   you could adjust the value(s) of '-w'/'-R' for another new run.<br>
 > 2020-05-24 20:36:44,801 - INFO: Pre-assembling mapped reads ...<br>
 > 2020-05-24 20:36:50,128 - INFO: Pre-assembling mapped reads finished.<br>
-> 2020-05-24 20:36:50,128 - INFO: Estimated embplant_pt-hitting base-coverage = 38.07<br>
+> 2020-05-24 20:36:50,128 - INFO: <a href=#, title="This value is important for estimation of word size(s) and number of reads to be used in the extending+assembly process. In this case, due to the base-coverage (38.07) is estimated to be lower than the expectation (500, the value following '--reduce-reads-for-coverage'), the program kept the number of reads unchanged (no extra notice). ">Estimated embplant_pt-hitting base-coverage = 38.07</a><br>
 > 2020-05-24 20:36:50,128 - INFO: Estimated word size(s): 86<br>
 > 2020-05-24 20:36:50,128 - INFO: Setting '-w 86'<br>
 > 2020-05-24 20:36:50,129 - INFO: Setting '--max-extending-len inf'<br>
 > 2020-05-24 20:36:50,200 - INFO: Checking seed reads and parameters finished.<br>
 >
 > 2020-05-24 20:36:50,200 - INFO: Making read index ...<br>
-> 2020-05-24 20:36:51,337 - INFO: Mem 0.284 G, 178623 candidates in all 183126 reads<br>
+> 2020-05-24 20:36:51,337 - INFO: Mem 0.284 G, <a href=#, title="unique reads for extending used for speeding up extending step, while the filtered reads used for assembly will keep duplicated reads.">178623</a> candidates in all <a href=#, title="=number_of_reads=91563+91563">183126 reads</a><br>
 > 2020-05-24 20:36:51,338 - INFO: Pre-grouping reads ...<br>
 > 2020-05-24 20:36:51,338 - INFO: Setting '--pre-w 86'<br>
-> 2020-05-24 20:36:51,352 - INFO: Mem 0.284 G, 4074/4074 used/duplicated<br>
+> 2020-05-24 20:36:51,352 - INFO: <a href=#, title="Current memory usage. If python lib psutil was installed, get_organelle_from_read.py will record every memory usage peak.">Mem</a> 0.284 G, 4074/4074 used/duplicated<br>
 > 2020-05-24 20:36:51,673 - INFO: Mem 0.284 G, 427 groups made.<br>
 > 2020-05-24 20:36:51,683 - INFO: Making read index finished.<br>
 >
 > 2020-05-24 20:36:51,683 - INFO: Extending ...<br>
 > 2020-05-24 20:36:51,683 - INFO: Adding initial words ...<br>
 > 2020-05-24 20:36:53,534 - INFO: AW 1199618<br>
-> 2020-05-24 20:36:55,607 - INFO: Round 1: 178623/178623 AI 40466 AW 1215886 Mem 0.391<br>
+> 2020-05-24 20:36:55,607 - INFO: Round 1: 178623/178623 <a href=#, title="Current accepted number of unique reads">AI 40466</a> <a href=#, title="Current accepted number of words. This number highly correlates the memory usage and primary assembly size before slimming. Ideally it should be similar to organelle genome size, however, due to the sequencing error and sequence similarity among nuclear and organelle chromosomes, it's usually hundreds to thousands larger. Use '--max-n-words' to set the limit but risk incomplete target genome. ">AW 1215886</a> <a href=#, title="Current memory usage. If python lib psutil was installed, get_organelle_from_read.py will record every memory usage peak.">Mem 0.391</a><br>
 > 2020-05-24 20:36:56,650 - INFO: Round 2: 178623/178623 AI 40485 AW 1216028 Mem 0.391<br>
 > 2020-05-24 20:36:57,698 - INFO: Round 3: 178623/178623 AI 40485 AW 1216028 Mem 0.391<br>
-> 2020-05-24 20:36:57,698 - INFO: No more reads found and terminated ...<br>
+> 2020-05-24 20:36:57,698 - INFO: <a href=#, title="There are 5 terminating criteria: 1) no more target reads found, 2) meet the round limit set by '-R', 3) meet the number of words limit set by '--max-n-words', 4) meet the extending length set by '--max-extending-len', 5) one-time keyboard interupt (ctrl+c). All those criteria (including keyboard interupt) will only stop extending process but not the whole run.">No more reads found and terminated ...</a><br>
 > 2020-05-24 20:36:58,111 - INFO: Extending finished.<br>
 >
 > 2020-05-24 20:36:58,119 - INFO: Separating filtered fastq file ... <br>
 > 2020-05-24 20:36:58,237 - INFO: Setting '-k 21,55,85,115'<br>
 > 2020-05-24 20:36:58,237 - INFO: Assembling using SPAdes ...<br>
-> 2020-05-24 20:36:58,245 - INFO: spades.py -t 1  -1 Arabidopsis_simulated.plastome/filtered_1_paired.fq -2 Arabidopsis_simulated.plastome/filtered_2_paired.fq --s1 Arabidopsis_simulated.plastome/filtered_1_unpaired.fq --s2 Arabidopsis_simulated.plastome/filtered_2_unpaired.fq -k 21,55,85,115 -o Arabidopsis_simulated.plastome/filtered_spades<br>
+> 2020-05-24 20:36:58,245 - INFO: <a href=#, title="the command used for assembly">spades.py -t 1  -1 Arabidopsis_simulated.plastome/filtered_1_paired.fq -2 Arabidopsis_simulated.plastome/filtered_2_paired.fq --s1 Arabidopsis_simulated.plastome/filtered_1_unpaired.fq --s2 Arabidopsis_simulated.plastome/filtered_2_unpaired.fq -k 21,55,85,115 -o Arabidopsis_simulated.plastome/filtered_spades</a><br>
 > 2020-05-24 20:37:21,710 - INFO: Insert size = 499.355, deviation = 9.90921, left quantile = 487, right quantile = 512<br>
 > 2020-05-24 20:37:21,710 - INFO: Assembling finished.<br>
 >
 > 2020-05-24 20:37:22,807 - INFO: Slimming Arabidopsis_simulated.plastome/filtered_spades/K115/assembly_graph.fastg finished!<br>
 > 2020-05-24 20:37:23,859 - INFO: Slimming Arabidopsis_simulated.plastome/filtered_spades/K85/assembly_graph.fastg finished!<br>
 > 2020-05-24 20:37:24,883 - INFO: Slimming Arabidopsis_simulated.plastome/filtered_spades/K55/assembly_graph.fastg finished!<br>
-> 2020-05-24 20:37:24,883 - INFO: Slimming assembly graphs finished.<br>
+> 2020-05-24 20:37:24,883 - INFO: <a href=#, title="K21 was skipped for the resulting graph will be too repetitive for most organelle genome. But a k-mer gradient (such as the default '-k 21,55,85,115') is still highly recommended because SPAdes combines the assemblies from multiple k-mers.">Slimming assembly graphs finished.</a><br>
 >
 > 2020-05-24 20:37:24,883 - INFO: Extracting embplant_pt from the assemblies ...<br>
-> 2020-05-24 20:37:24,884 - INFO: Disentangling Arabidopsis_simulated.plastome/filtered_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg as a circular genome ... <br>
+> 2020-05-24 20:37:24,884 - INFO: Disentangling Arabidopsis_simulated.plastome/filtered_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg</a> as a circular genome ... <br>
 > 2020-05-24 20:37:25,168 - INFO: Vertex_3128 #copy = 1<br>
 > 2020-05-24 20:37:25,169 - INFO: Vertex_3158 #copy = 2<br>
 > 2020-05-24 20:37:25,169 - INFO: Vertex_3160 #copy = 1<br>
@@ -120,14 +120,14 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > 2020-05-24 20:37:25,169 - INFO: Average embplant_pt base-coverage = 42.4<br>
 > 2020-05-24 20:37:25,169 - INFO: Writing output ...<br>
 > 2020-05-24 20:37:25,216 - WARNING: More than one circular genome structure produced ...<br>
-> 2020-05-24 20:37:25,217 - WARNING: Please check the final result to confirm whether they are simply flip-flop configurations!<br>
+> 2020-05-24 20:37:25,217 - WARNING: Please check the final result to confirm whether they are simply <a href=#, title="In this case: yes. Both the two paths are usable and equivalent. Please refer to JF Walker et al. 2015. Sources of inversion variation in the small single copy (SSC) region of chloroplast genomes">flip-flop configurations</a>!<br>
 > 2020-05-24 20:37:25,853 - INFO: Detecting large repeats (>1000 bp) in PATH1 with IRs detected, Total:LSC:SSC:Repeat(bp) = 154478:84170:17780:26264<br>
 > 2020-05-24 20:37:25,853 - INFO: Writing PATH1 of complete embplant_pt to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.1.path_sequence.fasta<br>
 > 2020-05-24 20:37:25,855 - INFO: Writing PATH2 of complete embplant_pt to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.2.path_sequence.fasta<br>
 > 2020-05-24 20:37:25,855 - INFO: Writing GRAPH to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.gfa<br>
 > 2020-05-24 20:37:26,025 - INFO: Writing GRAPH image to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png<br>
 > 2020-05-24 20:37:26,026 - INFO: Result status of embplant_pt: circular genome<br>
-> 2020-05-24 20:37:26,045 - INFO: Please check the produced assembly image or manually visualize Arabidopsis_simulated.plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using Bandage to confirm the final result.<br>
+> 2020-05-24 20:37:26,045 - INFO: Please check the produced assembly image or manually visualize Arabidopsis_simulated.plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using <a href=#, title="Tips for Bandage visualization: \n1) The coverage is kmer-coverage not base-coverage. \n2) The contig size contains overlap, so the real single copy region is actually shorter than the single-copy contig in the graph. 3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage</a> to confirm the final result.<br>
 > 2020-05-24 20:37:26,045 - INFO: Writing output finished.<br>
 > 2020-05-24 20:37:26,046 - INFO: Extracting embplant_pt from the assemblies finished.<br>
 >
