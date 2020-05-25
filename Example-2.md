@@ -1,5 +1,7 @@
 Finished the first [example](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1), let's try a little different run with a user-defined seed. We use the same dataset to assemble the _Arabidopsis thaliana_ chloroplast genome.
 
+## Quickstart
+
 Let's download the reads using `wget` (skip this step if you already have it for [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1)):
 
     wget https://github.com/Kinggerm/GetOrganelleComparison/raw/master/test/data1/Arabidopsis_simulated.1.fq.gz
@@ -21,3 +23,7 @@ then do the plastome assembly:
     # -F	embplant_pt				Target organelle genome type(s)
     # -R	10					Maximum extension rounds
     # -s	Phaseolus_vulgaris_plastome.fasta	User defined initial seed file
+
+## Running log
+
+## Output
