@@ -5,7 +5,7 @@
 * [2. Using the setup.py](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#2-using-the-setuppy)
 * [3. In situ configuration](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#3-in-situ-configuration) - for developers
 * [Updating GetOrganelle](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#updating-getorganelle)
-* [Requirement & Dependencies](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#requirement--dependencies)
+* [Dependencies](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#requirement--dependencies)
 
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
