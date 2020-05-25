@@ -147,7 +147,7 @@ filtered_2_paired.fq | target organelle associated reads - paired reverse| 7.0M
 filtered_2_unpaired.fq | target organelle associated reads - unpaired reverse| 20K
 filtered_spades | subfolder of SPAdes assemblies | 9.7M
 filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg | the original assembly graph file produced by SPAdes | 260K
-filtered_K115.assembly_graph.fastg.<a href=#, title="keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;in the chloroplast genome assembly case, keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg | target associated assembly graph file produced by slim_graph.py | 256K
+filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg | target associated assembly graph file produced by slim_graph.py | 256K
 filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="with the extension '.csv' to be in conformity with Bandage">csv</a> | a concomitant cognominal TAB-formatted file recording the contig label table | 8.0K
 embplant_pt.K115.complete.graph1.1.path_sequence.fasta | complete genome sequence - isomer 1 | 152K 
 embplant_pt.K115.complete.graph1.2.path_sequence.fasta | complete genome sequence - isomer 2 | 152K 
