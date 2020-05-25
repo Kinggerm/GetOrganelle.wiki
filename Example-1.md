@@ -137,7 +137,7 @@ Explanations are added to highlighted items where you can put your mouse upon to
 
 Here's a brief summary of generated files in generating time order:
 
-File/Directory name | Illustration | disk space |
+File/Directory name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | Illustration | disk space |
 --------------------------------------------------------------------------------------------|----------------------------------------------------------|----------- |
 get_org.log.txt | the log file | 8.0K
 seed | subfolder of seed reads and parameter estimation temp files | 38M
@@ -153,7 +153,7 @@ embplant_pt.K115.complete.graph1.1.path_sequence.fasta | complete genome sequenc
 embplant_pt.K115.complete.graph1.2.path_sequence.fasta | complete genome sequence - isomer 2 | 152K 
 embplant_pt.K115.complete.graph1.selected_graph.gfa | GFA format organelle genome assembly graph | 128K
 embplant_pt.K115.complete.graph1.selected_graph.png | Bandage-visualized organelle genome assembly graph | 116K
-
+|<img width=800/>|<img width=800/>|<img width=100/>|
 
 
 
