@@ -11,7 +11,7 @@ To take a glimpse of how GetOrganelle works and what the output files look like,
  CPU time | ~60 sec
 
 
-### Quickstart
+### Example 1 - Quickstart
 
 Let's download the reads using `wget`:
 
@@ -30,7 +30,7 @@ then do the plastome assembly:
     # -F	embplant_pt			Target organelle genome type(s)
     # -R	10				Maximum extension rounds
 
-### Running
+### Example 1 - Running
 
 After entering the command following the [Quickstart](#Quickstart), there's nothing else you need to do before it finishes, or crashes abnormally. You don't need (and not recommended) to redirect the screen loggings to a new file using `>`, because `get_organelle_from_reads.py` automatically records them to the output directory, in this case, [Arabidopsis_simulated.plastome/get_org.log.txt](https://github.com/Kinggerm/GetOrganelleComparison/blob/master/test/data1/Arabidopsis_simulated.plastome/get_org.log.txt). 
 
@@ -135,7 +135,7 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > Total cost 55.57 s<br>
 > Thank you!
 
-### Illustration of the output files
+### Example 1 - Illustration of the output files
 
     ls Arabidopsis_simulated.plastome
     
