@@ -10,7 +10,7 @@
 
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
-* [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/examples-1)
+* [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1)
 
   * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---quickstart)
   * [Running](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---running-log)
