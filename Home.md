@@ -1,7 +1,7 @@
 
-## [Installation](https://github.com/Kinggerm/GetOrganelle/wiki/Installation)
+[Installation](https://github.com/Kinggerm/GetOrganelle/wiki/Installation)
 
-## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
+[Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
 <details>
 <summary><b>Example 1</b></summary>
