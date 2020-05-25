@@ -132,3 +132,16 @@ then do the plastome assembly:
 > Thank you!
 
 ## Output
+
+Example 2 generated the sample files/folders in the first level directory as in [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1), see [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1) for a detailed illustration of output files.
+
+Let's compare the result of these two runs:
+
+    diff Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.1.path_sequence.fasta Arabidopsis_simulated.plastome-user.seed/embplant_pt.K115.complete.graph1.1.path_sequence.fasta
+
+> 1c1<br>
+> \< \>3160-,3158-,3128-,3158+(circular)<br>
+> ---<br>
+> \> \>2938-,2936-,2910-,2936+(circular)<br>
+
+They generated the same sequence with different head names.
