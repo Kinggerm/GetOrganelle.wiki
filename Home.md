@@ -9,8 +9,8 @@
 
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
-* [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1) - a one-minute testing dataset.
+* [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1) - a one-minute testing dataset.
 
-  * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---quickstart)
-  * [Running](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---running)
-  * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---output-files)
+  * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---quickstart)
+  * [Running](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---running)
+  * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---output-files)
