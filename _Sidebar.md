@@ -12,12 +12,12 @@
 
 * [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1)
 
-  * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---quickstart)
-  * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---running-log)
-  * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#example-1---output-files)
+  * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#quickstart)
+  * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#running-log)
+  * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#output-files)
 
 * [Example 2](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2)
 
-  * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#example-2---quickstart)
-  * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#example-2---running-log)
-  * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#example-2---output-files)
+  * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#quickstart)
+  * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#running-log)
+  * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#output-files)
