@@ -102,7 +102,7 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > 2020-05-24 20:36:58,119 - INFO: Separating filtered fastq file ... <br>
 > 2020-05-24 20:36:58,237 - INFO: Setting '-k 21,55,85,115'<br>
 > 2020-05-24 20:36:58,237 - INFO: Assembling using SPAdes ...<br>
-> 2020-05-24 20:36:58,245 - INFO: <a href=#, title="the command used for assembly">spades.py -t 1  -1 Arabidopsis_simulated.plastome/filtered_1_paired.fq -2 Arabidopsis_simulated.plastome/filtered_2_paired.fq --s1 Arabidopsis_simulated.plastome/filtered_1_unpaired.fq --s2 Arabidopsis_simulated.plastome/filtered_2_unpaired.fq -k 21,55,85,115 -o Arabidopsis_simulated.plastome/filtered_spades</a><br>
+> 2020-05-24 20:36:58,245 - INFO: spades.py -t 1  -1 Arabidopsis_simulated.plastome/filtered_1_paired.fq -2 Arabidopsis_simulated.plastome/filtered_2_paired.fq --s1 Arabidopsis_simulated.plastome/filtered_1_unpaired.fq --s2 Arabidopsis_simulated.plastome/filtered_2_unpaired.fq -k 21,55,85,115 -o Arabidopsis_simulated.plastome/filtered_spades<br>
 > 2020-05-24 20:37:21,710 - INFO: Insert size = 499.355, deviation = 9.90921, left quantile = 487, right quantile = 512<br>
 > 2020-05-24 20:37:21,710 - INFO: Assembling finished.<br>
 >
