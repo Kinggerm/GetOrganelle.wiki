@@ -7,7 +7,7 @@ To take a glimpse of how GetOrganelle works and what the output files look like,
  CPU time | ~60 sec
 
 
-### Example 1 - Quickstart
+## Example 1 - Quickstart
 
 Let's download the reads using `wget`:
 
@@ -26,13 +26,13 @@ then do the plastome assembly:
     # -F	embplant_pt			Target organelle genome type(s)
     # -R	10				Maximum extension rounds
 
-### Example 1 - Running log
+## Example 1 - Running log
 
-After entering the command following the [Quickstart](#Quickstart), there's nothing else you need to do before it finishes, or crashes abnormally. You don't need (and not recommended) to redirect the screen loggings to a new file using `>`, because `get_organelle_from_reads.py` automatically records them to the output directory, in this case, [Arabidopsis_simulated.plastome/get_org.log.txt](https://github.com/Kinggerm/GetOrganelleComparison/blob/master/test/data1/Arabidopsis_simulated.plastome/get_org.log.txt). 
+After entering the command following the [Quickstart](#Quickstart), there's nothing else you need to do before it finishes, or crashes abnormally.
 
-Now, you are expected to see the screen information as follows. Here, explanations are added to many items where you can put your mouse upon to see.
+Now, you are expected to see the screen information as follows. You don't need (and not recommended) to redirect the screen loggings to a new file using `>`, because `get_organelle_from_reads.py` automatically records them to the output directory, in this case, [Arabidopsis_simulated.plastome/get_org.log.txt](https://github.com/Kinggerm/GetOrganelleComparison/blob/master/test/data1/Arabidopsis_simulated.plastome/get_org.log.txt). Let's print the log file by:
 
-
+    cat Arabidopsis_simulated.plastome/get_org.log.txt 
 > 
 > GetOrganelle <a href=#, title="the version">v1.7.0-beta3</a>
 > 
@@ -122,7 +122,7 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > 2020-05-24 20:37:25,855 - INFO: Writing PATH2 of complete embplant_pt to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.2.path_sequence.fasta<br>
 > 2020-05-24 20:37:25,855 - INFO: Writing GRAPH to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.gfa<br>
 > 2020-05-24 20:37:26,025 - INFO: Writing GRAPH image to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png<br>
-> 2020-05-24 20:37:26,026 - INFO: Result status of embplant_pt: circular genome<br>
+> 2020-05-24 20:37:26,026 - INFO: <a href=#, title="Successful result">Result status of embplant_pt: circular genome</a><br>
 > 2020-05-24 20:37:26,045 - INFO: Please check the produced assembly image or manually visualize Arabidopsis_simulated.plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains overlap, so the real single copy region is actually shorter than the single-copy contig in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage</a> to confirm the final result.<br>
 > 2020-05-24 20:37:26,045 - INFO: Writing output finished.<br>
 > 2020-05-24 20:37:26,046 - INFO: Extracting embplant_pt from the assemblies finished.<br>
@@ -131,8 +131,33 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > Total cost 55.57 s<br>
 > Thank you!
 
-### Example 1 - Illustration of the output files
+Explanations are added to highlighted items where you can put your mouse upon to see.
 
-    ls Arabidopsis_simulated.plastome
+## Example 1 - Illustration of the output files
+
+Here's a brief summary of generated files in generating time order:
+
+File/Directory name | Illustration | disk space |
+--------------------|--------------|----------- |
+get_org.log.txt | the log file | 8.0K
+seed | subfolder of seed reads and parameter estimation temp files | 38M
+filtered_1_paired.fq | target organelle associated reads - paired forward | 7.0M
+filtered_1_unpaired.fq | target organelle associated reads - unpaired forward| 28K
+filtered_2_paired.fq | target organelle associated reads - paired reverse| 7.0M
+filtered_2_unpaired.fq | target organelle associated reads - unpaired reverse| 20K
+filtered_spades | subfolder of SPAdes assemblies | 9.7M
+filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg | the original assembly graph file produced by SPAdes | 260K
+filtered_K115.assembly_graph.fastg.<a href=#, title="keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;in the chloroplast genome assembly case, keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg | target associated assembly graph file produced by slim_graph.py | 256K
+filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="with the extension '.csv' to be in conformity with Bandage">csv</a> | a concomitant cognominal TAB-formatted file recording the contig label table | 8.0K
+embplant_pt.K115.complete.graph1.1.path_sequence.fasta | complete genome sequence - isomer 1 | 152K 
+embplant_pt.K115.complete.graph1.2.path_sequence.fasta | complete genome sequence - isomer 2 | 152K 
+embplant_pt.K115.complete.graph1.selected_graph.gfa | GFA format organelle genome assembly graph | 128K
+embplant_pt.K115.complete.graph1.selected_graph.png | Bandage-visualized organelle genome assembly graph | 116K
+
+
+
+
+
+
     
     
