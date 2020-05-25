@@ -1,4 +1,4 @@
-Finished the first [example](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1), let's try a little different run with a user-defined seed. We use the same dataset to assemble the _Arabidopsis thaliana_ chloroplast genome.
+Finished the [first example](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1), let's try a little different run with a user-defined seed. We use the same dataset to assemble the _Arabidopsis thaliana_ chloroplast genome.
 
 ## Quickstart
 
