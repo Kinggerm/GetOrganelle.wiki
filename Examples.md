@@ -30,7 +30,7 @@ then do the plastome assembly:
     # -F	embplant_pt			Target organelle genome type(s)
     # -R	10				Maximum extension rounds
 
-### Example 1 - Running
+### Example 1 - Running log
 
 After entering the command following the [Quickstart](#Quickstart), there's nothing else you need to do before it finishes, or crashes abnormally. You don't need (and not recommended) to redirect the screen loggings to a new file using `>`, because `get_organelle_from_reads.py` automatically records them to the output directory, in this case, [Arabidopsis_simulated.plastome/get_org.log.txt](https://github.com/Kinggerm/GetOrganelleComparison/blob/master/test/data1/Arabidopsis_simulated.plastome/get_org.log.txt). 
 
