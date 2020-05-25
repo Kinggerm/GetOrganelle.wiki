@@ -1,13 +1,16 @@
 
-[Installation](https://github.com/Kinggerm/GetOrganelle/wiki/Installation)
+## [Installation](https://github.com/Kinggerm/GetOrganelle/wiki/Installation)
 
-[Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
+* [1. Use conda](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#1-using-conda) - recommended, one-command to install GetOrganelle and all required dependencies.
+* [2. Using the setup.py](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#2-using-the-setuppy)
+* [3. In situ configuration](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#3-in-situ-configuration) - for developers
+* [Updating GetOrganelle](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#updating-getorganelle)
+* [Requirement & Dependencies](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#requirement--dependencies)
 
-<details>
-<summary><b>Example 1</b></summary>
+## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
+
+* [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/examples-1)
 
   * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---quickstart)
   * [Running](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---running)
   * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---output-files)
-
-</details>
