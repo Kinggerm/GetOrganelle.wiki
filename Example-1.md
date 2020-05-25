@@ -7,7 +7,7 @@ To take a glimpse of how GetOrganelle works and what the output files look like,
  CPU time | ~60 sec
 
 
-## Example 1 - Quickstart
+## Quickstart
 
 Let's download the reads using `wget`:
 
@@ -27,7 +27,7 @@ then do the plastome assembly:
     # -R	10				Maximum extension rounds
 
 
-## Example 1 - Running log
+## Running log
 
 After entering the command following the [Quickstart](#Quickstart), there's nothing else you need to do before it finishes, or crashes abnormally.
 
@@ -135,7 +135,7 @@ Now, you are expected to see the screen information as follows. You don't need (
 Explanations are added to highlighted items where you can put your mouse upon to see.
 
 
-## Example 1 - Output files
+## Output files
 
 
 Here's a brief summary of generated files in generating time order:
