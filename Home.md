@@ -9,7 +9,7 @@
 
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
-* [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/examples-1)
+* [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1) - a one-minute testing dataset.
 
   * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---quickstart)
   * [Running](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---running)
