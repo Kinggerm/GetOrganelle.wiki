@@ -4,6 +4,11 @@
 
 # [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
-## [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1)
+<details>
+<summary><b>Example 1</b></summary>
 
-### [Quickstart]
+  1. [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---quickstart)
+  2. [Running](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---running)
+  3. [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Examples#example-1---output-files)
+
+</details>
