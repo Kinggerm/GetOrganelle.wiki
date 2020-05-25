@@ -135,7 +135,7 @@ Now, you are expected to see the screen information as follows. You don't need (
 Explanations are added to highlighted items where you can put your mouse upon to see.
 
 
-## Example 1 - Illustration of the output files
+## Example 1 - Output files
 
 
 Here's a brief summary of generated files in generating time order:
