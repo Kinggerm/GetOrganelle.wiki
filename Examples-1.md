@@ -1,5 +1,3 @@
-## Example 1 
-
 To take a glimpse of how GetOrganelle works and what the output files look like, in this part, we will use GetOrganelle to assemble the _Arabidopsis thaliana_ chloroplast genome from [a simulated mini-dataset](https://github.com/Kinggerm/GetOrganelleComparison/tree/master/test/data1).
 
  Computational Resource | Requirements
