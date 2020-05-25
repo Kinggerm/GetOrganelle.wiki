@@ -36,10 +36,10 @@ Now, you are expected to see the screen information as follows. Here, explanatio
 > 
 > GetOrganelle <a href=#, title="the version">v1.7.0-beta3</a>
 > 
-> <a href=#, title="description of this script">get_organelle_from_reads.py assembles organelle genomes from genome skimming data.<br>
-> Find updates in `https://github.com/Kinggerm/GetOrganelle` and see README.md for more information.</a>
+> get_organelle_from_reads.py assembles organelle genomes from genome skimming data.<br>
+> Find updates in `https://github.com/Kinggerm/GetOrganelle` and see README.md for more information.
 > 
-> <a href=#, title="python environment">Python 3.6.10 |Anaconda, Inc.| (default, Mar 25 2020, 23:51:54)  [GCC 7.3.0]</a><br>
+> Python 3.6.10 |Anaconda, Inc.| (default, Mar 25 2020, 23:51:54)  [GCC 7.3.0]<br>
 > PYTHON LIBS: numpy 1.18.1; sympy 1.5.1; scipy 1.4.1; psutil 5.7.0<br>
 > DEPENDENCIES: Bowtie2 2.3.5.1; SPAdes 3.12.0; Blast 2.9.0; Bandage 0.8.1<br>
 > WORKING DIR: /home/data1<br>
