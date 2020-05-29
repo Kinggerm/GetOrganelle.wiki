@@ -56,11 +56,11 @@ You could use curl as explained above, however, [git](https://www.atlassian.com/
     mkdir ~/Applications && mkdir ~/Applications/bin  # create directories if not existed
     GetOrganellePATH=~/Applications/bin
     cd $GetOrganellePATH
-    git clone git://github.com/Kinggerm/GetOrganelle
+    git clone git://github.com/Kinggerm/GetOrganelle --depth=1
     
     # If you want to use the binaries of dependencies (SPAdes, Bowtie2, Blast) from GetOrganelleDep
     cd GetOrganelle
-    git clone git://github.com/Kinggerm/GetOrganelleDep
+    git clone git://github.com/Kinggerm/GetOrganelleDep --depth=1
     cd ..
     # Otherwise if you want to install dependencies by yourself in Ubuntu linux
     # apt install spades bowtie2 ncbi-blast+
