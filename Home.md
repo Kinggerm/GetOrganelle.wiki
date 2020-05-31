@@ -9,7 +9,7 @@
 
 ## [Initialization](https://github.com/Kinggerm/GetOrganelle/wiki/Initialization)
 
-* [1. Initialization from Github](https://github.com/Kinggerm/GetOrganelleDB#initialization-from-github)
+* [1. Initialization from Github](https://github.com/Kinggerm/GetOrganelleDB#initialization-from-github) - recommended, one-command
 * [2. Initialization using local files](https://github.com/Kinggerm/GetOrganelleDB#initialization-from-local-files)
 
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
