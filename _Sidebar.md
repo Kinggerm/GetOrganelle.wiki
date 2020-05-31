@@ -8,6 +8,13 @@
 * [Updating GetOrganelle](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#updating-getorganelle)
 * [Dependencies](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#requirement--dependencies)
 
+
+## [Initialization](https://github.com/Kinggerm/GetOrganelle/wiki/Initialization)
+
+* [1. Use Github](https://github.com/Kinggerm/GetOrganelleDB#initialization-from-github)
+* [2. Use local files](https://github.com/Kinggerm/GetOrganelleDB#initialization-from-local-files)
+
+
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
 * [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1)
