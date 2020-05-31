@@ -5,9 +5,7 @@ There are several generally 3 ways to install GetOrganelle:
 2) [<b>Using the setup.py</b>](#2-using-the-setuppy)
 3) [<b>In situ configuration</b>](#3-in-situ-configuration): for developers.
 
-After installation of GetOrganelle, you need to download and initialize the default database (e.g. fungus_mt) using (see more [here](https://github.com/Kinggerm/GetOrganelle/wiki/Initialization) if following command fails):
-    
-    get_organelle_config.py --add fungus_mt
+After installation of GetOrganelle, you need to download and initialize the default database as described [here](https://github.com/Kinggerm/GetOrganelle/wiki/Initialization).
 
 ### 1. Using conda
 
