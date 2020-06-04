@@ -151,29 +151,29 @@ You will see some important files in the output directory `Arabidopsis_simulated
 
 as well as lots of temporary files (you can delete them after a successful assembly):
 
-  * <b>seed</b> &nbsp;&nbsp;&nbsp;&nbsp; subfolder of seed reads and parameter estimation temp files
+  * seed &nbsp;&nbsp;&nbsp;&nbsp; subfolder of seed reads and parameter estimation temp files
     * <b>embplant_pt.initial.sam</b> &nbsp;&nbsp;&nbsp;&nbsp; mapping alignment
     * <b>embplant_pt.initial.fq</b> &nbsp;&nbsp;&nbsp;&nbsp; seed reads used for read extending
     * <b>embplant_pt.initial.fq.spades</b> &nbsp;&nbsp;&nbsp;&nbsp; used for parameter estimation, draft assembly
-  * **filtered_1_paired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
-  * **filtered_1_unpaired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
-  * **filtered_2_paired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
-  * **filtered_2_unpaired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
-  * **filtered_spades** &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
-    * **scaffolds.paths**
-    * **assembly_graph_with_scaffolds.gfa**
-    * **assembly_graph.fastg**
-    * **spades.log**
-    * **K115**
+  * filtered_1_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
+  * filtered_1_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
+  * filtered_2_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
+  * filtered_2_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
+  * filtered_spades &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
+    * scaffolds.paths
+    * assembly_graph_with_scaffolds.gfa
+    * assembly_graph.fastg
+    * spades.log**
+    * K115
       * assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg
       * assembly_graph.fastg.extend-embplant_pt-embplant_mt.csv
       * (other files)
-    * **K85**
+    * K85
       * assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg
       * assembly_graph.fastg.extend-embplant_pt-embplant_mt.csv
       * (other files)
-    * **K55**
+    * K55
       * assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg
       * assembly_graph.fastg.extend-embplant_pt-embplant_mt.csv
       * (other files)
-    * **(other files)** &nbsp;&nbsp;&nbsp;&nbsp; K21, input_dataset.yaml, contigs.fasta, scaffolds.fasta, etc.
+    * (other files) &nbsp;&nbsp;&nbsp;&nbsp; K21, input_dataset.yaml, contigs.fasta, scaffolds.fasta, etc.
