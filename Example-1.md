@@ -140,14 +140,14 @@ Explanations are added to highlighted items where you can put your mouse upon to
 
 You will see some important files in the output directory `Arabidopsis_simulated.plastome`:
 
-  * **embplant_pt.K115.complete.graph1.1.path_sequence.fasta** &nbsp;&nbsp;&nbsp;&nbsp; assembled complete genome - isomer 1
-  * **embplant_pt.K115.complete.graph1.2.path_sequence.fasta** &nbsp;&nbsp;&nbsp;&nbsp; assembled complete genome - isomer 2
-  * **embplant_pt.K115.complete.graph1.selected_graph.gfa** &nbsp;&nbsp;&nbsp;&nbsp; GFA format organelle genome assembly graph
-  * **embplant_pt.K115.complete.graph1.selected_graph.png** &nbsp;&nbsp;&nbsp;&nbsp; Bandage-visualized organelle genome assembly graph
+  * **embplant_pt.K115.complete.graph1.<a href=#, title="isomer 1">1</a>.path_sequence.fasta** &nbsp;&nbsp;&nbsp;&nbsp; assembled genome
+  * **embplant_pt.K115.complete.graph1.<a href=#, title="isomer 2">2</a>.path_sequence.fasta** &nbsp;&nbsp;&nbsp;&nbsp; assembled genome
+  * **embplant_pt.K115.complete.graph1.selected_graph.gfa** &nbsp;&nbsp;&nbsp;&nbsp; organelle genome assembly graph
+  * **embplant_pt.K115.complete.graph1.selected_graph.png** &nbsp;&nbsp;&nbsp;&nbsp; Bandage-visualized
   * **get_org.log.txt** &nbsp;&nbsp;&nbsp;&nbsp; the log file
   * **filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp; the original assembly graph file produced by SPAdes
-  * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp; the target associated assembly graph file
-  * **filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; the contig label table
+  * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
+  * **filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; 
 
 as well as lots of temporary files (you can delete them after a successful assembly):
 
