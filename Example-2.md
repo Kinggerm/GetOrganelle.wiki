@@ -145,4 +145,4 @@ Let's compare the result of these two runs:
 > ---<br>
 > \> \>2938-,2936-,2910-,2936+(circular)<br>
 
-They generated the same sequence with different head names.
+They generated exactly the same sequence (only with different head names).
