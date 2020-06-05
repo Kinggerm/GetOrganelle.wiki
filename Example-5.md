@@ -117,12 +117,18 @@ It should finish with main output files in the output directory `SRR5803928-mito
   * **filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
   * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-fungus_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
   * **filtered_K115.assembly_graph.fastg.extend-fungus_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; 
+
+        EDGE	database	loci	loci_gene_sequential	loci_sequential	details
+        34718	fungus_mt	ai4,ai5,ai7,atp6,atp8,atp9,bi2,bi3,bi4,cob,cox1,cox2,cox3,cytb,nad1,nad2,nad3,nad4,nad4L,nad5,nad6,rrnL,rrnS	cox3>>atp9>>nad4>>cox1>>ai7>>ai5>>ai4>>cox1>>atp6>>nad3>>nad2>>rrnS>>nad1>>nad6>>rrnL>>cob>>cytb>>bi4>>bi3>>bi2>>cox2>>atp8>>nad5>>nad4L>>nad4>>34718	cox3>>atp9>>nad4>>cox1>>ai7>>ai5>>ai4>>cox1>>atp6>>nad3>>nad2>>rrnS>>nad1>>nad6>>rrnL>>cob>>cytb>>bi4>>bi3>>bi2>>cox2>>atp8>>nad5>>nad4L>>nad4>>34718	cox3(170-978,fungus_mt)>>atp9(2991-3212,fungus_mt)>>nad4(5057-6508,fungus_mt)>>cox1(7597-8905,fungus_mt)>>ai7(8079-8905,fungus_mt)>>ai5(8228-8905,fungus_mt)>>ai4(8323-8905,fungus_mt)>>cox1(11551-11829,fungus_mt)>>atp6(12338-13108,fungus_mt)>>nad3(17498-17872,fungus_mt)>>nad2(17872-19521,fungus_mt)>>rrnS(20417-22232,fungus_mt)>>nad1(22984-24000,fungus_mt)>>nad6(25463-26074,fungus_mt)>>rrnL(29778-32912,fungus_mt)>>cob(36281-37435,fungus_mt)>>cytb(36551-37411,fungus_mt)>>bi4(36689-37355,fungus_mt)>>bi3(36928-37355,fungus_mt)>>bi2(37066-37355,fungus_mt)>>cox2(38347-39095,fungus_mt)>>atp8(39561-39713,fungus_mt)>>nad5(39970-41964,fungus_mt)>>nad4L(41970-42236,fungus_mt)>>nad4(41985-42236,fungus_mt)>>34718
+
   * **fungus_mt.K115.complete.graph1.1.path_sequence.fasta** &nbsp;&nbsp;&nbsp;&nbsp; assembled genome sequence
-    > \>34718+(circular)<br>
-    > ATTATTTATAAAGAAATTAATAAACAAAAATTAAAAAGGGATAACAATT .. (<a href=#, title="The value of 42,481 in the graph contains a 115-bp overlap">42,366 bp</a>)
+         
+        >34718+(circular)
+        ATTATTTATAAAGAAATTAATAAACAAAAATTAAAAAGGGATAACAATT .. (42,366 bp)
   * **fungus_mt.K115.complete.graph1.selected_graph.gfa** &nbsp;&nbsp;&nbsp;&nbsp; assembly graph
-    > S	34718	AAAAAAAAAAAAACATATAAAATATTACTTGCTAATTACA ..<br>
-    > L	34718	-	34718	-	115M
+
+        S	34718	AAAAAAAAAAAAACATATAAAATATTACTTGCTAATTACA .. (42,481 bp, including a 115-bp overlap)
+        L	34718	-	34718	-	115M
   * **fungus_mt.K115.complete.graph1.selected_graph.png** &nbsp;&nbsp;&nbsp;&nbsp; <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains a kmer-length-bp overlap, so the real genome is 115-bp shorter than the contig length in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage-visualized</a>
 ![](https://github.com/Kinggerm/GetOrganelleComparison/raw/master/test/data1/SRR5803928-mitogenome/fungus_mt.K115.complete.graph1.selected_graph.png)
 
