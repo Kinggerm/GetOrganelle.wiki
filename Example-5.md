@@ -1,4 +1,4 @@
-We will demonstrate the fungus mitogenome assembly using a public real dataset: 
+We will demonstrate the fungus mitogenome assembly using a public real dataset: <br>
 [SRR5803928](https://www.ncbi.nlm.nih.gov/sra/SRR5803928), the WGS dataset of _Lactarius trivialis_, a common Basidiomycota fungi species.
 
 ## Run
