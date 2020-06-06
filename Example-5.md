@@ -3,7 +3,7 @@ We will demonstrate the fungus mitogenome assembly using a public real dataset: 
 
 ## Run
 
-Let's download 150M bases of reads from Genbank (Duration: 90 sec, depending on your internet speed). You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
+Let's download 150M bases of reads from Genbank (Duration: ~60 sec, depending on your internet speed). You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
 
     fastq-dump --origfmt --split-files -X 500000 --gzip SRR5803928
 
