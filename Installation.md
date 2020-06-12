@@ -89,7 +89,7 @@ add GetOrganelle and GetOrganelle/Utilities to the $PATH.
 At last, install python libraries numpy, scipy, and sympy using [pip](https://pip.pypa.io/en/stable/installing/). Alternatively you could install package/environment management systems such as [conda](https://conda.io/en/latest/), which already have those python packages installed. [Pyenv](https://github.com/pyenv/pyenv) is highly suggested to control python versions/environments.
     
     # install required libs
-    pip install numpy scipy sympy
+    pip install numpy scipy sympy requests
     # install optional libs
     pip install psutil matplotlib
 
@@ -124,7 +124,7 @@ If you are [Using conda](#1-using-conda), conda will cover all the required & op
 ---------------- | ---------------- 
 SYSTEM | Linux/Unix 64-bit
 PYTHON | >3.5.1 or >2.7.11. 3.* suggested.
-PYTHON LIBS | numpy, sympy, scipy
+PYTHON LIBS | numpy, sympy, scipy, requests
 DEPENDENCIES | SPAdes, Bowtie2, BLAST+, perl (used by Bowtie2)
 optional PYTHON LIBS | matplotlib, psutil
 optional DEPENDENCIES | Bandage, pigz (used by SPAdes)
@@ -137,6 +137,7 @@ Required libs & dependencies:
 * **numpy**  used for calculating contig multiplicity.
 * **scipy**  used for calculating contig multiplicity.
 * **sympy**  used for calculating contig multiplicity.
+* **requests**  used for online database initialization using get_organelle_config.py.
 
 Optional libs & dependencies:
 
