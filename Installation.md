@@ -118,6 +118,8 @@ You are always recommended to use the latest GetOrganelle, although you could fi
 
 ### Requirement & Dependencies
 
+The installation of requirements and dependencies is already covered in the above 3 ways. This is an illustration of what has been done.
+
 If you are [Using conda](#1-using-conda), conda will cover all the required & optional dependencies except for the Bandage. Otherwise, if you are [Using the setup.py](#2-using-the-setuppy) or using [In situ configuration](#3-in-situ-configuration), you can install (SPAdes, Bowtie2, BLAST+) by yourself (using `apt install spades bowtie2 ncbi-blast+` for Ubuntu) or via GetOrganelleDep as mentioned above. During the installing process mentioned above, GetOrganelle would add those dependencies (SPAdes, Bowtie2, BLAST+) to the GetOrganelle-*.egg rather than to the $PATH, thereby not influence your previously installed version if you have one. For example, if you already installed SPAdes v3.6.2, after installing GetOrganelle with GetOrganelleDep, the spades version for your system would still be v3.6.2, while only GetOrganelle uses the [version in GetOrganelleDep](https://github.com/Kinggerm/GetOrganelleDep/blob/master/linux/SPAdes/share/spades/VERSION). 
 
 "" | ""
