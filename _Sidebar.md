@@ -31,6 +31,6 @@
 
 * [Example 3](https://github.com/Kinggerm/GetOrganelle/wiki/Example-3) - Plastome
 
-* [Example 4](https://github.com/Kinggerm/GetOrganelle/wiki/Example-4) - Animal mitogenome
+* [Example 4](https://github.com/Kinggerm/GetOrganelle/wiki/Example-4) - Animal mito
 
-* [Example 5](https://github.com/Kinggerm/GetOrganelle/wiki/Example-5) - Fungal mitogenome
+* [Example 5](https://github.com/Kinggerm/GetOrganelle/wiki/Example-5) - Fungal mito
