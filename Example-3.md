@@ -19,10 +19,10 @@ Then, conduct the assembly (Memory: ~1.8G; Duration: ~1000 sec):
 
 ## Output
 
-It should finish with main output files in the output directory `SRR5602600-plastome`:
+It should finish with main output files in the output directory `SRR5602600-plastome` (click the following items to expand the details):
 
   * <details>
-    <summary><b>get_org.log.txt</b> &nbsp;&nbsp;&nbsp;&nbsp; the log file, click to expand</summary>
+    <summary><b>get_org.log.txt</b> &nbsp;&nbsp;&nbsp;&nbsp; the log file</summary>
 
       > <br>
       > GetOrganelle v1.7.0-beta5<br>
