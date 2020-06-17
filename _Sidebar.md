@@ -18,19 +18,13 @@
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
 * [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1)
-
   * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#quickstart)
   * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#running-log)
   * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1#output-files)
-
 * [Example 2](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2)
-
   * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#quickstart)
   * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#running-log)
   * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#output-files)
-
 * [Example 3 - Plastome](https://github.com/Kinggerm/GetOrganelle/wiki/Example-3)
-
 * [Example 4 - Animal mito](https://github.com/Kinggerm/GetOrganelle/wiki/Example-4)
-
 * [Example 5 - Fungal mito](https://github.com/Kinggerm/GetOrganelle/wiki/Example-5)
