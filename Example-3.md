@@ -143,7 +143,7 @@ It should finish with main output files in the output directory `SRR5602600-plas
   </details>
 
   * <details>
-    <summary><b>filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-embplant_pt-embplant_mt</a>.fastg</b>&nbsp;&nbsp;&nbsp;&nbsp; click to see graph</summary>
+    <summary><b>filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-embplant_pt-embplant_mt</a>.fastg</b>&nbsp;&nbsp;&nbsp;&nbsp;</summary>
 
     ![](https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/results/SRR5602600-plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.png)
     Coverages and contig lengths are shown. Chloroplast contigs are manually marked green. GetOrganelle use identify those chloroplast contigs, navigate paths to generate the final plastome files (fungus_mt.K115.complete.graph1.*.path_sequence.fasta).
@@ -200,18 +200,18 @@ It should finish with main output files in the output directory `SRR5602600-plas
   </details>
 
   * <details>
-    <summary><b>embplant_pt.K115.complete.graph1.<a href=#, title="isomer 1">1</a>.path_sequence.fasta</b> &nbsp;&nbsp;&nbsp;&nbsp; assembled genome sequence</summary>
+    <summary><b>embplant_pt.K115.complete.graph1.<a href=#, title="isomer 1">1</a>.path_sequence.fasta</b> &nbsp;&nbsp;&nbsp;&nbsp; assembled plastome</summary>
          
-        > >91022_90794_90740_16908_90820_88008_90654_2542_91008-,90914_90832_88780_87750_89202_91046_90882_90874_91020-,<a href=#, title="reverse direction of contig 90758, making it different from isomer 2">90758-</a>,90914_90832_88780_87750_89202_91046_90882_90874_91020+(circular)
-        > GTGGGCGAACGACGGGAATTGAACCCGCGCATGGTGGATTCACAATCCACTGCCTTAATCCACTTGGCTACATCCGCCCTCTACT..   (155617 bp)
+      > \>91022_90794_90740_16908_90820_88008_90654_2542_91008-,90914_90832_88780_87750_89202_91046_90882_90874_91020-,<a href=#, title="reverse direction of contig 90758, making it different from isomer 2">90758-</a>,90914_90832_88780_87750_89202_91046_90882_90874_91020+(circular)
+      > GTGGGCGAACGACGGGAATTGAACCCGCGCATGGTGGAT..   (155617 bp)
 
   </details>
 
   * <details>
-    <summary><b>embplant_pt.K115.complete.graph1.<a href=#, title="isomer 2">2</a>.path_sequence.fasta</b> &nbsp;&nbsp;&nbsp;&nbsp; assembled genome sequence</summary>
+    <summary><b>embplant_pt.K115.complete.graph1.<a href=#, title="isomer 2">2</a>.path_sequence.fasta</b> &nbsp;&nbsp;&nbsp;&nbsp; assembled plastome</summary>
          
-        > >91022_90794_90740_16908_90820_88008_90654_2542_91008-,90914_90832_88780_87750_89202_91046_90882_90874_91020-,<a href=#, title="forward direction of contig 90758, making it different from isomer 1">90758+</a>,90914_90832_88780_87750_89202_91046_90882_90874_91020+(circular)
-        > GTGGGCGAACGACGGGAATTGAACCCGCGCATGGTGGATTCACAATCCACTGCCTTAATCCACTTGGCTACATCCGCCCTCTACT..   (155617 bp)
+      > \>91022_90794_90740_16908_90820_88008_90654_2542_91008-,90914_90832_88780_87750_89202_91046_90882_90874_91020-,<a href=#, title="forward direction of contig 90758, making it different from isomer 1">90758+</a>,90914_90832_88780_87750_89202_91046_90882_90874_91020+(circular)
+      > GTGGGCGAACGACGGGAATTGAACCCGCGCATGGTGGAT..   (155617 bp)
 
   </details>
 
