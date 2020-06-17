@@ -13,7 +13,7 @@ Then, conduct the assembly (Memory: ~0.3G; Duration: ~70 sec):
 
 ## Output
 
-It should finish with main output files in the output directory `SRR5201683`:
+It should finish with main output files in the output directory `SRR5201683-mitogenome`:
 
   * <details>
     <summary><b>get_org.log.txt</b> &nbsp;&nbsp;&nbsp;&nbsp; the log file, click to expand</summary>
