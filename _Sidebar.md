@@ -28,3 +28,9 @@
   * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#quickstart)
   * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#running-log)
   * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#output-files)
+
+* [Example 3](https://github.com/Kinggerm/GetOrganelle/wiki/Example-3) - Plastome
+
+* [Example 4](https://github.com/Kinggerm/GetOrganelle/wiki/Example-4) - Animal mito
+
+* [Example 5](https://github.com/Kinggerm/GetOrganelle/wiki/Example-5) - Fungal mito
