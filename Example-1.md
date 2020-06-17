@@ -1,4 +1,4 @@
-To take a glimpse of how GetOrganelle works and what the output files look like, in this part, we use GetOrganelle to assemble the _Arabidopsis thaliana_ chloroplast genome from [a simulated mini-dataset](https://github.com/Kinggerm/GetOrganelleComparison/tree/master/test/data1).
+To take a glimpse of how GetOrganelle works and what the output files look like, in this part, we use GetOrganelle to assemble the _Arabidopsis thaliana_ chloroplast genome from [a simulated mini-dataset](https://github.com/Kinggerm/GetOrganelleGallery/tree/master/Test/reads).
 
  Computational Resource | Requirements
 ---- | ----
@@ -11,8 +11,8 @@ To take a glimpse of how GetOrganelle works and what the output files look like,
 
 Let's download the reads using `wget`:
 
-    wget https://github.com/Kinggerm/GetOrganelleComparison/raw/master/test/data1/Arabidopsis_simulated.1.fq.gz
-    wget https://github.com/Kinggerm/GetOrganelleComparison/raw/master/test/data1/Arabidopsis_simulated.2.fq.gz
+    wget https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/reads/Arabidopsis_simulated.1.fq.gz
+    wget https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/reads/Arabidopsis_simulated.2.fq.gz
 
 then do the plastome assembly:
 
@@ -31,7 +31,7 @@ then do the plastome assembly:
 
 After entering the command following the [Quickstart](#Quickstart), there's nothing else you need to do before it finishes, or crashes abnormally.
 
-Now, you are expected to see the screen information as follows. You don't need (and not recommended) to redirect the screen loggings to a new file using `>`, because `get_organelle_from_reads.py` automatically records them to the output directory, in this case, [Arabidopsis_simulated.plastome/get_org.log.txt](https://github.com/Kinggerm/GetOrganelleComparison/blob/master/test/data1/Arabidopsis_simulated.plastome/get_org.log.txt). Let's print the log file by:
+Now, you are expected to see the screen information as follows. You don't need (and not recommended) to redirect the screen loggings to a new file using `>`, because `get_organelle_from_reads.py` automatically records them to the output directory, in this case, [Arabidopsis_simulated.plastome/get_org.log.txt](https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/results/Arabidopsis_simulated.plastome/get_org.log.txt). Let's print the log file by:
 
     cat Arabidopsis_simulated.plastome/get_org.log.txt 
 > 
@@ -155,7 +155,7 @@ You will see some important files in the output directory `Arabidopsis_simulated
     > L	3158	-	3128	-	115M<br>
     > L	3158	-	3128	+	115M
   * **embplant_pt.K115.complete.graph1.selected_graph.png** &nbsp;&nbsp;&nbsp;&nbsp; <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains overlap, so the real single copy region is actually shorter than the single-copy contig in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage-visualized</a>
-![](https://github.com/Kinggerm/GetOrganelleComparison/raw/master/test/data1/Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png)
+![](https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/results/Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png)
   * **get_org.log.txt** &nbsp;&nbsp;&nbsp;&nbsp; the log file
   * **filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp; the original assembly graph file produced by SPAdes
   * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;

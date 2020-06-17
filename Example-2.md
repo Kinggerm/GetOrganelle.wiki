@@ -4,12 +4,12 @@ Finished the [first example](https://github.com/Kinggerm/GetOrganelle/wiki/Examp
 
 Let's download the reads using `wget` (skip this step if you already have it for [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1)):
 
-    wget https://github.com/Kinggerm/GetOrganelleComparison/raw/master/test/data1/Arabidopsis_simulated.1.fq.gz
-    wget https://github.com/Kinggerm/GetOrganelleComparison/raw/master/test/data1/Arabidopsis_simulated.2.fq.gz
+    wget https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/reads/Arabidopsis_simulated.1.fq.gz
+    wget https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/reads/Arabidopsis_simulated.2.fq.gz
 
 download the seed - the complete plastome of the common bean (_Phaseolus vulgaris_ L.):
     
-    wget https://github.com/Kinggerm/GetOrganelleComparison/raw/master/test/seed/Phaseolus_vulgaris_plastome.fasta
+    wget https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/seed/Phaseolus_vulgaris_plastome.fasta
 
 then do the plastome assembly:
 

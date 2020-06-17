@@ -137,7 +137,7 @@ It should finish with main output files in the output directory `SRR5201683-mito
         S	33956	CGAAGGTGTAGAGAACTGATTCTACTAAGGCTTCTCCCGCCCCCT .. (16,438 bp, including an 85-bp overlap)
         L	33956	-	33956	-	85M
   * **animal_mt.K85.complete.graph1.selected_graph.png** &nbsp;&nbsp;&nbsp;&nbsp; <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains a kmer-length-bp overlap, so the real genome is 85-bp shorter than the contig length in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage-visualized</a>
-![](https://github.com/Kinggerm/GetOrganelleComparison/raw/master/test/data1/SRR5201683-mitogenome/animal_mt.K85.complete.graph1.selected_graph.png)
+![](https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/results/SRR5201683-mitogenome/animal_mt.K85.complete.graph1.selected_graph.png)
 
 Besides, you will find lots of temporary files that you can delete them after a successful assembly:
 
