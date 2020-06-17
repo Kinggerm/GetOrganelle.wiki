@@ -235,7 +235,7 @@ It should finish with main output files in the output directory `SRR5602600-plas
     ![](https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/results/SRR5602600-plastome/embplant_pt.K115.complete.graph1.selected_graph.png)
   </details>
 
-<details><summary>Besides, you will find lots of temporary files that you can delete them after a successful assembly: click to expand</summary>
+<details><summary>Besides, you will find lots of temporary files that you can delete them after a successful assembly.</summary>
 
   * **seed** &nbsp;&nbsp;&nbsp;&nbsp; subfolder of seed reads and parameter estimation temp files
     * embplant_pt.initial.sam &nbsp;&nbsp;&nbsp;&nbsp; mapping alignment
