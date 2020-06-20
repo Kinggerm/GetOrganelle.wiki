@@ -23,118 +23,120 @@ It should finish with main output files in the output directory `SRR5602600-plas
 
   * <details>
     <summary><b>get_org.log.txt</b> &nbsp;&nbsp;&nbsp;&nbsp; the log file</summary>
-
-      > <br>
-      > GetOrganelle v1.7.0-beta5<br>
-      > <br>
-      > get_organelle_from_reads.py assembles organelle genomes from genome skimming data.<br>
-      > Find updates in https://github.com/Kinggerm/GetOrganelle and see README.md for more information.<br>
-      > <br>
-      > Python 3.6.10 |Anaconda, Inc.| (default, Mar 25 2020, 23:51:54)  [GCC 7.3.0]<br>
-      > PYTHON LIBS: numpy 1.18.1; sympy 1.5.1; scipy 1.4.1; psutil 5.7.0<br>
-      > DEPENDENCIES: Bowtie2 2.3.5.1; SPAdes 3.12.0; Blast 2.9.0; Bandage 0.8.1<br>
-      > SEED  DB: embplant_pt 0.0.0; embplant_mt 0.0.0<br>
-      > LABEL DB: embplant_pt 0.0.0; embplant_mt 0.0.0<br>
-      > WORKING DIR: /home/data1<br>
-      > /root/.pyenv/versions/miniconda3-4.3.30/bin/get_organelle_from_reads.py -1 SRR5602600_1.fastq.gz -2 SRR5602600_2.fastq.gz -o SRR5602600-plastome -R 15 -F embplant_pt<br>
-      > <br>
-      > 2020-06-17 06:13:07,648 - INFO: Pre-reading fastq ...<br>
-      > 2020-06-17 06:13:07,649 - INFO: Estimating reads to use ... (to use all reads, set '--reduce-reads-for-coverage inf')<br>
-      > 2020-06-17 06:13:08,468 - INFO: Estimating reads to use finished.<br>
-      > 2020-06-17 06:13:08,468 - INFO: Unzipping reads file: SRR5602600_1.fastq.gz (236465222 bytes)<br>
-      > 2020-06-17 06:13:12,912 - INFO: Unzipping reads file: SRR5602600_2.fastq.gz (268804576 bytes)<br>
-      > 2020-06-17 06:13:17,830 - INFO: Counting read qualities ...<br>
-      > 2020-06-17 06:13:18,028 - INFO: Identified quality encoding format = Sanger<br>
-      > 2020-06-17 06:13:18,030 - INFO: Trimming bases with qualities (0.00%): 33..33  !<br>
-      > 2020-06-17 06:13:18,152 - INFO: Mean error rate = 0.0068<br>
-      > 2020-06-17 06:13:18,153 - INFO: Counting read lengths ...<br>
-      > 2020-06-17 06:13:21,930 - INFO: Mean = 248.1 bp, maximum = 250 bp.<br>
-      > 2020-06-17 06:13:21,930 - INFO: Reads used = 1327534+1327534<br>
-      > 2020-06-17 06:13:21,931 - INFO: Pre-reading fastq finished.<br>
-      > <br>
-      > 2020-06-17 06:13:21,931 - INFO: Making seed reads ...<br>
-      > 2020-06-17 06:13:21,931 - INFO: Seed bowtie2 index existed!<br>
-      > 2020-06-17 06:13:21,931 - INFO: Mapping reads to seed bowtie2 index ...<br>
-      > 2020-06-17 06:15:04,166 - INFO: Mapping finished.<br>
-      > 2020-06-17 06:15:04,167 - INFO: Seed reads made: SRR5602600-plastome/seed/embplant_pt.initial.fq (29736272 bytes)<br>
-      > 2020-06-17 06:15:04,167 - INFO: Making seed reads finished.<br>
-      > <br>
-      > 2020-06-17 06:15:04,167 - INFO: Checking seed reads and parameters ...<br>
-      > 2020-06-17 06:15:04,170 - INFO: The automatically-estimated parameter(s) do not ensure the best choice(s).<br>
-      > 2020-06-17 06:15:04,170 - INFO: If the result graph is not a circular organelle genome, <br>
-      > 2020-06-17 06:15:04,171 - INFO:   you could adjust the value(s) of '-w'/'-R' for another new run.<br>
-      > 2020-06-17 06:15:08,163 - INFO: Pre-assembling mapped reads ...<br>
-      > 2020-06-17 06:15:24,730 - INFO: Pre-assembling mapped reads finished.<br>
-      > 2020-06-17 06:15:24,730 - INFO: Estimated embplant_pt-hitting base-coverage = 134.70<br>
-      > 2020-06-17 06:15:24,731 - INFO: Estimated word size(s): 121<br>
-      > 2020-06-17 06:15:24,731 - INFO: Setting '-w 121'<br>
-      > 2020-06-17 06:15:24,732 - INFO: Setting '--max-extending-len inf'<br>
-      > 2020-06-17 06:15:24,836 - INFO: Checking seed reads and parameters finished.<br>
-      > <br>
-      > 2020-06-17 06:15:24,836 - INFO: Making read index ...<br>
-      > 2020-06-17 06:15:51,587 - INFO: Mem 1.556 G, 2619415 candidates in all 2655068 reads<br>
-      > 2020-06-17 06:15:51,591 - INFO: Pre-grouping reads ...<br>
-      > 2020-06-17 06:15:51,591 - INFO: Setting '--pre-w 121'<br>
-      > 2020-06-17 06:15:51,801 - INFO: Mem 1.478 G, 29780/29780 used/duplicated<br>
-      > 2020-06-17 06:15:57,680 - INFO: Mem 1.678 G, 354 groups made.<br>
-      > 2020-06-17 06:15:57,961 - INFO: Making read index finished.<br>
-      > <br>
-      > 2020-06-17 06:15:57,961 - INFO: Extending ...<br>
-      > 2020-06-17 06:15:57,962 - INFO: Adding initial words ...<br>
-      > 2020-06-17 06:16:04,388 - INFO: AW 3931474<br>
-      > 2020-06-17 06:16:54,022 - INFO: Round 1: 2619415/2619415 AI 82219 AW 4690882 Mem 1.184<br>
-      > 2020-06-17 06:17:38,763 - INFO: Round 2: 2619415/2619415 AI 85040 AW 4814926 Mem 1.205<br>
-      > 2020-06-17 06:18:21,302 - INFO: Round 3: 2619415/2619415 AI 87044 AW 4892046 Mem 1.218<br>
-      > 2020-06-17 06:19:03,439 - INFO: Round 4: 2619415/2619415 AI 89194 AW 4981136 Mem 1.232<br>
-      > 2020-06-17 06:19:46,678 - INFO: Round 5: 2619415/2619415 AI 91359 AW 5077330 Mem 1.249<br>
-      > 2020-06-17 06:20:29,524 - INFO: Round 6: 2619415/2619415 AI 93753 AW 5179316 Mem 1.266<br>
-      > 2020-06-17 06:21:12,596 - INFO: Round 7: 2619415/2619415 AI 95986 AW 5271878 Mem 1.281<br>
-      > 2020-06-17 06:21:55,316 - INFO: Round 8: 2619415/2619415 AI 98070 AW 5360434 Mem 1.296<br>
-      > 2020-06-17 06:22:41,349 - INFO: Round 9: 2619415/2619415 AI 99926 AW 5439230 Mem 1.309<br>
-      > 2020-06-17 06:23:24,497 - INFO: Round 10: 2619415/2619415 AI 101880 AW 5520172 Mem 1.322<br>
-      > 2020-06-17 06:24:06,469 - INFO: Round 11: 2619415/2619415 AI 103884 AW 5606174 Mem 1.462<br>
-      > 2020-06-17 06:24:46,017 - INFO: Round 12: 2619415/2619415 AI 105702 AW 5680384 Mem 1.474<br>
-      > 2020-06-17 06:25:25,446 - INFO: Round 13: 2619415/2619415 AI 107132 AW 5742880 Mem 1.484<br>
-      > 2020-06-17 06:26:05,743 - INFO: Round 14: 2619415/2619415 AI 108591 AW 5803426 Mem 1.494<br>
-      > 2020-06-17 06:26:47,253 - INFO: Round 15: 2619415/2619415 AI 110013 AW 5861168 Mem 1.504<br>
-      > 2020-06-17 06:26:47,253 - INFO: Hit the round limit 15 and terminated ...<br>
-      > 2020-06-17 06:26:52,467 - INFO: Extending finished.<br>
-      > <br>
-      > 2020-06-17 06:26:52,582 - INFO: Separating filtered fastq file ... <br>
-      > 2020-06-17 06:26:52,914 - INFO: Setting '-k 21,55,85,115'<br>
-      > 2020-06-17 06:26:52,914 - INFO: Assembling using SPAdes ...<br>
-      > 2020-06-17 06:26:52,922 - INFO: spades.py -t 1  -1 SRR5602600-plastome/filtered_1_paired.fq -2 SRR5602600-plastome/filtered_2_paired.fq --s1 SRR5602600-plastome/filtered_1_unpaired.fq --s2 SRR5602600-plastome/filtered_2_unpaired.fq -k 21,55,85,115 -o SRR5602600-plastome/filtered_spades<br>
-      > 2020-06-17 06:29:29,338 - INFO: Insert size = 593.543, deviation = 155.031, left quantile = 393, right quantile = 782<br>
-      > 2020-06-17 06:29:29,338 - INFO: Assembling finished.<br>
-      > <br>
-      > 2020-06-17 06:29:30,722 - INFO: Slimming SRR5602600-plastome/filtered_spades/K115/assembly_graph.fastg finished!<br>
-      > 2020-06-17 06:29:31,948 - INFO: Slimming SRR5602600-plastome/filtered_spades/K85/assembly_graph.fastg finished!<br>
-      > 2020-06-17 06:29:33,192 - INFO: Slimming SRR5602600-plastome/filtered_spades/K55/assembly_graph.fastg finished!<br>
-      > 2020-06-17 06:29:33,193 - INFO: Slimming assembly graphs finished.<br>
-      > <br>
-      > 2020-06-17 06:29:33,193 - INFO: Extracting embplant_pt from the assemblies ...<br>
-      > 2020-06-17 06:29:33,194 - INFO: Disentangling SRR5602600-plastome/filtered_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg as a circular genome ... <br>
-      > 2020-06-17 06:29:33,831 - INFO: Vertex_90758 #copy = 1<br>
-      > 2020-06-17 06:29:33,832 - INFO: Vertex_90914_90832_88780_87750_89202_91046_90882_90874_91020 #copy = 2<br>
-      > 2020-06-17 06:29:33,832 - INFO: Vertex_91022_90794_90740_16908_90820_88008_90654_2542_91008 #copy = 1<br>
-      > 2020-06-17 06:29:33,833 - INFO: Average embplant_pt kmer-coverage = 75.2<br>
-      > 2020-06-17 06:29:33,833 - INFO: Average embplant_pt base-coverage = 139.2<br>
-      > 2020-06-17 06:29:33,833 - INFO: Writing output ...<br>
-      > 2020-06-17 06:29:33,878 - WARNING: More than one circular genome structure produced ...<br>
-      > 2020-06-17 06:29:33,879 - WARNING: Please check the final result to confirm whether they are simply flip-flop configurations!<br>
-      > 2020-06-17 06:29:34,306 - INFO: Detecting large repeats (>1000 bp) in PATH1 with IRs detected, Total:LSC:SSC:Repeat(bp) = 155617:86151:18114:25676<br>
-      > 2020-06-17 06:29:34,306 - INFO: Writing PATH1 of complete embplant_pt to SRR5602600-plastome/embplant_pt.K115.complete.graph1.1.path_sequence.fasta<br>
-      > 2020-06-17 06:29:34,309 - INFO: Writing PATH2 of complete embplant_pt to SRR5602600-plastome/embplant_pt.K115.complete.graph1.2.path_sequence.fasta<br>
-      > 2020-06-17 06:29:34,309 - INFO: Writing GRAPH to SRR5602600-plastome/embplant_pt.K115.complete.graph1.selected_graph.gfa<br>
-      > 2020-06-17 06:29:34,511 - INFO: Writing GRAPH image to SRR5602600-plastome/embplant_pt.K115.complete.graph1.selected_graph.png<br>
-      > 2020-06-17 06:29:34,512 - INFO: Result status of embplant_pt: circular genome<br>
-      > 2020-06-17 06:29:34,537 - INFO: Please check the produced assembly image or manually visualize SRR5602600-plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using Bandage to confirm the final result.<br>
-      > 2020-06-17 06:29:34,537 - INFO: Writing output finished.<br>
-      > 2020-06-17 06:29:34,538 - INFO: Extracting embplant_pt from the assemblies finished.<br>
-      > <br>
-      > <br>
-      > Total cost 987.39 s<br>
-      > Thank you!
+         
+    <pre>
+    
+    GetOrganelle v1.7.0-beta5
+    
+    get_organelle_from_reads.py assembles organelle genomes from genome skimming data.
+    Find updates in https://github.com/Kinggerm/GetOrganelle and see README.md for more information.
+    
+    Python 3.6.10 |Anaconda, Inc.| (default, Mar 25 2020, 23:51:54)  [GCC 7.3.0]
+    PYTHON LIBS: numpy 1.18.1; sympy 1.5.1; scipy 1.4.1; psutil 5.7.0
+    DEPENDENCIES: Bowtie2 2.3.5.1; SPAdes 3.12.0; Blast 2.9.0; Bandage 0.8.1
+    SEED  DB: embplant_pt 0.0.0; embplant_mt 0.0.0
+    LABEL DB: embplant_pt 0.0.0; embplant_mt 0.0.0
+    WORKING DIR: /home/data1
+    /root/.pyenv/versions/miniconda3-4.3.30/bin/get_organelle_from_reads.py -1 SRR5602600_1.fastq.gz -2 SRR5602600_2.fastq.gz -o SRR5602600-plastome -R 15 -F embplant_pt
+    
+    2020-06-17 06:13:07,648 - INFO: Pre-reading fastq ...
+    2020-06-17 06:13:07,649 - INFO: Estimating reads to use ... (to use all reads, set '--reduce-reads-for-coverage inf')
+    2020-06-17 06:13:08,468 - INFO: Estimating reads to use finished.
+    2020-06-17 06:13:08,468 - INFO: Unzipping reads file: SRR5602600_1.fastq.gz (236465222 bytes)
+    2020-06-17 06:13:12,912 - INFO: Unzipping reads file: SRR5602600_2.fastq.gz (268804576 bytes)
+    2020-06-17 06:13:17,830 - INFO: Counting read qualities ...
+    2020-06-17 06:13:18,028 - INFO: Identified quality encoding format = Sanger
+    2020-06-17 06:13:18,030 - INFO: Trimming bases with qualities (0.00%): 33..33  !
+    2020-06-17 06:13:18,152 - INFO: Mean error rate = 0.0068
+    2020-06-17 06:13:18,153 - INFO: Counting read lengths ...
+    2020-06-17 06:13:21,930 - INFO: Mean = 248.1 bp, maximum = 250 bp.
+    2020-06-17 06:13:21,930 - INFO: Reads used = 1327534+1327534
+    2020-06-17 06:13:21,931 - INFO: Pre-reading fastq finished.
+    
+    2020-06-17 06:13:21,931 - INFO: Making seed reads ...
+    2020-06-17 06:13:21,931 - INFO: Seed bowtie2 index existed!
+    2020-06-17 06:13:21,931 - INFO: Mapping reads to seed bowtie2 index ...
+    2020-06-17 06:15:04,166 - INFO: Mapping finished.
+    2020-06-17 06:15:04,167 - INFO: Seed reads made: SRR5602600-plastome/seed/embplant_pt.initial.fq (29736272 bytes)
+    2020-06-17 06:15:04,167 - INFO: Making seed reads finished.
+    
+    2020-06-17 06:15:04,167 - INFO: Checking seed reads and parameters ...
+    2020-06-17 06:15:04,170 - INFO: The automatically-estimated parameter(s) do not ensure the best choice(s).
+    2020-06-17 06:15:04,170 - INFO: If the result graph is not a circular organelle genome, 
+    2020-06-17 06:15:04,171 - INFO:   you could adjust the value(s) of '-w'/'-R' for another new run.
+    2020-06-17 06:15:08,163 - INFO: Pre-assembling mapped reads ...
+    2020-06-17 06:15:24,730 - INFO: Pre-assembling mapped reads finished.
+    2020-06-17 06:15:24,730 - INFO: Estimated embplant_pt-hitting base-coverage = 134.70
+    2020-06-17 06:15:24,731 - INFO: Estimated word size(s): 121
+    2020-06-17 06:15:24,731 - INFO: Setting '-w 121'
+    2020-06-17 06:15:24,732 - INFO: Setting '--max-extending-len inf'
+    2020-06-17 06:15:24,836 - INFO: Checking seed reads and parameters finished.
+    
+    2020-06-17 06:15:24,836 - INFO: Making read index ...
+    2020-06-17 06:15:51,587 - INFO: Mem 1.556 G, 2619415 candidates in all 2655068 reads
+    2020-06-17 06:15:51,591 - INFO: Pre-grouping reads ...
+    2020-06-17 06:15:51,591 - INFO: Setting '--pre-w 121'
+    2020-06-17 06:15:51,801 - INFO: Mem 1.478 G, 29780/29780 used/duplicated
+    2020-06-17 06:15:57,680 - INFO: Mem 1.678 G, 354 groups made.
+    2020-06-17 06:15:57,961 - INFO: Making read index finished.
+    
+    2020-06-17 06:15:57,961 - INFO: Extending ...
+    2020-06-17 06:15:57,962 - INFO: Adding initial words ...
+    2020-06-17 06:16:04,388 - INFO: AW 3931474
+    2020-06-17 06:16:54,022 - INFO: Round 1: 2619415/2619415 AI 82219 AW 4690882 Mem 1.184
+    2020-06-17 06:17:38,763 - INFO: Round 2: 2619415/2619415 AI 85040 AW 4814926 Mem 1.205
+    2020-06-17 06:18:21,302 - INFO: Round 3: 2619415/2619415 AI 87044 AW 4892046 Mem 1.218
+    2020-06-17 06:19:03,439 - INFO: Round 4: 2619415/2619415 AI 89194 AW 4981136 Mem 1.232
+    2020-06-17 06:19:46,678 - INFO: Round 5: 2619415/2619415 AI 91359 AW 5077330 Mem 1.249
+    2020-06-17 06:20:29,524 - INFO: Round 6: 2619415/2619415 AI 93753 AW 5179316 Mem 1.266
+    2020-06-17 06:21:12,596 - INFO: Round 7: 2619415/2619415 AI 95986 AW 5271878 Mem 1.281
+    2020-06-17 06:21:55,316 - INFO: Round 8: 2619415/2619415 AI 98070 AW 5360434 Mem 1.296
+    2020-06-17 06:22:41,349 - INFO: Round 9: 2619415/2619415 AI 99926 AW 5439230 Mem 1.309
+    2020-06-17 06:23:24,497 - INFO: Round 10: 2619415/2619415 AI 101880 AW 5520172 Mem 1.322
+    2020-06-17 06:24:06,469 - INFO: Round 11: 2619415/2619415 AI 103884 AW 5606174 Mem 1.462
+    2020-06-17 06:24:46,017 - INFO: Round 12: 2619415/2619415 AI 105702 AW 5680384 Mem 1.474
+    2020-06-17 06:25:25,446 - INFO: Round 13: 2619415/2619415 AI 107132 AW 5742880 Mem 1.484
+    2020-06-17 06:26:05,743 - INFO: Round 14: 2619415/2619415 AI 108591 AW 5803426 Mem 1.494
+    2020-06-17 06:26:47,253 - INFO: Round 15: 2619415/2619415 AI 110013 AW 5861168 Mem 1.504
+    2020-06-17 06:26:47,253 - INFO: Hit the round limit 15 and terminated ...
+    2020-06-17 06:26:52,467 - INFO: Extending finished.
+    
+    2020-06-17 06:26:52,582 - INFO: Separating filtered fastq file ... 
+    2020-06-17 06:26:52,914 - INFO: Setting '-k 21,55,85,115'
+    2020-06-17 06:26:52,914 - INFO: Assembling using SPAdes ...
+    2020-06-17 06:26:52,922 - INFO: spades.py -t 1  -1 SRR5602600-plastome/filtered_1_paired.fq -2 SRR5602600-plastome/filtered_2_paired.fq --s1 SRR5602600-plastome/filtered_1_unpaired.fq --s2 SRR5602600-plastome/filtered_2_unpaired.fq -k 21,55,85,115 -o SRR5602600-plastome/filtered_spades
+    2020-06-17 06:29:29,338 - INFO: Insert size = 593.543, deviation = 155.031, left quantile = 393, right quantile = 782
+    2020-06-17 06:29:29,338 - INFO: Assembling finished.
+    
+    2020-06-17 06:29:30,722 - INFO: Slimming SRR5602600-plastome/filtered_spades/K115/assembly_graph.fastg finished!
+    2020-06-17 06:29:31,948 - INFO: Slimming SRR5602600-plastome/filtered_spades/K85/assembly_graph.fastg finished!
+    2020-06-17 06:29:33,192 - INFO: Slimming SRR5602600-plastome/filtered_spades/K55/assembly_graph.fastg finished!
+    2020-06-17 06:29:33,193 - INFO: Slimming assembly graphs finished.
+    
+    2020-06-17 06:29:33,193 - INFO: Extracting embplant_pt from the assemblies ...
+    2020-06-17 06:29:33,194 - INFO: Disentangling SRR5602600-plastome/filtered_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg as a circular genome ... 
+    2020-06-17 06:29:33,831 - INFO: Vertex_90758 #copy = 1
+    2020-06-17 06:29:33,832 - INFO: Vertex_90914_90832_88780_87750_89202_91046_90882_90874_91020 #copy = 2
+    2020-06-17 06:29:33,832 - INFO: Vertex_91022_90794_90740_16908_90820_88008_90654_2542_91008 #copy = 1
+    2020-06-17 06:29:33,833 - INFO: Average embplant_pt kmer-coverage = 75.2
+    2020-06-17 06:29:33,833 - INFO: Average embplant_pt base-coverage = 139.2
+    2020-06-17 06:29:33,833 - INFO: Writing output ...
+    2020-06-17 06:29:33,878 - WARNING: More than one circular genome structure produced ...
+    2020-06-17 06:29:33,879 - WARNING: Please check the final result to confirm whether they are simply flip-flop configurations!
+    2020-06-17 06:29:34,306 - INFO: Detecting large repeats (>1000 bp) in PATH1 with IRs detected, Total:LSC:SSC:Repeat(bp) = 155617:86151:18114:25676
+    2020-06-17 06:29:34,306 - INFO: Writing PATH1 of complete embplant_pt to SRR5602600-plastome/embplant_pt.K115.complete.graph1.1.path_sequence.fasta
+    2020-06-17 06:29:34,309 - INFO: Writing PATH2 of complete embplant_pt to SRR5602600-plastome/embplant_pt.K115.complete.graph1.2.path_sequence.fasta
+    2020-06-17 06:29:34,309 - INFO: Writing GRAPH to SRR5602600-plastome/embplant_pt.K115.complete.graph1.selected_graph.gfa
+    2020-06-17 06:29:34,511 - INFO: Writing GRAPH image to SRR5602600-plastome/embplant_pt.K115.complete.graph1.selected_graph.png
+    2020-06-17 06:29:34,512 - INFO: Result status of embplant_pt: circular genome
+    2020-06-17 06:29:34,537 - INFO: Please check the produced assembly image or manually visualize SRR5602600-plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using Bandage to confirm the final result.
+    2020-06-17 06:29:34,537 - INFO: Writing output finished.
+    2020-06-17 06:29:34,538 - INFO: Extracting embplant_pt from the assemblies finished.
+    
+    
+    Total cost 987.39 s
+    Thank you!
+    </pre>
 
   </details>
 
@@ -202,16 +204,14 @@ It should finish with main output files in the output directory `SRR5602600-plas
   * <details>
     <summary><b>embplant_pt.K115.complete.graph1.<a href=#, title="isomer 1">1</a>.path_sequence.fasta</b> &nbsp;&nbsp;&nbsp;&nbsp; assembled plastome</summary>
          
-      > \>91022_90794_90740_16908_90820_88008_90654_2542_91008-,90914_90832_88780_87750_89202_91046_90882_90874_91020-,<a href=#, title="reverse direction of contig 90758, making it different from isomer 2">90758-</a>,90914_90832_88780_87750_89202_91046_90882_90874_91020+(circular)
-      > GTGGGCGAACGACGGGAATTGAACCCGCGCATGGTGGAT..   (155617 bp)
+    <pre>>91022_90794_90740_16908_90820_88008_90654_2542_91008-,90914_90832_88780_87750_89202_91046_90882_90874_91020-,<a href=#, title="reverse direction of contig 90758, making it different from isomer 2">90758-</a>,90914_90832_88780_87750_89202_91046_90882_90874_91020+(circular)<br>GTGGGCGAACGACGGGAATTGAACCCGCGCATGGTGGAT..   (155617 bp)</pre>
 
   </details>
 
   * <details>
     <summary><b>embplant_pt.K115.complete.graph1.<a href=#, title="isomer 2">2</a>.path_sequence.fasta</b> &nbsp;&nbsp;&nbsp;&nbsp; assembled plastome</summary>
          
-      > \>91022_90794_90740_16908_90820_88008_90654_2542_91008-,90914_90832_88780_87750_89202_91046_90882_90874_91020-,<a href=#, title="forward direction of contig 90758, making it different from isomer 1">90758+</a>,90914_90832_88780_87750_89202_91046_90882_90874_91020+(circular)
-      > GTGGGCGAACGACGGGAATTGAACCCGCGCATGGTGGAT..   (155617 bp)
+    <pre>>91022_90794_90740_16908_90820_88008_90654_2542_91008-,90914_90832_88780_87750_89202_91046_90882_90874_91020-,<a href=#, title="forward direction of contig 90758, making it different from isomer 1">90758+</a>,90914_90832_88780_87750_89202_91046_90882_90874_91020+(circular)<br>GTGGGCGAACGACGGGAATTGAACCCGCGCATGGTGGAT..   (155617 bp)</pre>
 
   </details>
 
