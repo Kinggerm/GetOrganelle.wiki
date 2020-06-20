@@ -146,7 +146,7 @@ It should finish with main output files in the output directory `SRR5602600-plas
     <summary><b>filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-embplant_pt-embplant_mt</a>.fastg</b>&nbsp;&nbsp;&nbsp;&nbsp;</summary>
 
     ![](https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/results/SRR5602600-plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.png)
-    Coverages and contig lengths are shown. Chloroplast contigs are manually marked green. GetOrganelle use integrated information (blast hit, coverage, contig connections) to identify those chloroplast contigs, navigate paths to generate the final plastome files (embplant_pt.K115.complete.graph1.*.path_sequence.fasta).
+    Coverages and contig lengths are shown. GetOrganelle use integrated information (blast hit, coverage, contig connections) to identify those chloroplast contigs (green), navigate paths to generate the final plastome files (embplant_pt.K115.complete.graph1.*.path_sequence.fasta).
   </details>
 
   * <details>
