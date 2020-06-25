@@ -19,7 +19,7 @@ Then, conduct the assembly (Memory: ~1.8G; Duration: ~1000 sec):
 
 ## Output
 
-It should finish with main output files in the output directory `SRR5602600-plastome` (click the following items to expand the details):
+It should finish with main output files in the output directory `SRR5602600-plastome` (click the following items to expand the details). In this case, two isomeric plastome sequences are generated, differing in the orientation of SSC. These two isomers both exist in the plant ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [JF Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)) and are both usable. In practice, people usually arbitrarily use the one with a commonly-used order.
 
   * <details>
     <summary><b>get_org.log.txt</b> &nbsp;&nbsp;&nbsp;&nbsp; the log file</summary>
