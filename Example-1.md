@@ -122,7 +122,7 @@ Now, you are expected to see the screen information as follows. You don't need (
 > 2020-05-24 20:37:25,853 - INFO: Writing PATH1 of complete embplant_pt to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.1.path_sequence.fasta<br>
 > 2020-05-24 20:37:25,855 - INFO: Writing PATH2 of complete embplant_pt to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.2.path_sequence.fasta<br>
 > 2020-05-24 20:37:25,855 - INFO: Writing GRAPH to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.gfa<br>
-> 2020-05-24 20:37:26,025 - INFO: Writing GRAPH image to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png<br>
+> 2020-05-24 20:37:26,025 - INFO: Writing GRAPH image to <a href=#, title="Generated when Bandage was added to the $PATH (optional)">Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png</a><br>
 > 2020-05-24 20:37:26,026 - INFO: <a href=#, title="Successful result">Result status of embplant_pt: circular genome</a><br>
 > 2020-05-24 20:37:26,045 - INFO: Please check the produced assembly image or manually visualize Arabidopsis_simulated.plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains overlap, so the real single copy region is actually shorter than the single-copy contig in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage</a> to confirm the final result.<br>
 > 2020-05-24 20:37:26,045 - INFO: Writing output finished.<br>
@@ -156,7 +156,7 @@ You will see the following files in the output directory `Arabidopsis_simulated.
     > L	3158	-	3128	+	115M
   * **embplant_pt.K115.complete.graph1.selected_graph.png** &nbsp;&nbsp;&nbsp;&nbsp; <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains overlap, so the real single copy region is actually shorter than the single-copy contig in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage-visualized</a>
 ![](https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/results/Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png)
-    This file will be generated when `Bandage` was added in the PATH (optional).
+    This file will be generated when `Bandage` was added to the $PATH (optional).
   * **get_org.log.txt** &nbsp;&nbsp;&nbsp;&nbsp; the log file
   * **filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp; the original assembly graph file produced by SPAdes
   * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
