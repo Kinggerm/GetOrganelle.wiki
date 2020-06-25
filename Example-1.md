@@ -156,6 +156,7 @@ You will see the following files in the output directory `Arabidopsis_simulated.
     > L	3158	-	3128	+	115M
   * **embplant_pt.K115.complete.graph1.selected_graph.png** &nbsp;&nbsp;&nbsp;&nbsp; <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains overlap, so the real single copy region is actually shorter than the single-copy contig in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage-visualized</a>
 ![](https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/results/Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png)
+    This file will be generated when `Bandage` was added in the PATH (optional).
   * **get_org.log.txt** &nbsp;&nbsp;&nbsp;&nbsp; the log file
   * **filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp; the original assembly graph file produced by SPAdes
   * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
