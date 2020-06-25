@@ -138,7 +138,7 @@ Explanations are added to highlighted items where you can put your mouse upon to
 ## Output files
 
 
-You will see the following files in the output directory `Arabidopsis_simulated.plastome` to be the main output files. In this case, two isomeric plastome sequences are generated, differing in the orientation of SSC. These two isomers both exist in the plant ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [JF Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)) and are both usable. In practice, people usually arbitrarily use the one with a commonly-used order (e.g. [_Amborella trichopoda_ AJ506156.2](https://www.ncbi.nlm.nih.gov/nuccore/AJ506156.2/)). 
+You will see the following files in the output directory `Arabidopsis_simulated.plastome` to be the main output files. In samples with IRs, two isomeric plastome sequences will be generated, differing in the orientation of SSC. These two isomers both exist in the plant ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [JF Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)) and are both usable. In practice, people usually arbitrarily use the one with a commonly-used order (e.g. [_Arabidopsis thaliana_ NC_000932.1](https://www.ncbi.nlm.nih.gov/nuccore/NC_000932.1/)). 
 
   * **embplant_pt.K115.complete.graph1.<a href=#, title="isomer 1">1</a>.path_sequence.fasta** &nbsp;&nbsp;&nbsp;&nbsp; assembled genome
     > \>3160-,3158-,<a href=#, title="reverse direction of contig 3128">3128-</a>,3158+(circular)<br>
