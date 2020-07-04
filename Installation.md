@@ -10,7 +10,7 @@ After installation of GetOrganelle, you need to download and initialize the defa
 ### 1. Using conda
 
 Install [Anaconda](https://docs.anaconda.com/anaconda/install/) or [Miniconda](https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/index.html). 
-To get the latest stable version of GetOrganelle, execute the following command:
+To get the latest stable version of GetOrganelle from the `bioconda` channel or the `biojj` channel:
 
     conda -c bioconda getorganelle
 
