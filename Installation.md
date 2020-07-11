@@ -95,15 +95,17 @@ At last, install python libraries numpy, scipy, and sympy using [pip](https://pi
 
 ### Updating GetOrganelle
 
-You are always recommended to use the latest stable GetOrganelle version, although you could find all released versions of GetOrganelle [here](https://github.com/Kinggerm/GetOrganelle/releases).
+You are always recommended to use the latest stable GetOrganelle version, although you could find all released versions of GetOrganelle [here](https://github.com/Kinggerm/GetOrganelle/releases). You can check your GetOrganelle version by:
 
-1. If you follow the way of [Using conda](#1-using-conda), to update:
+        get_organelle_from_reads.py --version
+
+1. If you want to update GetOrganelle [Using conda](#1-using-conda):
 
         conda update -c bioconda getorganelle
 
-2. If you follow the way of [Using the setup.py](#2-using-the-setuppy), to update, just do the same thing as the installation process, except that you need to change the version number to the latest one.
+2. If you want to update GetOrganelle [Using the setup.py](#2-using-the-setuppy), just do the same thing as the installation process, except that you need to change the version number to the latest one.
 
-3. If you follow the way of [In situ configuration](#3-in-situ-configuration) with git, go to the directory where you cloned GetOrganelle:
+3. If you want to update GetOrganelle [In situ configuration](#3-in-situ-configuration) with git, go to the directory where you cloned GetOrganelle:
     
         # Supposing you are going to installed it at ~/Applications/bin
         cd ~/Applications/bin/GetOrganelle
