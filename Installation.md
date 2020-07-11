@@ -95,7 +95,7 @@ At last, install python libraries numpy, scipy, and sympy using [pip](https://pi
 
 ### Updating GetOrganelle
 
-You are always recommended to use the latest GetOrganelle, although you could find all versions of GetOrganelle [here](https://github.com/Kinggerm/GetOrganelle/releases).
+You are always recommended to use the latest stable GetOrganelle version, although you could find all released versions of GetOrganelle [here](https://github.com/Kinggerm/GetOrganelle/releases).
 
 1. If you follow the way of [Using conda](#1-using-conda), to update:
 
