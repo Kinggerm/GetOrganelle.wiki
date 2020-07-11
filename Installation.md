@@ -14,7 +14,7 @@ To get the latest stable version of GetOrganelle from the `bioconda` channel or 
 
     conda -c bioconda getorganelle
 
-To get a specific version of GetOrganelle, such as `1.6.4`:
+To get an older version of GetOrganelle, such as `1.6.4`:
 
     conda -c bioconda getorganelle=1.6.4
 
@@ -95,7 +95,7 @@ At last, install python libraries numpy, scipy, and sympy using [pip](https://pi
 
 ### Updating GetOrganelle
 
-You are always recommended to use the latest GetOrganelle, although you could find many old versions of GetOrganelle [here](https://github.com/Kinggerm/GetOrganelle/releases).
+You are always recommended to use the latest GetOrganelle, although you could find all versions of GetOrganelle [here](https://github.com/Kinggerm/GetOrganelle/releases).
 
 1. If you follow the way of [Using conda](#1-using-conda), to update:
 
