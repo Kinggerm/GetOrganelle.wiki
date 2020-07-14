@@ -1,12 +1,18 @@
-We will demonstrate the animal mitogenome assembly using a public real dataset: <br>
-[SRR5201683](https://www.ncbi.nlm.nih.gov/sra/SRR5201683), the WGS dataset of _Myodes glareolus_, a rodent species.
+We will demonstrate the animal mitogenome assembly using a public real dataset,
+[SRR5201683](https://www.ncbi.nlm.nih.gov/sra/SRR5201683). It's a WGS dataset of _Myodes glareolus_, a rodent species.
 
-## Run
 
-Let's download 50M bases of reads from Genbank (Duration: ~30 sec, depending on your internet speed). You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
+
+Let's download 50M bases of reads (ca. 50M bases) from Genbank. You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
 
     fastq-dump --origfmt --split-files -X 250000 --gzip SRR5201683
 
+Alternatively, you can download a reduced dataset from [GetOrganelleGallery](https://github.com/Kinggerm/GetOrganelleGallery) using `wget`:
+    
+    wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5201683_1.fastq.gz
+    wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5201683_2.fastq.gz
+
+## Run
 Then, conduct the assembly (Memory: ~0.3G; Duration: ~70 sec):
 
     get_organelle_from_reads.py -1 SRR5201683_1.fastq.gz -2 SRR5201683_2.fastq.gz -F animal_mt -o SRR5201683-mitogenome -R 10
