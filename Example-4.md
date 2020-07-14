@@ -140,10 +140,15 @@ It should finish with main output files in the output directory `SRR5201683-mito
 
         S	33956	CGAAGGTGTAGAGAACTGATTCTACTAAGGCTTCTCCCGCCCCCT .. (16,438 bp, including an 85-bp overlap)
         L	33956	-	33956	-	85M
-  * **animal_mt.K85.complete.graph1.selected_graph.png** &nbsp;&nbsp;&nbsp;&nbsp; <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains a kmer-length-bp overlap, so the real genome is 85-bp shorter than the contig length in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage-visualized</a>
-![](https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/results/SRR5201683-mitogenome/animal_mt.K85.complete.graph1.selected_graph.png)
 
-Besides, you will find lots of temporary files that you can delete them after a successful assembly:
+  *  <details><summary><b>animal_mt.K85.complete.graph1.selected_graph.png</b> &nbsp;&nbsp;&nbsp;&nbsp;</summary>
+
+      This file will be generated when `Bandage` was added to the $PATH (optional). <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains a kmer-length-bp overlap, so the real genome is 85-bp shorter than the contig length in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage-visualized</a> 
+      ![](https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/results/SRR5201683-mitogenome/animal_mt.K85.complete.graph1.selected_graph.png)
+
+  </details>
+
+<details><summary>Besides, you will find lots of temporary files that you can delete them after a successful assembly:</summary>
 
   * seed &nbsp;&nbsp;&nbsp;&nbsp; subfolder of seed reads and parameter estimation temp files
     * animal_mt.initial.sam &nbsp;&nbsp;&nbsp;&nbsp; mapping alignment
@@ -167,3 +172,4 @@ Besides, you will find lots of temporary files that you can delete them after a 
       * assembly_graph.fastg.extend-animal_mt.csv
       * (other files)
     * (other files) &nbsp;&nbsp;&nbsp;&nbsp; K21, input_dataset.yaml, contigs.fasta, scaffolds.fasta, etc.
+</details>
