@@ -1,7 +1,7 @@
 Here we will demonstrate the animal mitogenome assembly using a public real dataset,
 [SRR5201683](https://www.ncbi.nlm.nih.gov/sra/SRR5201683). It's a WGS dataset of _Myodes glareolus_, a rodent species.
 
-Let's download 50M bases of reads (ca. 50M bases) from Genbank. You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
+Let's download 50M bases of reads from Genbank. You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
 
     fastq-dump --origfmt --split-files -X 250000 --gzip SRR5201683
 
