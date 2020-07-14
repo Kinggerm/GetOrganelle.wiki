@@ -228,12 +228,11 @@ It should finish with main output files in the output directory `SRR5602600-plas
 
   </details>
 
-  * <details>
-    <summary><b>embplant_pt.K115.complete.graph1.selected_graph.png</b> &nbsp;&nbsp;&nbsp;&nbsp;</summary>
+  * <details><summary><b>embplant_pt.K115.complete.graph1.selected_graph.png</b> &nbsp;&nbsp;&nbsp;&nbsp;</summary>
 
-    <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains a kmer-length-bp overlap, so the real genome is 115-bp shorter than the contig length in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage-visualized</a>
-    ![](https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/results/SRR5602600-plastome/embplant_pt.K115.complete.graph1.selected_graph.png)
-    This file will be generated when `Bandage` was added to the $PATH (optional).
+      This file will be generated when `Bandage` was added to the $PATH (optional). <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains a kmer-length-bp overlap, so the real genome is 115-bp shorter than the contig length in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage-visualized</a>
+      ![](https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/results/SRR5602600-plastome/embplant_pt.K115.complete.graph1.selected_graph.png)
+
   </details>
 
 <details><summary>Besides, you will find lots of temporary files that you can delete them after a successful assembly.</summary>
