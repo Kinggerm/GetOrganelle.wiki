@@ -1,6 +1,6 @@
 In this part, we use GetOrganelle to assemble the _Mitragyna speciosa_ chloroplast genome from a real dataset ([Genbank SRA SRR5602600](https://www.ncbi.nlm.nih.gov/sra/SRR5602600)).
 
-## Run
+## Download Reads
 
 Let's download the reads from Genbank (Duration: ~300 sec, depending on your internet speed). You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
 
@@ -12,7 +12,9 @@ Alternatively, you can download a reduced dataset from [GetOrganelleGallery](htt
     wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5602600_2.fastq.gz
     # the same to "fastq-dump --origfmt --split-files --gzip -X 500000 SRR5602600" 
 
-Then, conduct the assembly (Memory: ~1.8G; Duration: ~1000 sec):
+## Run
+
+Conduct the assembly (Memory: ~1.8G; Duration: ~1000 sec):
 
     get_organelle_from_reads.py -1 SRR5602600_1.fastq.gz -2 SRR5602600_2.fastq.gz -o SRR5602600-plastome -R 15 -F embplant_pt
 
