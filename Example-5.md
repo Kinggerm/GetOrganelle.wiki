@@ -1,13 +1,18 @@
-We will demonstrate the fungus mitogenome assembly using a public real dataset: <br>
-[SRR5803928](https://www.ncbi.nlm.nih.gov/sra/SRR5803928), the WGS dataset of _Lactarius trivialis_, a common Basidiomycota fungi species.
+We will demonstrate the fungus mitogenome assembly using a public real dataset,
+[SRR5803928](https://www.ncbi.nlm.nih.gov/sra/SRR5803928). It's a WGS dataset of _Lactarius trivialis_, a common Basidiomycota fungi species.
 
-## Run
-
-Let's download 150M bases of reads from Genbank (Duration: ~60 sec, depending on your internet speed). You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
+Let's download 150M bases of reads from Genbank. You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
 
     fastq-dump --origfmt --split-files -X 500000 --gzip SRR5803928
 
-Then, conduct the assembly (Memory: ~2.5G; Duration: ~140 sec):
+Alternatively, you can download a reduced dataset from [GetOrganelleGallery](https://github.com/Kinggerm/GetOrganelleGallery) using `wget`:
+    
+    wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5803928_1.fastq.gz
+    wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5803928_2.fastq.gz
+
+## Run
+
+Let's conduct the assembly (Memory: ~2.5G; Duration: ~140 sec):
 
     get_organelle_from_reads.py -1 SRR5803928_1.fastq.gz -2 SRR5803928_2.fastq.gz -F fungus_mt -o SRR5803928-mitogenome
 
