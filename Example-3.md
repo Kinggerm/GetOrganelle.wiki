@@ -1,6 +1,6 @@
 In this part, we use GetOrganelle to assemble the _Mitragyna speciosa_ chloroplast genome from a real dataset ([Genbank SRA SRR5602600](https://www.ncbi.nlm.nih.gov/sra/SRR5602600)).
 
-Let's download the reads from Genbank (Duration: ~300 sec, depending on your internet speed). You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
+Let's download the reads (ca. 400M bases) from Genbank. You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
 
     fastq-dump --origfmt --split-files --gzip SRR5602600
 
