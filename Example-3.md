@@ -4,13 +4,13 @@ In this part, we use GetOrganelle to assemble the _Mitragyna speciosa_ chloropla
 
 Let's download the reads from Genbank (Duration: ~300 sec, depending on your internet speed). You have to install sra-tools (https://github.com/ncbi/sra-tools) before you use `fastq-dump`.
 
-    fastq-dump --origfmt --split-files --gzip SRR5201683
+    fastq-dump --origfmt --split-files --gzip SRR5602600
 
 Alternatively, you can download a reduced dataset from [GetOrganelleGallery](https://github.com/Kinggerm/GetOrganelleGallery) using `wget`:
     
     wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5602600_1.fastq.gz
     wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5602600_2.fastq.gz
-    # the same to "fastq-dump --origfmt --split-files --gzip -X 500000 SRR5201683" 
+    # the same to "fastq-dump --origfmt --split-files --gzip -X 500000 SRR5602600" 
 
 Then, conduct the assembly (Memory: ~1.8G; Duration: ~1000 sec):
 
