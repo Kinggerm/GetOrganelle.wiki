@@ -1,0 +1,35 @@
+## Output
+
+### What should I do with incomplete result/"broken assembly graph"?
+
+Please use the recommended commands first and troubleshoot any `ERROR` (installation or running error) before checking instructions below.
+
+1. If the assembly graph is an [organelle-sufficient graph](https://github.com/Kinggerm/GetOrganelle/wiki/Terminology#organelle-sufficient-graph).
+    
+    Use Bandage to visualize the assembly graph (load both the *.fastg and *.csv) to confirm this. In this case, the assembled assembly graph contains the target genome sequence but GetOrganelle did not navigate the right path(s) for you. Generally you do **not** need to **adjust the parameters to rerun the same dataset**, but modify the assembly graph or look for other evidence for disentangling.
+    
+    1.1 If the `WARNING` is `Disentangling timeout` and the organelle contigs in the graph is not inverted-repeat-rich, please increase the time limit e.g. `--disentangle-time-limit 7200`.
+    
+    1.2 If the graph is inverted-repeat-rich, please try to resolve the graph using extra evidence, e.g. mapping with long-insert-sized paired reads or long reads that could spin the repeat region.
+    
+    1.3 If the graph contains many parallel contigs, which may be caused by a mixture of multiple resources (contamination, horizontal transfer between different organelle genomes, or heteroplasmy).
+    * contamination
+    * horizontal transfer between different organelle genomes
+    * heteroplasmy
+    
+2. If the assembly graph is NOT an organelle-sufficient graph.
+
+    2.1 If the graph is near complete (e.g. 1~4 contigs/scaffolds), try following parameter adjustments (helpfulness-decreasingly ranked; most helpful options are marked with ^):
+    * ^ reducing word size (`-w`) if your working environment could supply more memory.
+    * ^ increasing input reads (`--reduce-reads-for-coverage` or `--max-reads`) if reads were reduced by any of these two options, which both could reduce reads usage.
+    * increasing rounds (`-R`). Suggested rounds are sufficient for most samples, unless your sample has extremely low coverage and the seed is highly divergent from the target.
+    * using wider and denser _k_-mer gradient (`-k`)
+    * using a closely related organelle genome as the seed (`-s`) if your reads quality is poor or target coverage is highly uneven.
+    * narrowing extending steps (`-J`/`-M`) 
+    
+    2.2 If the graph is highly fragmented, you can still try above parameter adjustment (see 2.1) but the completeness chance will be very low. For easier downstream analysis, you could use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then use `get_organelle_from_assembly` to extract the gap-containing "complete" organelle genome from the `Graph A'`.
+
+### 
+
+
+
