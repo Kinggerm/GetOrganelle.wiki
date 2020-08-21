@@ -2,7 +2,7 @@
 
 ### What should I do with incomplete result/"broken assembly graph"?
 
-Please use the recommended commands first and troubleshoot any `ERROR` (installation or running error) before checking instructions below.
+Please use the recommended commands first and troubleshoot any `ERROR` (installation or running errors) before checking the instructions below.
 
 1. If the assembly graph is an [organelle-sufficient graph](https://github.com/Kinggerm/GetOrganelle/wiki/Terminology#organelle-sufficient-graph).
     
