@@ -31,7 +31,8 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
 
 ### What are the differences of complete*.1.path_sequence.fasta and complete*.2.path_sequence.fasta output files?
 
-Please check [Issue 22](https://github.com/Kinggerm/GetOrganelle/issues/22)
+Please check [Issue 22](https://github.com/Kinggerm/GetOrganelle/issues/22).
+
 A similar question would be like, "What shall I do if there's "WARNING: Please check the final result to confirm whether they are simply flip-flop configurations"([Issue 5](https://github.com/Kinggerm/GetOrganelle/issues/5#issuecomment-470568496)).
 
 
