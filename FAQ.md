@@ -29,7 +29,9 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
     
     2.2 If the graph is highly fragmented, you can still try above parameter adjustment (see 2.1) but the completeness chance will be very low. For easier downstream analysis, you could use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then use `get_organelle_from_assembly` to extract the gap-containing "complete" organelle genome from the `Graph A'`.
 
-### 
+### What are the differences of complete*.1.path_sequence.fasta and complete*.2.path_sequence.fasta output files/What shall I do if there's "WARNING: Please check the final result to confirm whether they are simply flip-flop configurations! "?
+
+Please check [Issue 22](https://github.com/Kinggerm/GetOrganelle/issues/22) or [Issue 5](https://github.com/Kinggerm/GetOrganelle/issues/5#issuecomment-470568496).
 
 
 
