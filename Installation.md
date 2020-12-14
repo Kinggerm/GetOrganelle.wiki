@@ -30,10 +30,8 @@ Execute following curl commands to download a stable version (see more versions 
     
     # If you want to use the binaries of dependencies (SPAdes, Bowtie2, Blast) from GetOrganelleDep
     cd GetOrganelle
-    # for linux
+    # for linux; replace v1.6.0-linux.tar.gz with v1.6.0-macOS.tar.gz if you are using macOS system
     curl -L https://github.com/Kinggerm/GetOrganelleDep/releases/download/v1.6.0/v1.6.0-linux.tar.gz | tar zx
-    # for macOS
-    # curl -L https://github.com/Kinggerm/GetOrganelleDep/releases/download/v1.6.0/v1.6.0-macOS.tar.gz | tar zx
     
     cd ..
     # Otherwise if you want to install dependencies by yourself in Ubuntu linux
