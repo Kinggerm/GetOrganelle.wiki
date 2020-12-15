@@ -33,11 +33,11 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
 
 If you are assembling plastome with IRs, the assembly result should be two equimolar isomeric sequences ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)), which coexist in plant cells and intuitively differ in the orientation of the SSC region.
 
-_Fig 1. Typical Assembly Graph of a Plastome_
+_Fig 1. Typical Assembly Graph of a Plastome_ ([Issue 22](https://github.com/Kinggerm/GetOrganelle/issues/22)) 
 
 <img src="https://user-images.githubusercontent.com/8598031/66938755-5c7bca80-f074-11e9-9f88-7cf414fa16de.png" width="400" height="400">
 
-Also see [Issue 5](https://github.com/Kinggerm/GetOrganelle/issues/5) & [Issue 22](https://github.com/Kinggerm/GetOrganelle/issues/22). Similar questions: 
+Similar questions: 
 
 * **What shall I do if there's "WARNING: Please check the final result to confirm whether they are simply flip-flop configurations"**([Issue 5](https://github.com/Kinggerm/GetOrganelle/issues/5#issuecomment-470568496)).
 
