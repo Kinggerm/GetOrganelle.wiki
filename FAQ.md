@@ -11,11 +11,13 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
     1.1 If the `WARNING` is `Disentangling timeout` and the organelle contigs in the graph is not inverted-repeat-rich, please increase the time limit e.g. `--disentangle-time-limit 7200`.
     
     1.2 If the graph is inverted-repeat-rich, please try to resolve the graph using extra evidence, e.g. mapping with long-insert-sized paired reads or long reads that could spin the repeat region.
+
+    1.3 If the graph has any contig that has extremely high coverage (e.g. 10 times the average) and GetOrganelle failed to estimate the multiplicity, you can try to increase the maximum kmer value (127 for SPAdes) or do the semi-manual disentanglement in Bandage (see [here](https://v.qq.com/x/page/g0602unrcsf.html) or [here](https://www.youtube.com/watch?v=cXUV7k-F26w)).
     
-    1.3 If the graph contains many parallel contigs, which may be caused by a mixture of multiple resources (contamination, horizontal transfer between different organelle genomes, or heteroplasmy).
-    * contamination
-    * horizontal transfer between different organelle genomes
-    * heteroplasmy
+    1.4 If the graph contains many parallel contigs, which may be caused by a mixture of multiple resources (contamination, horizontal transfer between different organelle genomes, or heteroplasmy). You need to do some semi-manual completion, e.g. manually remove some non-target contigs and then do the completion using `get_organelle_from_assembly.py`.
+    * contamination. Tips: 1) two sets of complete plastome could be found; 2) graph networks around the IR boundaries.
+    * horizontal transfer between different organelle genomes. Tips: 1) comparing to the true target contig, the transferred contig usually has 1) different blast hit in the genbank nucl database; 2) the genes in the transferred contig are more likely to be pseudogenized; 3) the transferred sequence usually have rearrangements which leads to abnormal bridging between the true target contigs.
+    * heteroplasmy.
     
 2. If the assembly graph is NOT an organelle-sufficient graph.
 
