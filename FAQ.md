@@ -31,7 +31,7 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
 
 ### What are the differences of complete*.1.path_sequence.fasta and complete*.2.path_sequence.fasta output files?
 
-If you are assembling plastome with IRs, the assembly result should be two equimolar isomeric sequences ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)), which coexist in plant cells and intuitively differ in the orientation of the SSC region.
+If you are assembling plastome with IRs, the assembly result should be two equimolar isomeric sequences. Both of them are right and coexist in plant ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)). For publication, people tend to use just one of them. You can pick the configuration of which the SSC region is in the same direction with most of your data or outgroup, which makes downstream annotation/analysis easier.
 
 _Fig 1. Typical Assembly Graph of a Plastome_ ([Issue 22](https://github.com/Kinggerm/GetOrganelle/issues/22)) 
 
