@@ -31,4 +31,6 @@
 
 ## [FAQ](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ)
 
+* [General](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#general)
+* [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
 * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#output)
