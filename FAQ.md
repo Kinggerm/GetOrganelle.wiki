@@ -18,6 +18,11 @@ Since `get_organelle_from_reads.py` is conducting de novo assembly, the input se
 
 However, the seed/label database will strongly influence the completeness chance when 1) the coverage is very low or low in some region, or 2) the target organelle genome has very high substitution rate (e.g. animal/fungal mitogenomes). In these cases, using custom databases will increase the assembly completeness chance.
 
+### How many reads shall I input?
+
+In short, input as many reads as you can and `get_organelle_from_reads.py` will automatically estimate the number of reads/read pairs to use, which could be controlled by flags `--max-reads` and `--reduce-reads-for-coverage`.
+When it comes to how many are required, there's no exact answer for all. Different samples have different target read percentages. The default values for `--max-reads` are generally safe for most samples.
+
 ## Output
 
 ### What should I do with incomplete result/"broken assembly graph"?
