@@ -1,3 +1,23 @@
+## General
+
+### Given that `get_organelle_from_reads.py` takes the input/default seed/label sequence, is it still a de novo assembler?
+
+Yes, it is de novo. 
+
+The input seed sequence is only being used as a starter for recruiting more overlapped reads. The recruited reads will further enrich themselves with more overlapped reads without the starter in the following extending rounds. Then all recruited reads will be de novo assembled into an assembly graph. 
+
+The label database is only being used to improve distinguishing among plastome/mitogenome/nuclear sequence in the assembly graph filtering and disentangling process.
+
+This is totally different from the typical genome-guided approaches where aligned reads are stitched into the new genome sequence and where the new genome is reconstructed based on the reference sequence. Here the organelle genome is totally de novo assembled from the actual recruited reads.
+
+## Input
+
+### How does the seed database (-s) and label database (--genes) influence the final result?
+
+Since `get_organelle_from_reads.py` is conducting de novo assembly, the input seed/label database have little impact on the final assembly as long as 1) the assembled organelle genome is complete, 2) the assembled organelle genome is the same type (e.g. pt vs mt) to the input database, 3) the reads is not contaminated.
+
+However, the seed/label database will strongly influence the completeness chance when 1) the coverage is very low or low in some region, or 2) the target organelle genome has very high substitution rate (e.g. animal/fungal mitogenomes). In these cases, using custom databases will increase the assembly completeness chance.
+
 ## Output
 
 ### What should I do with incomplete result/"broken assembly graph"?
