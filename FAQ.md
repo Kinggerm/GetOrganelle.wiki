@@ -1,6 +1,6 @@
 ## General
 
-### Given that `get_organelle_from_reads.py` takes the input/default seed/label sequence, is it still a de novo assembler?
+### Given that get_organelle_from_reads.py takes the input/default seed/label sequence, is it still a de novo assembler?
 
 Yes, it is de novo. 
 
