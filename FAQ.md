@@ -52,7 +52,8 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
     * increasing rounds (`-R`). Suggested rounds are sufficient for most samples, unless your sample has extremely low coverage and the seed is highly divergent from the target.
     * using wider and denser _k_-mer gradient (`-k`)
     * using a closely related organelle genome as the seed (`-s`) if your reads quality is poor or target coverage is highly uneven.
-    * narrowing extending steps (`-J`/`-M`) 
+    * narrowing extending steps (`-J`/`-M`)
+    * send the get_org.log.txt and the assembly graph (*.fastg or *.png with length/depth/name turned on) to us.
     
     2.2 If the graph is highly fragmented, you can still try above parameter adjustment (see 2.1) but the completeness chance will be very low. For easier downstream analysis, you could use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then use `get_organelle_from_assembly` to extract the gap-containing "complete" organelle genome from the `Graph A'`.
 
