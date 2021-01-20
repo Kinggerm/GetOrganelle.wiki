@@ -9,6 +9,7 @@
 
 ## [Initialization](https://github.com/Kinggerm/GetOrganelle/wiki/Initialization)
 
+* [Default Database Directory](https://github.com/Kinggerm/GetOrganelle/wiki/Initialization#default-directory)
 * [Option 1. Initialization from Github](https://github.com/Kinggerm/GetOrganelleDB#option-1-initialization-from-github) - recommended, one-command
 * [Option 2. Initialization using local files](https://github.com/Kinggerm/GetOrganelleDB#option-2-initialization-from-local-files)
 
