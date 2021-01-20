@@ -1,13 +1,13 @@
 ## Installation
 
 There are several generally 3 ways to install GetOrganelle:
-1) [<b>Using conda</b>](#1-using-conda)
-2) [<b>Using the setup.py</b>](#2-using-the-setuppy)
-3) [<b>In situ configuration</b>](#3-in-situ-configuration): for developers.
+Option 1 [<b>Using conda</b>](#option-1-using-conda)
+Option 2 [<b>Using the setup.py</b>](#option-2-using-the-setuppy)
+Option 3 [<b>In situ configuration</b>](#option-3-in-situ-configuration): for developers.
 
 After installation of GetOrganelle, you need to download and initialize the default database as described at [Initialization](https://github.com/Kinggerm/GetOrganelle/wiki/Initialization).
 
-### 1. Using conda
+### Option 1. Using conda
 
 Install [Anaconda](https://docs.anaconda.com/anaconda/install/) or [Miniconda](https://docs.conda.io/projects/continuumio-conda/en/latest/user-guide/install/index.html). 
 To get the latest stable version of GetOrganelle from the `bioconda` channel or the `biojj` channel:
@@ -18,9 +18,9 @@ To get an older version of GetOrganelle, such as `1.6.4`:
 
     conda install -c bioconda getorganelle=1.6.4
 
-### 2. Using the setup.py
+### Option 2. Using the setup.py
 
-Execute following curl commands to download a stable version (see more versions [here](https://github.com/Kinggerm/GetOrganelle/releases)). You can also use [git](https://www.atlassian.com/git/tutorials/install-git) to download the entire GetOrganelle repository as explained later in the [In situ configuration](#3-in-situ-configuration).
+Execute following curl commands to download a stable version (see more versions [here](https://github.com/Kinggerm/GetOrganelle/releases)). You can also use [git](https://www.atlassian.com/git/tutorials/install-git) to download the entire GetOrganelle repository as explained later in the [In situ configuration](#option-3-in-situ-configuration).
 
     # To dowload GetOrganelle using curl and decompress it. 
     # Supposing you download GetOrganelle to ~/Downloads
@@ -52,7 +52,7 @@ Alternatively, if you have Python library setuptools installed (`sudo apt instal
     
 For some fresh linux systems, after above commands you still cannot execute `get_organelle_from_reads.py` in a new terminal directly, meaning `~/.local/bin` was not added to the $PATH, you have to manually add `~/.local/bin` by executing `echo "PATH=~/.local/bin:\$PATH" >> ~/.bashrc`. For fresh MacOS environment with similar situation, for example, if you installed GetOrganelle with `Python 3.6` and find scripts not in the $PATH, please execute `echo "PATH=/Library/Frameworks/Python.framework/Versions/3.6/bin:\$PATH" >> ~/.bash_profile`.
     
-### 3. In situ configuration
+### Option 3. In situ configuration
 
 You could use curl as explained above, however, [git](https://www.atlassian.com/git/tutorials/install-git) would be more suggested for update and version control.
 
@@ -101,13 +101,13 @@ You are always recommended to use the latest stable GetOrganelle version, althou
 
         get_organelle_from_reads.py --version
 
-1. If you want to update GetOrganelle [Using conda](#1-using-conda):
+1. If you want to update GetOrganelle [Using conda](#option-1-using-conda):
 
         conda update -c bioconda getorganelle
 
-2. If you want to update GetOrganelle [Using the setup.py](#2-using-the-setuppy), just do the same thing as the installation process, except that you need to change the version number to the latest one.
+2. If you want to update GetOrganelle [Using the setup.py](#option-2-using-the-setuppy), just do the same thing as the installation process, except that you need to change the version number to the latest one.
 
-3. If you want to update GetOrganelle [In situ configuration](#3-in-situ-configuration) with git, go to the directory where you cloned GetOrganelle:
+3. If you want to update GetOrganelle [In situ configuration](#option-3-in-situ-configuration) with git, go to the directory where you cloned GetOrganelle:
     
         # Supposing you are going to installed it at ~/Applications/bin
         cd ~/Applications/bin/GetOrganelle
@@ -124,7 +124,7 @@ You are always recommended to use the latest stable GetOrganelle version, althou
 
 The installation of requirements and dependencies is already covered in the above 3 ways. This is an illustration of what has been done.
 
-If you are [Using conda](#1-using-conda), conda will cover all the required & optional dependencies except for the Bandage. Otherwise, if you are [Using the setup.py](#2-using-the-setuppy) or using [In situ configuration](#3-in-situ-configuration), you can install (SPAdes, Bowtie2, BLAST+) by yourself (using `apt install spades bowtie2 ncbi-blast+` for Ubuntu) or via GetOrganelleDep as mentioned above. During the installing process mentioned above, GetOrganelle would add those dependencies (SPAdes, Bowtie2, BLAST+) to the GetOrganelle-*.egg rather than to the $PATH, thereby not influence your previously installed version if you have one. For example, if you already installed SPAdes v3.6.2, after installing GetOrganelle with GetOrganelleDep, the spades version for your system would still be v3.6.2, while only GetOrganelle uses the [version in GetOrganelleDep](https://github.com/Kinggerm/GetOrganelleDep/blob/master/linux/SPAdes/share/spades/VERSION). 
+If you are [Using conda](#option-1-using-conda), conda will cover all the required & optional dependencies except for the Bandage. Otherwise, if you are [Using the setup.py](#option-2-using-the-setuppy) or using [In situ configuration](#option-3-in-situ-configuration), you can install (SPAdes, Bowtie2, BLAST+) by yourself (using `apt install spades bowtie2 ncbi-blast+` for Ubuntu) or via GetOrganelleDep as mentioned above. During the installing process mentioned above, GetOrganelle would add those dependencies (SPAdes, Bowtie2, BLAST+) to the GetOrganelle-*.egg rather than to the $PATH, thereby not influence your previously installed version if you have one. For example, if you already installed SPAdes v3.6.2, after installing GetOrganelle with GetOrganelleDep, the spades version for your system would still be v3.6.2, while only GetOrganelle uses the [version in GetOrganelleDep](https://github.com/Kinggerm/GetOrganelleDep/blob/master/linux/SPAdes/share/spades/VERSION). 
 
 "" | ""
 ---------------- | ---------------- 

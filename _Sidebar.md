@@ -2,17 +2,17 @@
 
 ## [Installation](https://github.com/Kinggerm/GetOrganelle/wiki/Installation)
 
-* [1. Use conda](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#1-using-conda)
-* [2. Using the setup.py](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#2-using-the-setuppy)
-* [3. In situ configuration](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#3-in-situ-configuration)
+* [Opt 1. Use conda](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#option-1-using-conda)
+* [Opt 2. Using the setup.py](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#option-2-using-the-setuppy)
+* [Opt 3. In situ configuration](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#option-3-in-situ-configuration)
 * [Updating GetOrganelle](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#updating-getorganelle)
 * [Dependencies](https://github.com/Kinggerm/GetOrganelle/wiki/Installation#requirement--dependencies)
 
 
 ## [Initialization](https://github.com/Kinggerm/GetOrganelle/wiki/Initialization)
 
-* [1. Use Github](https://github.com/Kinggerm/GetOrganelleDB#initialization-from-github)
-* [2. Use local files](https://github.com/Kinggerm/GetOrganelleDB#initialization-from-local-files)
+* [Opt 1. Use Github](https://github.com/Kinggerm/GetOrganelleDB#option-1-initialization-from-github)
+* [Opt 2. Use local files](https://github.com/Kinggerm/GetOrganelleDB#option-2-initialization-from-local-files)
 
 
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
