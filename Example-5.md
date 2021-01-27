@@ -13,6 +13,7 @@ Alternatively, you can download a reduced dataset from [GetOrganelleGallery](htt
     md5sum SRR5803928*.fq.gz
     # 34ffbeb14d0b824b98b04929e828d3f9  SRR5803928_1.fastq.gz
     # d9228260fc3516de38284b252a26ead7  SRR5803928_2.fastq.gz
+    # Please re-download the reads if md5 values unmatched
     
 ## Run
 

@@ -13,6 +13,7 @@ Alternatively, you can download a reduced dataset from [GetOrganelleGallery](htt
     md5sum SRR5201683*.fq.gz
     # 287765e5ef6131f15aaabd2eb227485d  SRR5201683_1.fastq.gz
     # e45bf7f244ce59da9d79b206ca08ff6b  SRR5201683_2.fastq.gz
+    # Please re-download the reads if md5 values unmatched
 
 ## Run
 Then, conduct the assembly (Memory: ~0.3G; Duration: ~70 sec):

@@ -10,9 +10,9 @@ Let's download the reads using `wget` (skip this step if you already have it for
 check the integrity of downloaded file using `md5sum`:
 
     md5sum Arabidopsis_simulated.*.fq.gz
-    # should return following context
     # 935589bc609397f1bfc9c40f571f0f19  Arabidopsis_simulated.1.fq.gz
     # d0f62eed78d2d2c6bed5f5aeaf4a2c11  Arabidopsis_simulated.2.fq.gz
+    # Please re-download the reads if md5 values unmatched
 
 download the seed - the complete plastome of the common bean (_Phaseolus vulgaris_ L.):
     
