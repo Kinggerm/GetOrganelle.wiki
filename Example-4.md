@@ -9,6 +9,10 @@ Alternatively, you can download a reduced dataset from [GetOrganelleGallery](htt
     
     wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5201683_1.fastq.gz
     wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5201683_2.fastq.gz
+    # then check the integrity of downloaded file using md5sum:
+    md5sum SRR5201683*.fq.gz
+    # 287765e5ef6131f15aaabd2eb227485d  SRR5201683_1.fastq.gz
+    # e45bf7f244ce59da9d79b206ca08ff6b  SRR5201683_2.fastq.gz
 
 ## Run
 Then, conduct the assembly (Memory: ~0.3G; Duration: ~70 sec):

@@ -14,6 +14,13 @@ Let's download the reads using `wget`:
     wget https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/reads/Arabidopsis_simulated.1.fq.gz
     wget https://github.com/Kinggerm/GetOrganelleGallery/raw/master/Test/reads/Arabidopsis_simulated.2.fq.gz
 
+then check the integrity of downloaded file using `md5sum`:
+
+    md5sum Arabidopsis_simulated.*.fq.gz
+    # should return following context
+    # 935589bc609397f1bfc9c40f571f0f19  Arabidopsis_simulated.1.fq.gz
+    # d0f62eed78d2d2c6bed5f5aeaf4a2c11  Arabidopsis_simulated.2.fq.gz
+
 then do the plastome assembly:
 
     get_organelle_from_reads.py -1 Arabidopsis_simulated.1.fq.gz -2 Arabidopsis_simulated.2.fq.gz -t 1 -o Arabidopsis_simulated.plastome -F embplant_pt -R 10
