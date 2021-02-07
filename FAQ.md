@@ -53,7 +53,7 @@ or fine-tune the parameters combined with above tunings according to a previous 
 
 Given that there could be a trade-off between success and speed, above tunings may or may not reduce the successful rate. However, as long as the resulting assembly is successful (complete circular), GetOrganelle generally generates consistent assemblies ([Jin et al. 2020](https://doi.org/10.1186/s13059-020-02154-5)), which is great for those who want a quick sample scan. 
 
-Besides, parameters for animal mitogenome assembly have not been fine-tuned well yet to maximize neither the successful rate and the computational efficiency (e.g. the auto-estimated word size may be too small). You are very welcomed to contribute your experience.
+Besides, parameters for animal mitogenome assembly have not been fine-tuned well yet to maximize neither the successful rate nor the computational efficiency (e.g. the auto-estimated word size may be too small). You are very welcomed to contribute your experience.
 
 ## Output
 
