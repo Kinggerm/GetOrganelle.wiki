@@ -1,9 +1,12 @@
 ## Installation
 
 There are several generally 3 ways to install GetOrganelle:
-Option 1 [<b>Using conda</b>](#option-1-using-conda)
-Option 2 [<b>Using the setup.py</b>](#option-2-using-the-setuppy)
-Option 3 [<b>In situ configuration</b>](#option-3-in-situ-configuration): for developers.
+
+* Option 1 [<b>Using conda</b>](#option-1-using-conda)
+
+* Option 2 [<b>Using the setup.py</b>](#option-2-using-the-setuppy)
+
+* Option 3 [<b>In situ configuration</b>](#option-3-in-situ-configuration): for developers.
 
 After installation of GetOrganelle, you need to download and initialize the default database as described at [Initialization](https://github.com/Kinggerm/GetOrganelle/wiki/Initialization).
 
