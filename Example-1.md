@@ -166,7 +166,7 @@ You will see the following files in the output directory `Arabidopsis_simulated.
     This file will be generated when `Bandage` was added to the $PATH (optional).
   * **get_org.log.txt** &nbsp;&nbsp;&nbsp;&nbsp; the log file
   * **filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp; the original assembly graph file produced by SPAdes
-  * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
+  * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg** slimmed intermediate assembly graph &nbsp;&nbsp;&nbsp;&nbsp;
   * **filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; 
 
 Besides, you will find lots of temporary files that you can delete them after a successful assembly:
