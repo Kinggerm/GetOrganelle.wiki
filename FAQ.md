@@ -8,7 +8,7 @@
 - [Output](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#output)
   * [What should I do with incomplete genome?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-should-i-do-with-incomplete-resultbroken-assembly-graph)
   * [What are the differences among *.fasta output files?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-are-the-differences-of-complete1path_sequencefasta-and-complete2path_sequencefasta-output-files) 
-
+  * []
 ## General
 
 ### Given that get_organelle_from_reads.py takes the input/default seed/label sequence, is it still a de novo assembler?
@@ -103,6 +103,18 @@ Similar questions:
 
 * **Why the SSC/LSC region is different from assemblies from other source?**
 
+
+### Why does GetOrganelle generate a "circular genome" for embplant_nr/fungus_nr?
+
+The nuclear ribosomal DNAs generally formed tandem repeats in the following units: `-(ETS-18S-ITS1-5.8S-ITS2-28S-IGS)-`. 
+Ideally, if every two units are connected end-to-end, it can be represented by a circular sequence.
+Practically, short reads assemblies will be also circularized assembly graph if all these regions are concertedly evolved.
+This is how you get the "circular genome" in current GetOrganelle 1.7*.
+
+However, please keep in mind, in a large number of cases, IGS will not be completely concerted, creating complicated bubbles and knots in the assembly graph. 
+Even if concerted, IGS basically cannot be aligned to closely related species, therefore useless for many downstream analysis.
+
+Besides, in a number of cases, ITS will not be completely concertedly evolved, creating complicated bubbles in the assembly graph.
 
 
 ###
