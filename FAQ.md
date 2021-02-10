@@ -8,7 +8,7 @@
 - [Output](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#output)
   * [What should I do with incomplete genome?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-should-i-do-with-incomplete-resultbroken-assembly-graph)
   * [What are the differences among *.fasta output files?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-are-the-differences-of-complete1path_sequencefasta-and-complete2path_sequencefasta-output-files) 
-  * []
+  * [Why "circular genome" for embplant_nr/fungus_nr?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-for-embplant_nrfungus_nr)
 ## General
 
 ### Given that get_organelle_from_reads.py takes the input/default seed/label sequence, is it still a de novo assembler?
