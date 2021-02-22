@@ -1,6 +1,7 @@
 
 - [General](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#general)
   * [Is GetOrganelle a de novo assembler?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#given-that-get_organelle_from_readspy-takes-the-inputdefault-seedlabel-sequence-is-it-still-a-de-novo-assembler)
+  * [How to assemble custom loci?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-assemble-custom-loci)
 - [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
   * [How does the databases influence the final result?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-the-seed-database--s-and-label-database---genes-influence-the-final-result)
   * [How many reads shall I input?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-many-reads-shall-i-input)
@@ -20,6 +21,17 @@ The input seed sequence is only being used as a starter for recruiting more over
 The label database is only being used to improve distinguishing among plastome/mitogenome/nuclear sequence in the assembly graph filtering and disentangling process.
 
 This is totally different from the typical genome-guided approaches where aligned reads are stitched into the new genome sequence and where the new genome is reconstructed based on the reference sequence. Here the organelle genome is totally de novo assembled from the actual recruited reads.
+
+### How to assemble custom loci?
+
+The idea of _mapping and extending_ could be applied to recruiting loci/subgenomes other than listed organelle types (`embplant_pt`, `embplant_mt`, etc). 
+Besides the usual GetOrganelle options, the relevant options you need for assembling custom loci are listed as follows:
+
+  - `-s seed.fasta` (required) Used for initial recruitment, the file `seed.fasta` could be one single sequence or a ton of sequences, preferably sequences from closely related taxa included. Ideally the result will be the set of the loci in `seed.fasta`. For example, you have five complete `rbcL` sequences and two complete `trnL_UAA` sequences in `seed.fasta`, the resulting assembly should be one `rbcL` and one `trnL_UAA`. There is no sequence header preference for `seed.fasta`. Masking the repeats with `N` could alleviate computational burden from irrelevant reads.
+  - `--genes label.fasta` (required) Used for labeling and filtering contigs from assembly, the file `label.fasta` could be similar or even the same to `seed.fasta`, except that the sequence headers are preferably be like `>name type - any_other_info_without_space`, e.g. `>rbcL gene - Amborella_AJ506156_2`.
+  - `--max-extending-len 100` (recommended) Use this option to limit the read extending length approximately. The choice of the value (e.g. 100) largely depends on the the gap/diverged bases you want GetOrganelle to fill in.
+  - `-F anonym` (recommended). # There may be some bugs in some versions, e.g. 1.7.3.3, which are now fixed in 1.7.3.5.
+  - `-P 0` (conditional) This should be chosen on ANY of the following cases, 1) your target has only one or a few copies comparing to the nuclear genome, 2) all of your target loci have relatively short lengths (e.g. < 3000 bp).
 
 ## Input
 
