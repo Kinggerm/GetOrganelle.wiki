@@ -9,6 +9,8 @@ Alternatively, you can download a reduced dataset from [GetOrganelleGallery](htt
     
     wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5201683_1.fastq.gz
     wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5201683_2.fastq.gz
+    # use gitlab if above links fail, e.g. https://gitlab.com/Kinggerm/GetOrganelleGallery/-/raw/master/Test/reads/SRR5201683_1.fastq.gz
+
     # then check the integrity of downloaded file using md5sum:
     md5sum SRR5201683*.fq.gz
     # 287765e5ef6131f15aaabd2eb227485d  SRR5201683_1.fastq.gz
