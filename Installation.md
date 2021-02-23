@@ -35,10 +35,9 @@ Execute following curl commands to download a stable version (see more versions 
     cd GetOrganelle
     # for linux; replace v1.6.0-linux.tar.gz with v1.6.0-macOS.tar.gz if you are using macOS system
     curl -L https://github.com/Kinggerm/GetOrganelleDep/releases/download/v1.6.0/v1.6.0-linux.tar.gz | tar zx
-    
     cd ..
     # Otherwise if you want to install dependencies by yourself in Ubuntu linux
-    # apt install spades bowtie2 ncbi-blast+
+    # apt install spades bowtie2 ncbi-blast+ pigz
     
 install [pip](https://pip.pypa.io/en/stable/installing/) and then install downloaded GetOrganelle with pip.
 
@@ -70,7 +69,7 @@ You could use curl as explained above, however, [git](https://www.atlassian.com/
     git clone git://github.com/Kinggerm/GetOrganelleDep --depth=1
     cd ..
     # Otherwise if you want to install dependencies by yourself in Ubuntu linux
-    # apt install spades bowtie2 ncbi-blast+
+    # apt install spades bowtie2 ncbi-blast+ pigz
     
 use following commands to make GetOrganelle scripts executable
     
