@@ -87,7 +87,7 @@ Now, you are expected to see the screen information as follows. You don't need (
 > 2020-05-24 20:36:50,200 - INFO: Checking seed reads and parameters finished.<br>
 >
 > 2020-05-24 20:36:50,200 - INFO: Making read index ...<br>
-> 2020-05-24 20:36:51,337 - INFO: Mem 0.284 G, <a href=#, title="unique reads for extending used for speeding up extending step, while the filtered reads used for assembly will keep duplicated reads.">178623</a> candidates in all <a href=#, title="=number_of_reads=91563+91563">183126 reads</a><br>
+> 2020-05-24 20:36:51,337 - INFO: Mem 0.284 G, <a href=#, title="unique reads for extending used for speeding up extending step, while the extended reads used for assembly will keep duplicated reads.">178623</a> candidates in all <a href=#, title="=number_of_reads=91563+91563">183126 reads</a><br>
 > 2020-05-24 20:36:51,338 - INFO: Pre-grouping reads ...<br>
 > 2020-05-24 20:36:51,338 - INFO: Setting '--pre-w 86'<br>
 > 2020-05-24 20:36:51,352 - INFO: <a href=#, title="Current memory usage. If python lib psutil was installed, get_organelle_from_read.py will record every memory usage peak.">Mem</a> 0.284 G, 4074/4074 used/duplicated<br>
@@ -103,20 +103,20 @@ Now, you are expected to see the screen information as follows. You don't need (
 > 2020-05-24 20:36:57,698 - INFO: <a href=#, title="There are 5 terminating criteria: &#10;1) no more target reads found, &#10;2) meet the round limit set by '-R', &#10;3) meet the number of words limit set by '--max-n-words', &#10;4) meet the extending length set by '--max-extending-len', &#10;5) one-time keyboard interupt (ctrl+c). &#10;All those criteria (including keyboard interupt) will only stop extending process but not the whole run.">No more reads found and terminated ...</a><br>
 > 2020-05-24 20:36:58,111 - INFO: Extending finished.<br>
 >
-> 2020-05-24 20:36:58,119 - INFO: Separating filtered fastq file ... <br>
+> 2020-05-24 20:36:58,119 - INFO: Separating extended fastq file ... <br>
 > 2020-05-24 20:36:58,237 - INFO: Setting '-k 21,55,85,115'<br>
 > 2020-05-24 20:36:58,237 - INFO: Assembling using SPAdes ...<br>
-> 2020-05-24 20:36:58,245 - INFO: spades.py -t 1  -1 Arabidopsis_simulated.plastome/filtered_1_paired.fq -2 Arabidopsis_simulated.plastome/filtered_2_paired.fq --s1 Arabidopsis_simulated.plastome/filtered_1_unpaired.fq --s2 Arabidopsis_simulated.plastome/filtered_2_unpaired.fq -k 21,55,85,115 -o Arabidopsis_simulated.plastome/filtered_spades<br>
+> 2020-05-24 20:36:58,245 - INFO: spades.py -t 1  -1 Arabidopsis_simulated.plastome/extended_1_paired.fq -2 Arabidopsis_simulated.plastome/extended_2_paired.fq --s1 Arabidopsis_simulated.plastome/extended_1_unpaired.fq --s2 Arabidopsis_simulated.plastome/extended_2_unpaired.fq -k 21,55,85,115 -o Arabidopsis_simulated.plastome/extended_spades<br>
 > 2020-05-24 20:37:21,710 - INFO: Insert size = 499.355, deviation = 9.90921, left quantile = 487, right quantile = 512<br>
 > 2020-05-24 20:37:21,710 - INFO: Assembling finished.<br>
 >
-> 2020-05-24 20:37:22,807 - INFO: Slimming Arabidopsis_simulated.plastome/filtered_spades/K115/assembly_graph.fastg finished!<br>
-> 2020-05-24 20:37:23,859 - INFO: Slimming Arabidopsis_simulated.plastome/filtered_spades/K85/assembly_graph.fastg finished!<br>
-> 2020-05-24 20:37:24,883 - INFO: Slimming Arabidopsis_simulated.plastome/filtered_spades/K55/assembly_graph.fastg finished!<br>
+> 2020-05-24 20:37:22,807 - INFO: Slimming Arabidopsis_simulated.plastome/extended_spades/K115/assembly_graph.fastg finished!<br>
+> 2020-05-24 20:37:23,859 - INFO: Slimming Arabidopsis_simulated.plastome/extended_spades/K85/assembly_graph.fastg finished!<br>
+> 2020-05-24 20:37:24,883 - INFO: Slimming Arabidopsis_simulated.plastome/extended_spades/K55/assembly_graph.fastg finished!<br>
 > 2020-05-24 20:37:24,883 - INFO: <a href=#, title="K21 was skipped for the resulting graph will be too repetitive for most organelle genome. But a k-mer gradient (such as the default '-k 21,55,85,115') is still highly recommended because SPAdes combines the assemblies from multiple k-mers.">Slimming assembly graphs finished.</a><br>
 >
 > 2020-05-24 20:37:24,883 - INFO: Extracting embplant_pt from the assemblies ...<br>
-> 2020-05-24 20:37:24,884 - INFO: Disentangling Arabidopsis_simulated.plastome/filtered_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg</a> as a circular genome ... <br>
+> 2020-05-24 20:37:24,884 - INFO: Disentangling Arabidopsis_simulated.plastome/extended_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg</a> as a circular genome ... <br>
 > 2020-05-24 20:37:25,168 - INFO: Vertex_3128 #copy = 1<br>
 > 2020-05-24 20:37:25,169 - INFO: Vertex_3158 #copy = 2<br>
 > 2020-05-24 20:37:25,169 - INFO: Vertex_3160 #copy = 1<br>
@@ -131,7 +131,7 @@ Now, you are expected to see the screen information as follows. You don't need (
 > 2020-05-24 20:37:25,855 - INFO: Writing GRAPH to Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.gfa<br>
 > 2020-05-24 20:37:26,025 - INFO: Writing GRAPH image to <a href=#, title="Generated when Bandage was added to the $PATH (optional)">Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png</a><br>
 > 2020-05-24 20:37:26,026 - INFO: <a href=#, title="Successful result">Result status of embplant_pt: circular genome</a><br>
-> 2020-05-24 20:37:26,045 - INFO: Please check the produced assembly image or manually visualize Arabidopsis_simulated.plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains overlap, so the real single copy region is actually shorter than the single-copy contig in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage</a> to confirm the final result.<br>
+> 2020-05-24 20:37:26,045 - INFO: Please check the produced assembly image or manually visualize Arabidopsis_simulated.plastome/extended_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using <a href=#, title="Tips for Bandage visualization: &#10;1) The coverage is kmer-coverage not base-coverage. &#10;2) The contig size contains overlap, so the real single copy region is actually shorter than the single-copy contig in the graph. &#10;3) The concomitant cognominal *.csv file provides not only 'database' but also 'loci' and other information under the 'Node labels - CSV data', which helps manual completion.">Bandage</a> to confirm the final result.<br>
 > 2020-05-24 20:37:26,045 - INFO: Writing output finished.<br>
 > 2020-05-24 20:37:26,046 - INFO: Extracting embplant_pt from the assemblies finished.<br>
 >
@@ -165,9 +165,9 @@ You will see the following files in the output directory `Arabidopsis_simulated.
 ![](https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/results/Arabidopsis_simulated.plastome/embplant_pt.K115.complete.graph1.selected_graph.png)
     This file will be generated when `Bandage` was added to the $PATH (optional).
   * **get_org.log.txt** &nbsp;&nbsp;&nbsp;&nbsp; the log file
-  * **filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp; the original assembly graph file produced by SPAdes
-  * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg** slimmed intermediate assembly graph &nbsp;&nbsp;&nbsp;&nbsp;
-  * **filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; 
+  * **extended_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp; the original assembly graph file produced by SPAdes
+  * **extended_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;In this chloroplast genome assembly case, it keep both plastome and mitogenome associated contigs for downstream separation">extend-embplant_pt-embplant_mt</a>.fastg** slimmed intermediate assembly graph &nbsp;&nbsp;&nbsp;&nbsp;
+  * **extended_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; 
 
 Besides, you will find lots of temporary files that you can delete them after a successful assembly:
 
@@ -175,11 +175,11 @@ Besides, you will find lots of temporary files that you can delete them after a 
     * embplant_pt.initial.sam &nbsp;&nbsp;&nbsp;&nbsp; mapping alignment
     * embplant_pt.initial.fq &nbsp;&nbsp;&nbsp;&nbsp; seed reads used for read extending
     * embplant_pt.initial.fq.spades &nbsp;&nbsp;&nbsp;&nbsp; used for parameter estimation, draft assembly
-  * filtered_1_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
-  * filtered_1_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
-  * filtered_2_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
-  * filtered_2_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
-  * filtered_spades &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
+  * extended_1_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
+  * extended_1_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
+  * extended_2_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
+  * extended_2_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
+  * extended_spades &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
     * scaffolds.paths
     * assembly_graph_with_scaffolds.gfa
     * assembly_graph.fastg

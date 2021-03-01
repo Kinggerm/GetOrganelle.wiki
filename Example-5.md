@@ -94,20 +94,20 @@ It should finish with main output files in the output directory `SRR5803928-mito
       > 2020-06-05 05:03:50,276 - INFO: No more reads found and terminated ...<br>
       > 2020-06-05 05:03:51,827 - INFO: Extending finished.<br>
       > <br>
-      > 2020-06-05 05:03:51,857 - INFO: Separating filtered fastq file ... <br>
+      > 2020-06-05 05:03:51,857 - INFO: Separating extended fastq file ... <br>
       > 2020-06-05 05:03:52,134 - INFO: Setting '-k 21,55,85,115'<br>
       > 2020-06-05 05:03:52,134 - INFO: Assembling using SPAdes ...<br>
-      > 2020-06-05 05:03:52,151 - INFO: spades.py -t 1  -1 SRR5803928-mitogenome/filtered_1_paired.fq -2 SRR5803928-mitogenome/filtered_2_paired.fq --s1 SRR5803928-mitogenome/filtered_1_unpaired.fq --s2 SRR5803928-mitogenome/filtered_2_unpaired.fq -k 21,55,85,115 -o SRR5803928-mitogenome/filtered_spades<br>
+      > 2020-06-05 05:03:52,151 - INFO: spades.py -t 1  -1 SRR5803928-mitogenome/extended_1_paired.fq -2 SRR5803928-mitogenome/extended_2_paired.fq --s1 SRR5803928-mitogenome/extended_1_unpaired.fq --s2 SRR5803928-mitogenome/extended_2_unpaired.fq -k 21,55,85,115 -o SRR5803928-mitogenome/extended_spades<br>
       > 2020-06-05 05:04:51,891 - INFO: Insert size = 362.691, deviation = 14.9387, left quantile = 344, right quantile = 382<br>
       > 2020-06-05 05:04:51,891 - INFO: Assembling finished.<br>
       > <br>
-      > 2020-06-05 05:04:53,119 - INFO: Slimming SRR5803928-mitogenome/filtered_spades/K115/assembly_graph.fastg finished!<br>
-      > 2020-06-05 05:04:54,110 - INFO: Slimming SRR5803928-mitogenome/filtered_spades/K85/assembly_graph.fastg finished!<br>
-      > 2020-06-05 05:04:55,148 - INFO: Slimming SRR5803928-mitogenome/filtered_spades/K55/assembly_graph.fastg finished!<br>
+      > 2020-06-05 05:04:53,119 - INFO: Slimming SRR5803928-mitogenome/extended_spades/K115/assembly_graph.fastg finished!<br>
+      > 2020-06-05 05:04:54,110 - INFO: Slimming SRR5803928-mitogenome/extended_spades/K85/assembly_graph.fastg finished!<br>
+      > 2020-06-05 05:04:55,148 - INFO: Slimming SRR5803928-mitogenome/extended_spades/K55/assembly_graph.fastg finished!<br>
       > 2020-06-05 05:04:55,148 - INFO: Slimming assembly graphs finished.<br>
       > <br>
       > 2020-06-05 05:04:55,148 - INFO: Extracting fungus_mt from the assemblies ...<br>
-      > 2020-06-05 05:04:55,149 - INFO: Disentangling SRR5803928-mitogenome/filtered_spades/K115/assembly_graph.fastg.extend-fungus_mt.fastg as a circular genome ... <br>
+      > 2020-06-05 05:04:55,149 - INFO: Disentangling SRR5803928-mitogenome/extended_spades/K115/assembly_graph.fastg.extend-fungus_mt.fastg as a circular genome ... <br>
       > 2020-06-05 05:04:55,154 - INFO: Average fungus_mt kmer-coverage = 67.3<br>
       > 2020-06-05 05:04:55,154 - INFO: Average fungus_mt base-coverage = 280.3<br>
       > 2020-06-05 05:04:55,154 - INFO: Writing output ...<br>
@@ -115,7 +115,7 @@ It should finish with main output files in the output directory `SRR5803928-mito
       > 2020-06-05 05:04:55,173 - INFO: Writing GRAPH to SRR5803928-mitogenome/fungus_mt.K115.complete.graph1.selected_graph.gfa<br>
       > 2020-06-05 05:04:55,298 - INFO: Writing GRAPH image to SRR5803928-mitogenome/fungus_mt.K115.complete.graph1.selected_graph.png<br>
       > 2020-06-05 05:04:55,299 - INFO: Result status of fungus_mt: circular genome<br>
-      > 2020-06-05 05:04:55,346 - INFO: Please check the produced assembly image or manually visualize SRR5803928-mitogenome/filtered_K115.assembly_graph.fastg.extend-fungus_mt.fastg using Bandage to confirm the final result.<br>
+      > 2020-06-05 05:04:55,346 - INFO: Please check the produced assembly image or manually visualize SRR5803928-mitogenome/extended_K115.assembly_graph.fastg.extend-fungus_mt.fastg using Bandage to confirm the final result.<br>
       > 2020-06-05 05:04:55,347 - INFO: Writing output finished.<br>
       > 2020-06-05 05:04:55,347 - INFO: Extracting fungus_mt from the assemblies finished.<br>
       > <br>
@@ -124,9 +124,9 @@ It should finish with main output files in the output directory `SRR5803928-mito
       > Thank you!
   </details>
 
-  * **filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
-  * **filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-fungus_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
-  * **filtered_K115.assembly_graph.fastg.extend-fungus_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; 
+  * **extended_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
+  * **extended_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-fungus_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
+  * **extended_K115.assembly_graph.fastg.extend-fungus_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; 
 
         EDGE	database	loci	loci_gene_sequential	loci_sequential	details
         34718	fungus_mt	ai4,ai5,ai7,atp6,atp8,atp9,bi2,bi3,bi4,cob,cox1,cox2,cox3,cytb,nad1,nad2,nad3,nad4,nad4L,nad5,nad6,rrnL,rrnS	cox3>>atp9>>nad4>>cox1>>ai7>>ai5>>ai4>>cox1>>atp6>>nad3>>nad2>>rrnS>>nad1>>nad6>>rrnL>>cob>>cytb>>bi4>>bi3>>bi2>>cox2>>atp8>>nad5>>nad4L>>nad4>>34718	cox3>>atp9>>nad4>>cox1>>ai7>>ai5>>ai4>>cox1>>atp6>>nad3>>nad2>>rrnS>>nad1>>nad6>>rrnL>>cob>>cytb>>bi4>>bi3>>bi2>>cox2>>atp8>>nad5>>nad4L>>nad4>>34718	cox3(170-978,fungus_mt)>>atp9(2991-3212,fungus_mt)>>nad4(5057-6508,fungus_mt)>>cox1(7597-8905,fungus_mt)>>ai7(8079-8905,fungus_mt)>>ai5(8228-8905,fungus_mt)>>ai4(8323-8905,fungus_mt)>>cox1(11551-11829,fungus_mt)>>atp6(12338-13108,fungus_mt)>>nad3(17498-17872,fungus_mt)>>nad2(17872-19521,fungus_mt)>>rrnS(20417-22232,fungus_mt)>>nad1(22984-24000,fungus_mt)>>nad6(25463-26074,fungus_mt)>>rrnL(29778-32912,fungus_mt)>>cob(36281-37435,fungus_mt)>>cytb(36551-37411,fungus_mt)>>bi4(36689-37355,fungus_mt)>>bi3(36928-37355,fungus_mt)>>bi2(37066-37355,fungus_mt)>>cox2(38347-39095,fungus_mt)>>atp8(39561-39713,fungus_mt)>>nad5(39970-41964,fungus_mt)>>nad4L(41970-42236,fungus_mt)>>nad4(41985-42236,fungus_mt)>>34718
@@ -151,11 +151,11 @@ It should finish with main output files in the output directory `SRR5803928-mito
     * fungus_mt.initial.sam &nbsp;&nbsp;&nbsp;&nbsp; mapping alignment
     * fungus_mt.initial.fq &nbsp;&nbsp;&nbsp;&nbsp; seed reads used for read extending
     * fungus_mt.initial.fq.spades &nbsp;&nbsp;&nbsp;&nbsp; used for parameter estimation, draft assembly
-  * filtered_1_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
-  * filtered_1_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
-  * filtered_2_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
-  * filtered_2_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
-  * filtered_spades &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
+  * extended_1_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
+  * extended_1_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
+  * extended_2_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
+  * extended_2_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
+  * extended_spades &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
     * scaffolds.paths
     * assembly_graph_with_scaffolds.gfa
     * assembly_graph.fastg

@@ -102,20 +102,20 @@ then do the plastome assembly:
 > 2020-05-25 07:18:46,056 - INFO: No more reads found and terminated ...<br>
 > 2020-05-25 07:18:46,433 - INFO: Extending finished.<br>
 >
-> 2020-05-25 07:18:46,439 - INFO: Separating filtered fastq file ... <br>
+> 2020-05-25 07:18:46,439 - INFO: Separating extended fastq file ... <br>
 > 2020-05-25 07:18:46,557 - INFO: Setting '-k 21,55,85,115'<br>
 > 2020-05-25 07:18:46,558 - INFO: Assembling using SPAdes ...<br>
-> 2020-05-25 07:18:46,564 - INFO: spades.py -t 1  -1 Arabidopsis_simulated.plastome-user.seed/filtered_1_paired.fq -2 Arabidopsis_simulated.plastome-user.seed/filtered_2_paired.fq --s1 Arabidopsis_simulated.plastome-user.seed/filtered_1_unpaired.fq --s2 Arabidopsis_simulated.plastome-user.seed/filtered_2_unpaired.fq -k 21,55,85,115 -o Arabidopsis_simulated.plastome-user.seed/filtered_spades<br>
+> 2020-05-25 07:18:46,564 - INFO: spades.py -t 1  -1 Arabidopsis_simulated.plastome-user.seed/extended_1_paired.fq -2 Arabidopsis_simulated.plastome-user.seed/extended_2_paired.fq --s1 Arabidopsis_simulated.plastome-user.seed/extended_1_unpaired.fq --s2 Arabidopsis_simulated.plastome-user.seed/extended_2_unpaired.fq -k 21,55,85,115 -o Arabidopsis_simulated.plastome-user.seed/extended_spades<br>
 > 2020-05-25 07:19:10,083 - INFO: Insert size = 499.35, deviation = 9.89013, left quantile = 487, right quantile = 512<br>
 > 2020-05-25 07:19:10,083 - INFO: Assembling finished.<br>
 >
-> 2020-05-25 07:19:11,193 - INFO: Slimming Arabidopsis_simulated.plastome-user.seed/filtered_spades/K115/assembly_graph.fastg finished!<br>
-> 2020-05-25 07:19:12,236 - INFO: Slimming Arabidopsis_simulated.plastome-user.seed/filtered_spades/K85/assembly_graph.fastg finished!<br>
-> 2020-05-25 07:19:13,262 - INFO: Slimming Arabidopsis_simulated.plastome-user.seed/filtered_spades/K55/assembly_graph.fastg finished!<br>
+> 2020-05-25 07:19:11,193 - INFO: Slimming Arabidopsis_simulated.plastome-user.seed/extended_spades/K115/assembly_graph.fastg finished!<br>
+> 2020-05-25 07:19:12,236 - INFO: Slimming Arabidopsis_simulated.plastome-user.seed/extended_spades/K85/assembly_graph.fastg finished!<br>
+> 2020-05-25 07:19:13,262 - INFO: Slimming Arabidopsis_simulated.plastome-user.seed/extended_spades/K55/assembly_graph.fastg finished!<br>
 > 2020-05-25 07:19:13,263 - INFO: Slimming assembly graphs finished.<br>
 >
 > 2020-05-25 07:19:13,263 - INFO: Extracting embplant_pt from the assemblies ...<br>
-> 2020-05-25 07:19:13,264 - INFO: Disentangling Arabidopsis_simulated.plastome-user.seed/filtered_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg as a circular genome ... <br>
+> 2020-05-25 07:19:13,264 - INFO: Disentangling Arabidopsis_simulated.plastome-user.seed/extended_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg as a circular genome ... <br>
 > 2020-05-25 07:19:13,508 - INFO: Vertex_2910 #copy = 1<br>
 > 2020-05-25 07:19:13,508 - INFO: Vertex_2936 #copy = 2<br>
 > 2020-05-25 07:19:13,508 - INFO: Vertex_2938 #copy = 1<br>
@@ -130,7 +130,7 @@ then do the plastome assembly:
 > 2020-05-25 07:19:14,311 - INFO: Writing GRAPH to Arabidopsis_simulated.plastome-user.seed/embplant_pt.K115.complete.graph1.selected_graph.gfa<br>
 > 2020-05-25 07:19:14,485 - INFO: Writing GRAPH image to Arabidopsis_simulated.plastome-user.seed/embplant_pt.K115.complete.graph1.selected_graph.png<br>
 > 2020-05-25 07:19:14,485 - INFO: Result status of embplant_pt: circular genome<br>
-> 2020-05-25 07:19:14,501 - INFO: Please check the produced assembly image or manually visualize Arabidopsis_simulated.plastome-user.seed/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using Bandage to confirm the final result.<br>
+> 2020-05-25 07:19:14,501 - INFO: Please check the produced assembly image or manually visualize Arabidopsis_simulated.plastome-user.seed/extended_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using Bandage to confirm the final result.<br>
 > 2020-05-25 07:19:14,502 - INFO: Writing output finished.<br>
 > 2020-05-25 07:19:14,502 - INFO: Extracting embplant_pt from the assemblies finished.<br>
 >

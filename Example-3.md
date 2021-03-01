@@ -106,20 +106,20 @@ It should finish with main output files in the output directory `SRR5602600-plas
     2020-06-17 06:26:47,253 - INFO: Hit the round limit 15 and terminated ...
     2020-06-17 06:26:52,467 - INFO: Extending finished.
     
-    2020-06-17 06:26:52,582 - INFO: Separating filtered fastq file ... 
+    2020-06-17 06:26:52,582 - INFO: Separating extended fastq file ... 
     2020-06-17 06:26:52,914 - INFO: Setting '-k 21,55,85,115'
     2020-06-17 06:26:52,914 - INFO: Assembling using SPAdes ...
-    2020-06-17 06:26:52,922 - INFO: spades.py -t 1  -1 SRR5602600-plastome/filtered_1_paired.fq -2 SRR5602600-plastome/filtered_2_paired.fq --s1 SRR5602600-plastome/filtered_1_unpaired.fq --s2 SRR5602600-plastome/filtered_2_unpaired.fq -k 21,55,85,115 -o SRR5602600-plastome/filtered_spades
+    2020-06-17 06:26:52,922 - INFO: spades.py -t 1  -1 SRR5602600-plastome/extended_1_paired.fq -2 SRR5602600-plastome/extended_2_paired.fq --s1 SRR5602600-plastome/extended_1_unpaired.fq --s2 SRR5602600-plastome/extended_2_unpaired.fq -k 21,55,85,115 -o SRR5602600-plastome/extended_spades
     2020-06-17 06:29:29,338 - INFO: Insert size = 593.543, deviation = 155.031, left quantile = 393, right quantile = 782
     2020-06-17 06:29:29,338 - INFO: Assembling finished.
     
-    2020-06-17 06:29:30,722 - INFO: Slimming SRR5602600-plastome/filtered_spades/K115/assembly_graph.fastg finished!
-    2020-06-17 06:29:31,948 - INFO: Slimming SRR5602600-plastome/filtered_spades/K85/assembly_graph.fastg finished!
-    2020-06-17 06:29:33,192 - INFO: Slimming SRR5602600-plastome/filtered_spades/K55/assembly_graph.fastg finished!
+    2020-06-17 06:29:30,722 - INFO: Slimming SRR5602600-plastome/extended_spades/K115/assembly_graph.fastg finished!
+    2020-06-17 06:29:31,948 - INFO: Slimming SRR5602600-plastome/extended_spades/K85/assembly_graph.fastg finished!
+    2020-06-17 06:29:33,192 - INFO: Slimming SRR5602600-plastome/extended_spades/K55/assembly_graph.fastg finished!
     2020-06-17 06:29:33,193 - INFO: Slimming assembly graphs finished.
     
     2020-06-17 06:29:33,193 - INFO: Extracting embplant_pt from the assemblies ...
-    2020-06-17 06:29:33,194 - INFO: Disentangling SRR5602600-plastome/filtered_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg as a circular genome ... 
+    2020-06-17 06:29:33,194 - INFO: Disentangling SRR5602600-plastome/extended_spades/K115/assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg as a circular genome ... 
     2020-06-17 06:29:33,831 - INFO: Vertex_90758 #copy = 1
     2020-06-17 06:29:33,832 - INFO: Vertex_90914_90832_88780_87750_89202_91046_90882_90874_91020 #copy = 2
     2020-06-17 06:29:33,832 - INFO: Vertex_91022_90794_90740_16908_90820_88008_90654_2542_91008 #copy = 1
@@ -134,7 +134,7 @@ It should finish with main output files in the output directory `SRR5602600-plas
     2020-06-17 06:29:34,309 - INFO: Writing GRAPH to SRR5602600-plastome/embplant_pt.K115.complete.graph1.selected_graph.gfa
     2020-06-17 06:29:34,511 - INFO: Writing GRAPH image to SRR5602600-plastome/embplant_pt.K115.complete.graph1.selected_graph.png
     2020-06-17 06:29:34,512 - INFO: Result status of embplant_pt: circular genome
-    2020-06-17 06:29:34,537 - INFO: Please check the produced assembly image or manually visualize SRR5602600-plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using Bandage to confirm the final result.
+    2020-06-17 06:29:34,537 - INFO: Please check the produced assembly image or manually visualize SRR5602600-plastome/extended_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.fastg using Bandage to confirm the final result.
     2020-06-17 06:29:34,537 - INFO: Writing output finished.
     2020-06-17 06:29:34,538 - INFO: Extracting embplant_pt from the assemblies finished.
     
@@ -146,18 +146,18 @@ It should finish with main output files in the output directory `SRR5602600-plas
   </details>
 
   * <details>
-    <summary><b>filtered_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg &nbsp;&nbsp;&nbsp;&nbsp;</b></summary>
+    <summary><b>extended_<a href=#, title="resulting from kmer 115, depending on which kmer generated the complete organelle genome">K115</a>.assembly_graph.fastg &nbsp;&nbsp;&nbsp;&nbsp;</b></summary>
   </details>
 
   * <details>
-    <summary><b>filtered_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-embplant_pt-embplant_mt</a>.fastg</b>&nbsp;&nbsp;&nbsp;&nbsp;</summary>
+    <summary><b>extended_K115.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-embplant_pt-embplant_mt</a>.fastg</b>&nbsp;&nbsp;&nbsp;&nbsp;</summary>
 
-    ![](https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/results/SRR5602600-plastome/filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.png)
+    ![](https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/results/SRR5602600-plastome/extended_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.png)
     Coverages and lengths of contigs are shown. GetOrganelle use integrated information (blast hit, coverage, contig connections) to identify those chloroplast contigs (green), navigate paths to generate the final plastome files (embplant_pt.K115.complete.graph1.*.path_sequence.fasta).
   </details>
 
   * <details>
-    <summary><b>filtered_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a></b> &nbsp;&nbsp;&nbsp;&nbsp; </summary>
+    <summary><b>extended_K115.assembly_graph.fastg.extend-embplant_pt-embplant_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a></b> &nbsp;&nbsp;&nbsp;&nbsp; </summary>
 
         EDGE	database	loci	loci_gene_sequential	loci_sequential	details
         16908	embplant_pt	petA	petA>>90820	petA>>90820	petA(1-126,embplant_pt)>>90820
@@ -246,11 +246,11 @@ It should finish with main output files in the output directory `SRR5602600-plas
     * embplant_pt.initial.sam &nbsp;&nbsp;&nbsp;&nbsp; mapping alignment
     * embplant_pt.initial.fq &nbsp;&nbsp;&nbsp;&nbsp; seed reads used for read extending
     * embplant_pt.initial.fq.spades &nbsp;&nbsp;&nbsp;&nbsp; used for parameter estimation, draft assembly
-  * **filtered_1_paired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
-  * **filtered_1_unpaired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
-  * **filtered_2_paired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
-  * **filtered_2_unpaired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
-  * **filtered_spades** &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
+  * **extended_1_paired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
+  * **extended_1_unpaired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
+  * **extended_2_paired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
+  * **extended_2_unpaired.fq** &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
+  * **extended_spades** &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
     * scaffolds.paths
     * assembly_graph_with_scaffolds.gfa
     * assembly_graph.fastg

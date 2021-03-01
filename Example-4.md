@@ -98,19 +98,19 @@ It should finish with main output files in the output directory `SRR5201683-mito
       > 2020-06-06 05:51:08,035 - INFO: Hit the round limit 10 and terminated ...<br>
       > 2020-06-06 05:51:08,729 - INFO: Extending finished.<br>
       > <br>
-      > 2020-06-06 05:51:08,742 - INFO: Separating filtered fastq file ... <br>
+      > 2020-06-06 05:51:08,742 - INFO: Separating extended fastq file ... <br>
       > 2020-06-06 05:51:08,941 - INFO: Setting '-k 21,55,85'<br>
       > 2020-06-06 05:51:08,941 - INFO: Assembling using SPAdes ...<br>
-      > 2020-06-06 05:51:08,947 - INFO: spades.py -t 1  -1 SRR5201683-mitogenome/filtered_1_paired.fq -2 SRR5201683-mitogenome/filtered_2_paired.fq --s1 SRR5201683-mitogenome/filtered_1_unpaired.fq --s2 SRR5201683-mitogenome/filtered_2_unpaired.fq -k 21,55,85 -o SRR5201683-mitogenome/filtered_spades<br>
+      > 2020-06-06 05:51:08,947 - INFO: spades.py -t 1  -1 SRR5201683-mitogenome/extended_1_paired.fq -2 SRR5201683-mitogenome/extended_2_paired.fq --s1 SRR5201683-mitogenome/extended_1_unpaired.fq --s2 SRR5201683-mitogenome/extended_2_unpaired.fq -k 21,55,85 -o SRR5201683-mitogenome/extended_spades<br>
       > 2020-06-06 05:51:31,237 - INFO: Insert size = 246.309, deviation = 82.1998, left quantile = 156, right quantile = 355<br>
       > 2020-06-06 05:51:31,237 - INFO: Assembling finished.<br>
       > <br>
-      > 2020-06-06 05:51:32,470 - INFO: Slimming SRR5201683-mitogenome/filtered_spades/K85/assembly_graph.fastg finished!<br>
-      > 2020-06-06 05:51:33,660 - INFO: Slimming SRR5201683-mitogenome/filtered_spades/K55/assembly_graph.fastg finished!<br>
+      > 2020-06-06 05:51:32,470 - INFO: Slimming SRR5201683-mitogenome/extended_spades/K85/assembly_graph.fastg finished!<br>
+      > 2020-06-06 05:51:33,660 - INFO: Slimming SRR5201683-mitogenome/extended_spades/K55/assembly_graph.fastg finished!<br>
       > 2020-06-06 05:51:33,660 - INFO: Slimming assembly graphs finished.<br>
       > <br>
       > 2020-06-06 05:51:33,661 - INFO: Extracting animal_mt from the assemblies ...<br>
-      > 2020-06-06 05:51:33,662 - INFO: Disentangling SRR5201683-mitogenome/filtered_spades/K85/assembly_graph.fastg.extend-animal_mt.fastg as a circular genome ... <br>
+      > 2020-06-06 05:51:33,662 - INFO: Disentangling SRR5201683-mitogenome/extended_spades/K85/assembly_graph.fastg.extend-animal_mt.fastg as a circular genome ... <br>
       > 2020-06-06 05:51:33,668 - INFO: Average animal_mt kmer-coverage = 67.5<br>
       > 2020-06-06 05:51:33,668 - INFO: Average animal_mt base-coverage = 450.6<br>
       > 2020-06-06 05:51:33,668 - INFO: Writing output ...<br>
@@ -118,7 +118,7 @@ It should finish with main output files in the output directory `SRR5201683-mito
       > 2020-06-06 05:51:33,676 - INFO: Writing GRAPH to SRR5201683-mitogenome/animal_mt.K85.complete.graph1.selected_graph.gfa<br>
       > 2020-06-06 05:51:33,761 - INFO: Writing GRAPH image to SRR5201683-mitogenome/animal_mt.K85.complete.graph1.selected_graph.png<br>
       > 2020-06-06 05:51:33,762 - INFO: Result status of animal_mt: circular genome<br>
-      > 2020-06-06 05:51:33,777 - INFO: Please check the produced assembly image or manually visualize SRR5201683-mitogenome/filtered_K85.assembly_graph.fastg.extend-animal_mt.fastg using Bandage to confirm the final result.<br>
+      > 2020-06-06 05:51:33,777 - INFO: Please check the produced assembly image or manually visualize SRR5201683-mitogenome/extended_K85.assembly_graph.fastg.extend-animal_mt.fastg using Bandage to confirm the final result.<br>
       > 2020-06-06 05:51:33,777 - INFO: Writing output finished.<br>
       > 2020-06-06 05:51:33,778 - INFO: Extracting animal_mt from the assemblies finished.<br>
       > <br>
@@ -129,9 +129,9 @@ It should finish with main output files in the output directory `SRR5201683-mito
       
   </details>
 
-  * **filtered_<a href=#, title="resulting from kmer 85, depending on which kmer generated the complete organelle genome">K85</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
-  * **filtered_K85.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-animal_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
-  * **filtered_K85.assembly_graph.fastg.extend-animal_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; 
+  * **extended_<a href=#, title="resulting from kmer 85, depending on which kmer generated the complete organelle genome">K85</a>.assembly_graph.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
+  * **extended_K85.assembly_graph.fastg.<a href=#, title="Indicating that this file keeps all target associated contigs (target-hitting contigs and their connected contigs).&#10;">extend-animal_mt</a>.fastg** &nbsp;&nbsp;&nbsp;&nbsp;
+  * **extended_K85.assembly_graph.fastg.extend-animal_mt.<a href=#, title="A TAB-formatted file with the extension '.csv' to be in conformity with Bandage, recording the contig label table">csv</a>** &nbsp;&nbsp;&nbsp;&nbsp; 
 
         EDGE	database	loci	loci_gene_sequential	loci_sequential	details
         33956	animal_mt	atp6,cox1,cox2,cox3,cytb,nad1,nad4,nad5,rrnL,rrnS	nad1>>rrnL>>rrnS>>cytb>>nad5>>nad4>>cox3>>atp6>>cox2>>cox1>>33956	nad1>>rrnL>>rrnS>>cytb>>nad5>>nad4>>cox3>>atp6>>cox2>>cox1>>33956	nad1(1517-2442,animal_mt)>>rrnL(2547-4118,animal_mt)>>rrnS(4190-5136,animal_mt)>>cytb(6305-7431,animal_mt)>>nad5(8238-9676,animal_mt)>>nad4(10043-11278,animal_mt)>>cox3(12191-12975,animal_mt)>>atp6(12975-13655,animal_mt)>>cox2(13881-14567,animal_mt)>>cox1(14695-16259,animal_mt)>>33956
@@ -159,11 +159,11 @@ It should finish with main output files in the output directory `SRR5201683-mito
     * animal_mt.initial.sam &nbsp;&nbsp;&nbsp;&nbsp; mapping alignment
     * animal_mt.initial.fq &nbsp;&nbsp;&nbsp;&nbsp; seed reads used for read extending
     * animal_mt.initial.fq.spades &nbsp;&nbsp;&nbsp;&nbsp; used for parameter estimation, draft assembly
-  * filtered_1_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
-  * filtered_1_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
-  * filtered_2_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
-  * filtered_2_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
-  * filtered_spades &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
+  * extended_1_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired forward
+  * extended_1_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired forward
+  * extended_2_paired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - paired reverse
+  * extended_2_unpaired.fq &nbsp;&nbsp;&nbsp;&nbsp; target organelle associated reads - unpaired reverse
+  * extended_spades &nbsp;&nbsp;&nbsp;&nbsp; subfolder of SPAdes assemblies
     * scaffolds.paths
     * assembly_graph_with_scaffolds.gfa
     * assembly_graph.fastg

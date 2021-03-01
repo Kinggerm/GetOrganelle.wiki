@@ -50,18 +50,18 @@ When it comes to how many are required, there's no exact answer for all. Differe
 
 While the default parameters are set preferring accuracy/success than computational efficiency, one may fine-tune the parameters below to significantly speed up the first run:
   
-  - `-R`, a smaller number of rounds (default: conditioning on `-F`) will reduce the filtered (recruited) reads, therefore less (SPAdes) assembly time.
-  - `--larger-auto-ws`, use this flag to generate a slightly larger word size and less filtered reads, therefore less assembly time.
+  - `-R`, a smaller number of rounds (default: conditioning on `-F`) will reduce the extended (recruited) reads, therefore less (SPAdes) assembly time.
+  - `--larger-auto-ws`, use this flag to generate a slightly larger word size and less extended reads, therefore less assembly time.
   - `-t`, a larger number of threads (default: 1) will speed up the dependencies (bowtie2, SPAdes, etc.)
-  - `-J`, a larger jump size (default: 3) will speed up the extending and reduce the filtered reads
-  - `-M`, a larger mesh size (default: 2) will speed up the extending and reduce the filtered reads
-  - `--max-n-words`, a smaller maximum number of words (default: conditional on `-F`) will terminate the extending earlier in some cases, therefore less filtered reads and assembly time.
+  - `-J`, a larger jump size (default: 3) will speed up the extending and reduce the extended reads
+  - `-M`, a larger mesh size (default: 2) will speed up the extending and reduce the extended reads
+  - `--max-n-words`, a smaller maximum number of words (default: conditional on `-F`) will terminate the extending earlier in some cases, therefore less extended reads and assembly time.
   - `--ignore-k`, a larger threshold will skip more trivial slimming/disentangling runs.
   - `--fast` is a short cut of using `-R 10 -t 4 -J 5 -M 7 --max-words 3E7 --larger-auto-ws --disentangle-time-limit 360`. Like the default, this mode is just an arbitrary choice with much less running time and lower successful rate (still high among available tools though).
 
 or fine-tune the parameters combined with above tunings according to a previous run on the same or a similar dataset:
 
-  - `-w`, a larger word size (than the auto-estimated one) will generally speed up the entire run, by reducing the filtered reads given a fixed number of rounds. 
+  - `-w`, a larger word size (than the auto-estimated one) will generally speed up the entire run, by reducing the extended reads given a fixed number of rounds. 
 
 Given that there could be a trade-off between success and speed, above tunings may or may not reduce the successful rate. However, as long as the resulting assembly is successful (complete circular), GetOrganelle generally generates consistent assemblies ([Jin et al. 2020](https://doi.org/10.1186/s13059-020-02154-5)), which is great for those who want a quick sample scan. 
 
