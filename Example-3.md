@@ -6,9 +6,11 @@ Let's download the reads (ca. 400M bases) from Genbank. You have to install sra-
 
 Alternatively, you can download a reduced dataset from [GetOrganelleGallery](https://github.com/Kinggerm/GetOrganelleGallery) using `wget`:
     
+    # the same to "fastq-dump --origfmt --split-files --gzip -X 500000 SRR5602600" 
     wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5602600_1.fastq.gz
     wget https://github.com/Kinggerm/GetOrganelleGallery/blob/master/Test/reads/SRR5602600_2.fastq.gz
-    # the same to "fastq-dump --origfmt --split-files --gzip -X 500000 SRR5602600" 
+    # use gitlab if above links fail, e.g. https://gitlab.com/Kinggerm/GetOrganelleGallery/-/raw/master/Test/reads/SRR5602600_1.fastq.gz
+
     # then check the integrity of downloaded file using md5sum:
     md5sum SRR5602600*.fq.gz
     # 97085d0268344591780429b4c98f74e8  SRR5602600_1.fastq.gz
