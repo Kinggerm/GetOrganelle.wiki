@@ -45,7 +45,7 @@ Now, you are expected to see the screen information as follows. You don't need (
 
     cat Arabidopsis_simulated.plastome/get_org.log.txt 
 > 
-> GetOrganelle <a href=#, title="the version">v1.7.0-beta3</a>
+> GetOrganelle <a href=#, title="the version">v1.7.0-beta3     # file names changed according to 1.7.4-pre</a>
 > 
 > get_organelle_from_reads.py assembles organelle genomes from genome skimming data.<br>
 > Find updates in `https://github.com/Kinggerm/GetOrganelle` and see README.md for more information.

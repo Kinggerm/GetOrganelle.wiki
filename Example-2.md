@@ -37,7 +37,7 @@ then do the plastome assembly:
 ## Running log
 
 > <br>
-> GetOrganelle v1.7.0-beta3<br>
+> GetOrganelle v1.7.0-beta3     # file names changed according to 1.7.4-pre<br>
 >
 > get_organelle_from_reads.py assembles organelle genomes from genome skimming data.<br>
 > Find updates in `https://github.com/Kinggerm/GetOrganelle` and see README.md for more information.<br>

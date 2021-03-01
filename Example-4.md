@@ -30,7 +30,7 @@ It should finish with main output files in the output directory `SRR5201683-mito
     <summary><b>get_org.log.txt</b> &nbsp;&nbsp;&nbsp;&nbsp; the log file, click to expand</summary>
 
       > <br>
-      > GetOrganelle v1.7.0-beta5<br>
+      > GetOrganelle v1.7.0-beta5   # file names changed according to 1.7.4-pre<br>
       > <br>
       > get_organelle_from_reads.py assembles organelle genomes from genome skimming data.<br>
       > Find updates in https://github.com/Kinggerm/GetOrganelle and see README.md for more information.<br>

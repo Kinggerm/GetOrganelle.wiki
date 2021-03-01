@@ -33,7 +33,7 @@ It should finish with main output files in the output directory `SRR5602600-plas
          
     <pre>
     
-    GetOrganelle v1.7.0-beta5
+    GetOrganelle v1.7.0-beta5     # file names changed according to 1.7.4-pre
     
     get_organelle_from_reads.py assembles organelle genomes from genome skimming data.
     Find updates in https://github.com/Kinggerm/GetOrganelle and see README.md for more information.
