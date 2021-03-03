@@ -20,6 +20,8 @@ To get the latest stable version of GetOrganelle from the `bioconda` channel or 
 To get an older version of GetOrganelle, such as `1.6.4`:
 
     conda install -c bioconda getorganelle=1.6.4
+    
+Although older versions like 1.6.4/1.7.1 will be more stable, but we encourage you to keep updated. GetOrganelle was actively updated with new features, but new bugs too. So if you catch one, please do not be surprised and report it to us. We usually have quick response to bugs.
 
 ### Option 2. Using the setup.py
 
