@@ -73,7 +73,7 @@ Besides, parameters for animal mitogenome assembly have not been fine-tuned well
 
 Please use the recommended commands first and troubleshoot any `ERROR` (installation or running errors) before checking the instructions below.
 
-1. If the assembly graph is an [organelle-sufficient graph](https://github.com/Kinggerm/GetOrganelle/wiki/Terminology#organelle-sufficient-graph).
+1. If the assembly graph (*.fastg) is an [organelle-sufficient graph](https://github.com/Kinggerm/GetOrganelle/wiki/Terminology#organelle-sufficient-graph).
     
     Use Bandage to visualize the assembly graph (load both the *.fastg and *.csv) to confirm this. In this case, the assembled assembly graph contains the target genome sequence but GetOrganelle did not navigate the right path(s) for you. Generally you do **not** need to **adjust the parameters to rerun the same dataset**, but modify the assembly graph or look for other evidence for disentangling.
     
@@ -88,9 +88,9 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
     * horizontal transfer between different organelle genomes. Tips: 1) comparing to the true target contig, the transferred contig usually has 1) different blast hit in the genbank nucl database; 2) the genes in the transferred contig are more likely to be pseudogenized; 3) the transferred sequence usually have rearrangements which leads to abnormal bridging between the true target contigs.
     * heteroplasmy.
     
-2. If the assembly graph is NOT an organelle-sufficient graph.
+2. If the assembly graph (*.fastg) is NOT an organelle-sufficient graph.
 
-    2.1 If the graph is near complete (e.g. 1~4 contigs/scaffolds), try following parameter adjustments (helpfulness-decreasingly ranked; most helpful options are marked with ^):
+    2.1 If the graph is near complete (e.g. 1~4 contigs/scaffolds), try rerun `get_organelle_from_reads.py` with following parameter adjustments (helpfulness-decreasingly ranked; most helpful options are marked with ^):
     * ^ reducing word size (`-w`) if your working environment could supply more memory. This will more likely to be helpful when AW/AI seemed stable/barely-changed as rounds increase in the old run.
     * ^ increasing input reads (`--reduce-reads-for-coverage` or `--max-reads`) if reads were reduced by any of these two options.
     * ^ using a closely-related organelle genome as the seed (`-s`) if the target genome is animal mitogenome (highly recommended), or your reads quality is poor, or target coverage is highly uneven. For animal genome assembly or cases without closely-related seed, using the output of the previous run as the seed for a second run will be a good choice.
@@ -98,6 +98,8 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
     * using wider and denser _k_-mer gradient (`-k`)
     * narrowing extending steps (`-J`/`-M`)
     * send the get_org.log.txt and the assembly graph (*.fastg or *.png with length/depth/name turned on) to us.
+    
+    alternatively, (if you have sufficient computational resources) you can assembly the raw reads directly using SPAdes, then use `get_organelle_from_assembly.py` to extract the target organelle genome sequence.
     
     2.2 If the graph is highly fragmented, you can still try above parameter adjustment (see 2.1) but the completeness chance will be very low. For easier downstream analysis, you could use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then use `get_organelle_from_assembly` to extract the gap-containing "complete" organelle genome from the `Graph A'`.
 
