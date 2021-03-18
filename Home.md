@@ -28,8 +28,11 @@
 * [Example 5](https://github.com/Kinggerm/GetOrganelle/wiki/Example-5) - Fungal mitogenome assembly using a real dataset.
 
 
-## [FAQ](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ)
+## [Q&A](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ)
 
-* [General](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#general)
-* [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
-* [Output](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#output)
+* [FAQ](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ)
+  * [General](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#general)
+  * [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
+  * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#output)
+* [Github issues](https://github.com/Kinggerm/GetOrganelle/issues)
+* [GoogleGroups](https://groups.google.com/g/getorganelle)
