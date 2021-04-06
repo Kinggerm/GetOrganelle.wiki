@@ -12,7 +12,7 @@ Alternatively, you can download a reduced dataset from [GetOrganelleGallery](htt
     # use gitlab if above links fail, e.g. https://gitlab.com/Kinggerm/GetOrganelleGallery/-/raw/master/Test/reads/SRR5602600_1.fastq.gz
 
     # then check the integrity of downloaded file using md5sum:
-    md5sum SRR5602600*.fq.gz
+    md5sum SRR5602600*.fastq.gz
     # 97085d0268344591780429b4c98f74e8  SRR5602600_1.fastq.gz
     # 2f03f57795237fe6d9d93f662ed52f2e  SRR5602600_2.fastq.gz
     # Please re-download the reads if md5 values unmatched
