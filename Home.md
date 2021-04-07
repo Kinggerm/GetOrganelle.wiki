@@ -13,6 +13,11 @@
 * [Option 1. Initialization from Github](https://github.com/Kinggerm/GetOrganelleDB#option-1-initialization-from-github) - recommended, one-command
 * [Option 2. Initialization using local files](https://github.com/Kinggerm/GetOrganelleDB#option-2-initialization-from-local-files)
 
+## [Usage](https://github.com/Kinggerm/GetOrganelle/wiki/Usage)
+
+* [get_organelle_from_reads.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get-organelle-from-readspy)
+* [get_organelle_from_assembly.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get-organelle-from-assemblypy)
+
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
 * [Example 1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1) - a one-minute testing dataset.
