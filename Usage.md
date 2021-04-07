@@ -16,14 +16,14 @@ A brief introduction of frequently-used arguments can be found by:
 <tr><td><code>-o</code></td><td><code></code></td><td>Output directory.</td></tr>
 <tr><td><code>-s</code></td><td><code></code></td><td>Input fasta format file as initial seed. SEQ_DB_PATH/*.fasta</td></tr>
 <tr><td><code>-w</code></td><td><code>int/float</code></td><td>Word size (W) for extension. Default: auto-estimated</td></tr>
-<tr><td><code>-R</code></td><td><code>int</code></td><td>Maximum extension rounds (suggested: ">"=2). Default: 15 (embplant_pt)</td></tr>
+<tr><td><code>-R</code></td><td><code>int</code></td><td>Maximum extension rounds (suggested: >=2). Default: 15 (embplant_pt)</td></tr>
 <tr><td><code>-F</code></td><td><code></code></td><td>Target organelle genome type(s): embplant_pt/other_pt/embplant_mt/embplant_nr/animal_mt/fungus_mt/fungus_nr/anonym/embplant_pt,embplant_mt/other_pt,embplant_mt,fungus_mt</td></tr>
 <tr><td><code>--max-reads</code></td><td><code>int</code></td><td>Maximum number of reads to be used per file. Default: 1.5E7 (-F embplant_pt/embplant_nr/fungus_mt/fungus_nr); 7.5E7 (-F embplant_mt/other_pt/anonym); 3E8 (-F animal_mt)</td></tr>
 <tr><td><code>--fast</code></td><td><code></code></td><td>="-R 10 -t 4 -J 5 -M 7 --max-n-words 3E7 --larger-auto-ws --disentangle-time-limit 360"</td></tr>
 <tr><td><code>-k</code></td><td><code></code></td><td>SPAdes kmer settings. Default: 21,55,85,115</td></tr>
 <tr><td><code>-t</code></td><td><code>int</code></td><td>Maximum threads to use. Default: 1</td></tr>
 <tr><td><code>-P</code></td><td><code>int</code></td><td>Pre-grouping value. Default: int(2E5)</td></tr>
-<tr><td><code>-v</code></td><td><code></code></td><td>GetOrganelle v1.7.4</td></tr>
+<tr><td><code>-v</code></td><td><code></code></td><td>print the current version of GetOrganelle</td></tr>
 <tr><td><code>-h</code></td><td><code></code></td><td>print brief introduction for frequently-used options.</td></tr>
 <tr><td><code>--help</code></td><td><code></code></td><td>print verbose introduction for all options.</td></tr>
 </tbody>
@@ -57,10 +57,10 @@ A detailed introduction of all arguments can be found by:
 <tr><td><code>--memory-unlimited</code></td><td><code></code></td><td>="-P 1E7 --index-in-memory --remove-duplicates 2E8 --min-quality-score -5 --max-ignore-percent 0" You can overwrite the value of a specific option listed above by adding that option along with the "--memory-unlimited" flag. </td></tr>
 <tr><td><code>-w</code></td><td><code>int/float</code></td><td>Word size (W) for pre-grouping (if not assigned by '--pre-w'</td></tr>
 <tr><td><code>--pre-w</code></td><td><code>int/float</code></td><td>Word size (W) for pre-grouping. Used to reproduce result when word size is a certain value during pregrouping process and later changed during reads extending process. Similar to word size. Default: the same to word size.</td></tr>
-<tr><td><code>-R</code></td><td><code>int</code></td><td>Maximum number of extending rounds (suggested: ">"=2). Default: 15 (-F embplant_pt), 30 (-F embplant_mt/other_pt), 10 (-F embplant_nr/animal_mt/fungus_mt/fungus_nr), inf (-P 0).</td></tr>
+<tr><td><code>-R</code></td><td><code>int</code></td><td>Maximum number of extending rounds (suggested: >=2). Default: 15 (-F embplant_pt), 30 (-F embplant_mt/other_pt), 10 (-F embplant_nr/animal_mt/fungus_mt/fungus_nr), inf (-P 0).</td></tr>
 <tr><td><code>--max-n-words</code></td><td><code>int</code></td><td>Maximum number of words to be used in total.Default: 4E8 (-F embplant_pt), 2E8 (-F embplant_nr/fungus_mt/fungus_nr/animal_mt), 2E9 (-F embplant_mt/other_pt)</td></tr>
-<tr><td><code>-J</code></td><td><code>int</code></td><td>The length of step for checking words in reads during extending process (integer ">"= 1). When you have reads of high quality, the larger the number is, the faster the extension will be, the more risk of missing reads in low coverage area. Choose 1 to choose the slowest but safest extension strategy. Default: 3</td></tr>
-<tr><td><code>-M</code></td><td><code>int</code></td><td>(Beta parameter) The length of step for building words from seeds during extending process (integer ">"= 1). When you have reads of high quality, the larger the number is, the faster the extension will be, the more risk of missing reads in low coverage area. Another usage of this mesh size is to choose a larger mesh size coupled with a smaller word size, which makes smaller word size feasible when memory is limited.Choose 1 to choose the slowest but safest extension strategy. Default: 2</td></tr>
+<tr><td><code>-J</code></td><td><code>int</code></td><td>The length of step for checking words in reads during extending process (integer >= 1). When you have reads of high quality, the larger the number is, the faster the extension will be, the more risk of missing reads in low coverage area. Choose 1 to choose the slowest but safest extension strategy. Default: 3</td></tr>
+<tr><td><code>-M</code></td><td><code>int</code></td><td>(Beta parameter) The length of step for building words from seeds during extending process (integer >= 1). When you have reads of high quality, the larger the number is, the faster the extension will be, the more risk of missing reads in low coverage area. Another usage of this mesh size is to choose a larger mesh size coupled with a smaller word size, which makes smaller word size feasible when memory is limited.Choose 1 to choose the slowest but safest extension strategy. Default: 2</td></tr>
 <tr><td><code>--bowtie2-options</code></td><td><code></code></td><td>Bowtie2 options, such as '--ma 3 --mp 5,2 --very-fast -t'. Default: --very-fast -t.</td></tr>
 <tr><td><code>--larger-auto-ws</code></td><td><code></code></td><td>By using this flag, the empirical function for estimating W would tend to produce a relative larger W, which would speed up the matching in extending, reduce the memory cost in extending, but increase the risk of broken final graph. Suggested when the data is good with high and homogenous coverage.</td></tr>
 <tr><td><code>--target-genome-size</code></td><td><code></code></td><td>Hypothetical value(s) of target genome size. This is only used for estimating word size when no '-w word_size' is given. Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, with the same list length to organelle_type (followed by '-F'</td></tr>
@@ -95,7 +95,7 @@ A detailed introduction of all arguments can be found by:
 <tr><td><code>--flush-step</code></td><td><code></code></td><td>Flush step (INTEGER OR INF) for presenting progress. For running in the background, you could set this to inf, which would disable this. Default: 54321</td></tr>
 <tr><td><code>--random-seed</code></td><td><code>int</code></td><td>Default: 12345</td></tr>
 <tr><td><code>--verbose</code></td><td><code></code></td><td>Verbose output. Choose to enable verbose running log_handler.</td></tr>
-<tr><td><code>-v</code></td><td><code></code></td><td>GetOrganelle v1.7.4</td></tr>
+<tr><td><code>-v</code></td><td><code></code></td><td>print the current version of GetOrganelle</td></tr>
 <tr><td><code>-h</code></td><td><code></code></td><td>print brief introduction for frequently-used options.</td></tr>
 <tr><td><code>--help</code></td><td><code></code></td><td>print verbose introduction for all options.</td></tr>
 </tbody>
