@@ -15,8 +15,8 @@
 
 ## [Usage](https://github.com/Kinggerm/GetOrganelle/wiki/Usage)
 
-* [get_organelle_from_reads.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get-organelle-from-readspy)
-* [get_organelle_from_assembly.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get-organelle-from-assemblypy)
+* [get_organelle_from_reads.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get_organelle_from_readspy)
+* [get_organelle_from_assembly.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get_organelle_from_assemblypy)
 
 ## [Examples](https://github.com/Kinggerm/GetOrganelle/wiki/Examples)
 
