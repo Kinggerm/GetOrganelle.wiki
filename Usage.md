@@ -1,3 +1,6 @@
+# (Typing unfinished)
+
+
 ## get_organelle_from_reads.py
 
 The minimal recipe of assembling an organelle genome (e.g. chloroplast genome) from reads is:
