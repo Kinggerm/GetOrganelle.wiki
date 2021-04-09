@@ -23,7 +23,7 @@
   * [Quickstart](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#quickstart)
   * [Running log](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#running-log)
   * [Output](https://github.com/Kinggerm/GetOrganelle/wiki/Example-2#output-files)
-* [Example 3](https://github.com/Kinggerm/GetOrganelle/wiki/Example-3) - Plastome assembly using a real dataset.
+* [Example 3](https://github.com/Kinggerm/GetOrganelle/wiki/Example-3) - Plastome (chloroplast genome) assembly using a real dataset.
 * [Example 4](https://github.com/Kinggerm/GetOrganelle/wiki/Example-4) - Animal mitogenome assembly using a real dataset.
 * [Example 5](https://github.com/Kinggerm/GetOrganelle/wiki/Example-5) - Fungal mitogenome assembly using a real dataset.
 
