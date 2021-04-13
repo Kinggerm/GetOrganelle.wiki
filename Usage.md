@@ -13,22 +13,22 @@ A **brief** introduction of frequently-used arguments can be found by:
 
 <table>
 <tbody>
-<tr><td><code>-1</code></td><td><code></code></td><td>Input file with forward paired-end reads (*.fq/.gz/.tar.gz).</td></tr>
-<tr><td><code>-2</code></td><td><code></code></td><td>Input file with reverse paired-end reads (*.fq/.gz/.tar.gz).</td></tr>
-<tr><td><code>-u</code></td><td><code></code></td><td>Input file(s) with unpaired (single-end) reads. </td></tr>
-<tr><td><code>-o</code></td><td><code></code></td><td>Output directory.</td></tr>
-<tr><td><code>-s</code></td><td><code></code></td><td>Input fasta format file as initial seed. SEQ_DB_PATH/*.fasta</td></tr>
-<tr><td><code>-w</code></td><td><code>int/float</code></td><td>Word size (W) for extension. Default: auto-estimated</td></tr>
-<tr><td><code>-R</code></td><td><code>int</code></td><td>Maximum extension rounds (suggested: >=2). Default: 15 (embplant_pt)</td></tr>
-<tr><td><code>-F</code></td><td><code></code></td><td>Target organelle genome type(s): embplant_pt/other_pt/embplant_mt/embplant_nr/animal_mt/fungus_mt/fungus_nr/anonym/embplant_pt,embplant_mt/other_pt,embplant_mt,fungus_mt</td></tr>
-<tr><td><code>--max-reads</code></td><td><code>int</code></td><td>Maximum number of reads to be used per file. Default: 1.5E7 (-F embplant_pt/embplant_nr/fungus_mt/fungus_nr); 7.5E7 (-F embplant_mt/other_pt/anonym); 3E8 (-F animal_mt)</td></tr>
-<tr><td><code>--fast</code></td><td><code></code></td><td>="-R 10 -t 4 -J 5 -M 7 --max-n-words 3E7 --larger-auto-ws --disentangle-time-limit 360"</td></tr>
-<tr><td><code>-k</code></td><td><code></code></td><td>SPAdes kmer settings. Default: 21,55,85,115</td></tr>
-<tr><td><code>-t</code></td><td><code>int</code></td><td>Maximum threads to use. Default: 1</td></tr>
-<tr><td><code>-P</code></td><td><code>int</code></td><td>Pre-grouping value. Default: int(2E5)</td></tr>
-<tr><td><code>-v</code></td><td><code></code></td><td>print the current version of GetOrganelle</td></tr>
-<tr><td><code>-h</code></td><td><code></code></td><td>print brief introduction for frequently-used options.</td></tr>
-<tr><td><code>--help</code></td><td><code></code></td><td>print verbose introduction for all options.</td></tr>
+<tr><td nowrap="nowrap"><code>-1</code></td><td nowrap="nowrap"><code></code></td><td>Input file with forward paired-end reads (*.fq/.gz/.tar.gz).</td></tr>
+<tr><td nowrap="nowrap"><code>-2</code></td><td nowrap="nowrap"><code></code></td><td>Input file with reverse paired-end reads (*.fq/.gz/.tar.gz).</td></tr>
+<tr><td nowrap="nowrap"><code>-u</code></td><td nowrap="nowrap"><code></code></td><td>Input file(s) with unpaired (single-end) reads. </td></tr>
+<tr><td nowrap="nowrap"><code>-o</code></td><td nowrap="nowrap"><code></code></td><td>Output directory.</td></tr>
+<tr><td nowrap="nowrap"><code>-s</code></td><td nowrap="nowrap"><code></code></td><td>Input fasta format file as initial seed. SEQ_DB_PATH/*.fasta</td></tr>
+<tr><td nowrap="nowrap"><code>-w</code></td><td nowrap="nowrap"><code>int/float</code></td><td>Word size (W) for extension. Default: auto-estimated</td></tr>
+<tr><td nowrap="nowrap"><code>-R</code></td><td nowrap="nowrap"><code>int</code></td><td>Maximum extension rounds (suggested: >=2). Default: 15 (embplant_pt)</td></tr>
+<tr><td nowrap="nowrap"><code>-F</code></td><td nowrap="nowrap"><code></code></td><td>Target organelle genome type(s): embplant_pt/other_pt/embplant_mt/embplant_nr/animal_mt/fungus_mt/fungus_nr/anonym/embplant_pt,embplant_mt/other_pt,embplant_mt,fungus_mt</td></tr>
+<tr><td nowrap="nowrap"><code>--max-reads</code></td><td nowrap="nowrap"><code>int</code></td><td>Maximum number of reads to be used per file. Default: 1.5E7 (-F embplant_pt/embplant_nr/fungus_mt/fungus_nr); 7.5E7 (-F embplant_mt/other_pt/anonym); 3E8 (-F animal_mt)</td></tr>
+<tr><td nowrap="nowrap"><code>--fast</code></td><td nowrap="nowrap"><code></code></td><td>="-R 10 -t 4 -J 5 -M 7 --max-n-words 3E7 --larger-auto-ws --disentangle-time-limit 360"</td></tr>
+<tr><td nowrap="nowrap"><code>-k</code></td><td nowrap="nowrap"><code></code></td><td>SPAdes kmer settings. Default: 21,55,85,115</td></tr>
+<tr><td nowrap="nowrap"><code>-t</code></td><td nowrap="nowrap"><code>int</code></td><td>Maximum threads to use. Default: 1</td></tr>
+<tr><td nowrap="nowrap"><code>-P</code></td><td nowrap="nowrap"><code>int</code></td><td>Pre-grouping value. Default: int(2E5)</td></tr>
+<tr><td nowrap="nowrap"><code>-v</code></td><td nowrap="nowrap"><code></code></td><td>print the current version of GetOrganelle</td></tr>
+<tr><td nowrap="nowrap"><code>-h</code></td><td nowrap="nowrap"><code></code></td><td>print brief introduction for frequently-used options.</td></tr>
+<tr><td nowrap="nowrap"><code>--help</code></td><td nowrap="nowrap"><code></code></td><td>print verbose introduction for all options.</td></tr>
 </tbody>
 </table>
 
