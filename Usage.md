@@ -18,10 +18,10 @@ A **brief** introduction of frequently-used arguments can be found by:
 
     get_organelle_from_reads.py -h
 
+<div id="gor-b-options-1"></div>
 <table>
 <tbody>
 
-<div id="gor-b-options-1"></div>
 <tr>
 <td nowrap="nowrap"><code>-1</code></td>
 <td nowrap="nowrap">str</td>
