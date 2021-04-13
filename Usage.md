@@ -110,7 +110,7 @@ The basic recipe of assembling an organelle genome (e.g. chloroplast genome) fro
 
     get_organelle_from_assembly.py -g assembly_graph.gfa -o plastome_output -F embplant_pt 
 
-A brief introduction of frequently-used arguments can be found by:
+A **brief** introduction of frequently-used arguments can be found by:
 
     get_organelle_from_assembly.py -h
     
@@ -127,7 +127,7 @@ A brief introduction of frequently-used arguments can be found by:
 </tbody>
 </table>
     
-A detailed introduction of all arguments can be found by:
+A **detailed** introduction of all arguments can be found by:
 
     get_organelle_from_assembly.py --help
 
