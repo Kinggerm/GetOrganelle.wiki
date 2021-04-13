@@ -33,6 +33,7 @@
   * [get_organelle_from_assembly.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get_organelle_from_assemblypy)
 * [Utilities](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#utilities)
   * [Utilities/slim_graph.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#slim_graphpy)
+  * [summary_get_organelle_output.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#summary_get_organelle_outputpy)
 
 ## [Q&A](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ)
 

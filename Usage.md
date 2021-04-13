@@ -3,6 +3,8 @@
   * [get_organelle_from_reads.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get_organelle_from_readspy)
   * [get_organelle_from_assembly.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get_organelle_from_assemblypy)
 - [Utilities](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#utilities)
+  * [slim_graph.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#slim_graphpy)
+  * [summary_get_organelle_output.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#summary_get_organelle_outputpy)
 
 ## Main scripts
 
@@ -804,11 +806,13 @@ Default: 10000 for all</td></tr>
 
 `slim_graph.py` can be super useful for choosing target graph components from assembly graph file (fastg/gfa), 
 and provide useful information for downstream analysis. 
+
 It conducts the blast and use the **hit table**, **contig connection information** and other complicated requirements
 (e.g. **contig depth**, **extending length** starting from the hit region) to keep target graph components, 
 and store the hit table as Bandage loadable tab file (ends with csv though). 
 It can also deal with plain fasta format assemblies without contig connection information, serving like a wrapper for 
 filtering in/out blast hit contigs.
+
 Like all scripts in GetOrganelle, the introduction of `slim_graph.py` arguments can be found by:
 
     slim_graph.py -h
