@@ -529,7 +529,7 @@ The default value will become invalid when '--genes' or '--ex-genes' is used.</t
 <td>Disable slimming process and directly disentangle the original assembly graph. Default: False</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--slim-options</code></td>
-<td nowrap="nowrap"></td>
+<td nowrap="nowrap">str</td>
 <td>Other options for calling slim_graph.py</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--max-slim-extending-len</code></td>
@@ -545,7 +545,7 @@ Default:
 </td></tr>
 <tr>
 <td nowrap="nowrap"><code>--spades-out-dir</code></td>
-<td nowrap="nowrap"></td>
+<td nowrap="nowrap">str</td>
 <td>Input spades output directory with 'scaffolds.fasta' and 'scaffolds.paths',</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--depth-factor</code></td>
