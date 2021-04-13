@@ -1,4 +1,10 @@
-# (Typing unfinished)
+
+
+- **Main scripts**
+  * [get_organelle_from_reads.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get_organelle_from_readspy)
+  * [get_organelle_from_assembly.py](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#get_organelle_from_assemblypy)
+- **Utilities**
+  * [Utilities/slim_graph.py]()
 
 
 ## get_organelle_from_reads.py
