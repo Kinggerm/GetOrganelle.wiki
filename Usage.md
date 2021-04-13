@@ -18,12 +18,11 @@ A **brief** introduction of frequently-used arguments can be found by:
 
     get_organelle_from_reads.py -h
 
-<div id="gor-b-options-1"></div>
 <table>
 <tbody>
 
 <tr>
-<td nowrap="nowrap"><code>-1</code></td>
+<td id="gor-b-options-1" nowrap="nowrap"><code>-1</code></td>
 <td nowrap="nowrap">str</td>
 <td>Input file with forward paired-end reads (*.fq/.gz/.tar.gz).</td></tr>
 
