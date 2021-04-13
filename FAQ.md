@@ -2,13 +2,16 @@
 - [General](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#general)
   * [Is GetOrganelle a de novo assembler?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#given-that-get_organelle_from_readspy-takes-the-inputdefault-seedlabel-sequence-is-it-still-a-de-novo-assembler)
   * [How to assemble custom loci?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-assemble-custom-loci)
+- [Errors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#errors)
+  * [(ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)]()
 - [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
   * [How does the databases influence the final result?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-the-seed-database--s-and-label-database---genes-influence-the-final-result)
   * [How many reads shall I input?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-many-reads-shall-i-input)
   * [How to speed up GetOrganelle runs?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-speed-up-getorganelle-runs)
 - [Output](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#output)
   * [What should I do with incomplete genome?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-should-i-do-with-incomplete-resultbroken-assembly-graph)
-  * [What are the differences among *.fasta output files?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-are-the-differences-of-complete1path_sequencefasta-and-complete2path_sequencefasta-output-files) 
+  * [Why are there so many *path_sequence.fasta files?]()
+  * [What are the differences between *1.path_sequence.fasta and *2.path_sequence.fasta?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-are-the-differences-of-complete1path_sequencefasta-and-complete2path_sequencefasta-output-files) 
   * [Why "circular genome" for embplant_nr/fungus_nr?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-for-embplant_nrfungus_nr)
 ## General
 
@@ -32,6 +35,25 @@ Besides the usual GetOrganelle options, the relevant options you need for assemb
   - `--max-extending-len 100` (recommended) Use this option to limit the read extending length approximately. The choice of the value (e.g. 100) largely depends on the the gap/diverged bases you want GetOrganelle to fill in.
   - `-F anonym` (recommended). # There may be some bugs in some versions, e.g. 1.7.3.3, which are now fixed in 1.7.3.5.
   - `-P 0` (conditional) This should be chosen on ANY of the following cases, 1) your target has only one or a few copies comparing to the nuclear genome, 2) all of your target loci have relatively short lengths (e.g. < 3000 bp).
+
+## Errors
+
+### (ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)
+
+```
+    2021-04-13 11:47:46,760 - ERROR: 
+    Time loading reference: 00:00:00
+    Time loading forward index: 00:00:00
+    Time loading mirror index: 00:00:00
+    Error: Read A12345:678:BCDE9FGHI:0:1234:5678:90123 1:N:0:TTAATTAA+CCGGCGGC has more quality values than read characters.
+    terminate called after throwing an instance of 'int'
+    (ERR): bowtie2-align died with signal 6 (ABRT) 
+```
+This error was mainly caused by the corruption of the input reads file. 
+Please use `md5sum` or `shasum` to ensure the data integrity during every data transfer process. 
+If the original intact reads file(s) is missing, you may try to remove the garbled lines from the current corrupted file 
+and make it in the correct four-lines-per-sequence [FASTQ format](https://en.wikipedia.org/wiki/FASTQ_format).
+You can locate the garbled lines using `grep`, e.g `gunzip -c input.fq.gz | grep -n "A12345:678:BCDE9FGHI:0:1234:5678:90123"`
 
 ## Input
 
@@ -91,7 +113,7 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
 2. If the assembly graph (*.fastg) is NOT an organelle-sufficient graph.
 
     2.1 If the graph is near complete (e.g. 1~4 contigs/scaffolds), try rerun `get_organelle_from_reads.py` with following parameter adjustments (helpfulness-decreasingly ranked; most helpful options are marked with ^):
-    * ^ reducing word size (`-w`) if your working environment could supply more memory. This will more likely to be helpful when AW/AI seemed stable/barely-changed as rounds increase in the old run.
+    * ^ reducing word size (`-w`) if your working environment could supply more memory. If no word size was given for the first run, it will be automatically estimated by the program and logged in the `get_org.log.txt`. This will more likely to be helpful when AW/AI seemed stable/barely-changed as rounds increase in the old run.
     * ^ increasing input reads (`--reduce-reads-for-coverage` or `--max-reads`) if reads were reduced by any of these two options.
     * ^ using a closely-related organelle genome as the seed (`-s`) if the target genome is animal mitogenome (highly recommended), or your reads quality is poor, or target coverage is highly uneven. For animal genome assembly or cases without closely-related seed, using the output of the previous run as the seed for a second run will be a good choice.
     * increasing rounds (`-R`). Suggested rounds are sufficient for most samples, unless your sample has extremely low coverage and the seed is highly divergent from the target.
@@ -102,6 +124,22 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
     alternatively, (if you have sufficient computational resources) you can assembly the raw reads directly using SPAdes, then use `get_organelle_from_assembly.py` to extract the target organelle genome sequence.
     
     2.2 If the graph is highly fragmented, you can still try above parameter adjustment (see 2.1) but the completeness chance will be very low. For easier downstream analysis, you could use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then use `get_organelle_from_assembly` to extract the gap-containing "complete" organelle genome from the `Graph A'`.
+
+## Why are there so many *path_sequence.fasta files?
+
+If you are assembling plastome with IRs and get two *fasta files, 
+please see the [answer to the next question](#what-are-the-differences-of-complete1path_sequencefasta-and-complete2path_sequencefasta-output-files).
+
+Otherwise, those *path_sequence.fasta files are caused by other repeats, accounting for the assembling uncertainty.
+As a de novo organelle genome assembler, GetOrganelle is exporting all possible configurations by default. 
+The Fig 2 of [GetOrganelle paper](https://doi.org/10.1186/s13059-020-02154-5) (attached below) expressed this "all possible configurations" idea.
+
+In this Fig 2 plastome case, the two symmetrical configurations (inside the green box) out of all six configurations are more likely to be the two real plastome structures.
+The two *.fasta files with those two symmetrical configurations will be marked with `repeat_pattern1` in their file names, e.g. `embplant_pt.K105.complete.graph1.1.repeat_pattern1.path_sequence.fasta` and `embplant_pt.K105.complete.graph1.2.repeat_pattern1.path_sequence.fasta`.
+<img src="https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13059-020-02154-5/MediaObjects/13059_2020_2154_Fig2_HTML.png">
+
+In other cases, when there's no clue of what kind of configurations are more realistic, 
+you have to accept the uncertainty, or use other data sources, e.g. using library of read pairs or long reads spanning over the repeat regions for the repeat resolution.
 
 ### What are the differences of complete*.1.path_sequence.fasta and complete*.2.path_sequence.fasta output files?
 
