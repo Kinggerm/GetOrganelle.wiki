@@ -800,7 +800,7 @@ Default: 10000 for all</td></tr>
 </table>
 
 
-## Utilities
+## Utilities (Typing unfinished)
 
 ### slim_graph.py
 
