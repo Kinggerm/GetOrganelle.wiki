@@ -155,11 +155,22 @@ Default: SEQ_DB_PATH/*.fasta</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--config-dir</code></td>
 <td nowrap="nowrap">str</td>
-<td>The directory where the configuration file and default databases were placed. The default value also can be changed by adding 'export GETORG_PATH=your_favor' to the shell script (e.g. ~/.bash_profile or ~/.bashrc) Default: " + GO_PATH</td></tr>
+<td>The directory where the configuration file and default databases were placed. 
+The default value also can be changed by adding 'export GETORG_PATH=your_favor' to the shell script (e.g. ~/.bash_profile or ~/.bashrc) 
+<br>Default: ~/.GetOrganelle</td></tr>
 <tr>
 <td nowrap="nowrap"><code>-F</code></td>
 <td nowrap="nowrap">str</td>
-<td>This flag should be followed with embplant_pt (embryophyta plant plastome), other_pt (non-embryophyta plant plastome), embplant_mt (plant mitogenome), embplant_nr (plant nuclear ribosomal RNA), animal_mt (animal mitogenome), fungus_mt (fungus mitogenome), fungus_nr (fungus nuclear ribosomal RNA)or embplant_mt,other_pt,fungus_mt (the combination of any of above organelle genomes split by comma(s), which might be computationally more intensive than separate runs), or anonym (uncertain organelle genome type, with customized gene database ('--genes'</td></tr>
+<td>This flag should be followed with embplant_pt (embryophyta plant plastome), other_pt (non-embryophyta plant plastome), 
+embplant_mt (plant mitogenome), embplant_nr (plant nuclear ribosomal RNA), animal_mt (animal mitogenome), fungus_mt (fungus
+mitogenome), fungus_nr (fungus nuclear ribosomal RNA)or embplant_mt,other_pt,fungus_mt (the combination of any of above organelle genomes split by comma(s),
+which might be computationally more intensive than separate runs), or anonym (uncertain organelle genome type).  
+The anonym should be used with customized seed and label databases ('-s' and '--genes'). 
+<br>For easy usage and compatibility of old versions, following redirection would be automatically fulfilled without
+warning: 
+<br>plant_cp->embplant_pt; <br>plant_pt->embplant_pt;
+<br>plant_mt->embplant_mt; <br>plant_nr->embplant_nr
+</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--fast</code></td>
 <td nowrap="nowrap"></td>
@@ -183,19 +194,33 @@ Default: SEQ_DB_PATH/*.fasta</td></tr>
 <tr>
 <td nowrap="nowrap"><code>-R</code></td>
 <td nowrap="nowrap">int</td>
-<td>Maximum number of extending rounds (suggested: >=2). Default: 15 (-F embplant_pt), 30 (-F embplant_mt/other_pt), 10 (-F embplant_nr/animal_mt/fungus_mt/fungus_nr), inf (-P 0).</td></tr>
+<td>Maximum number of extending rounds (suggested: >=2). Default: 
+<br>15 (-F embplant_pt), 
+<br>30 (-F embplant_mt/other_pt), 
+<br>10 (-F embplant_nr/animal_mt/fungus_mt/fungus_nr), 
+<br>inf (-P 0).</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--max-n-words</code></td>
 <td nowrap="nowrap">int</td>
-<td>Maximum number of words to be used in total.Default: 4E8 (-F embplant_pt), 2E8 (-F embplant_nr/fungus_mt/fungus_nr/animal_mt), 2E9 (-F embplant_mt/other_pt)</td></tr>
+<td>Maximum number of words to be used in total.Default: 
+<br>4E8 (-F embplant_pt), 
+<br>2E8 (-F embplant_nr/fungus_mt/fungus_nr/animal_mt), 
+<br>2E9 (-F embplant_mt/other_pt)</td></tr>
 <tr>
 <td nowrap="nowrap"><code>-J</code></td>
 <td nowrap="nowrap">int</td>
-<td>The length of step for checking words in reads during extending process (integer >= 1). When you have reads of high quality, the larger the number is, the faster the extension will be, the more risk of missing reads in low coverage area. Choose 1 to choose the slowest but safest extension strategy. Default: 3</td></tr>
+<td>The length of step for checking words in reads during extending process (integer >= 1). 
+When you have reads of high quality, the larger the number is, the faster the extension will be, 
+the more risk of missing reads in low coverage area. 
+Choose 1 to choose the slowest but safest extension strategy. Default: 3</td></tr>
 <tr>
 <td nowrap="nowrap"><code>-M</code></td>
 <td nowrap="nowrap">int</td>
-<td>(Beta parameter) The length of step for building words from seeds during extending process (integer >= 1). When you have reads of high quality, the larger the number is, the faster the extension will be, the more risk of missing reads in low coverage area. Another usage of this mesh size is to choose a larger mesh size coupled with a smaller word size, which makes smaller word size feasible when memory is limited.Choose 1 to choose the slowest but safest extension strategy. Default: 2</td></tr>
+<td>(Beta parameter) The length of step for building words from seeds during extending process (integer >= 1). 
+When you have reads of high quality, the larger the number is, the faster the extension will be, 
+the more risk of missing reads in low coverage area. 
+Another usage of this mesh size is to choose a larger mesh size coupled with a smaller word size, 
+which makes smaller word size feasible when memory is limited.Choose 1 to choose the slowest but safest extension strategy. Default: 2</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--bowtie2-options</code></td>
 <td nowrap="nowrap">"str"</td>
@@ -207,11 +232,34 @@ Default: SEQ_DB_PATH/*.fasta</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--target-genome-size</code></td>
 <td nowrap="nowrap"></td>
-<td>Hypothetical value(s) of target genome size. This is only used for estimating word size when no '-w word_size' is given. Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, with the same list length to organelle_type (followed by '-F'</td></tr>
+<td>Hypothetical value(s) of target genome size. 
+This is only used for estimating word size when no '-w word_size' is given. 
+Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, 
+with the same list length to organelle_type (followed by '-F'). 
+Default: 
+<br>130000 (-F embplant_pt)
+<br>390000 (-F embplant_mt)
+<br>13000 (-F embplant_nr)
+<br>39000 (-F other_pt)
+<br>13000 (-F animal_mt)
+<br>65000 (-F fungus_mt)
+<br>13000 (-F fungus_nr)
+<br>39000,390000,65000 (-F other_pt,embplant_mt,fungus_mt)
+</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--max-extending-len</code></td>
 <td nowrap="nowrap">int</td>
-<td>Maximum extending length(s) derived from the seed(s). A single value could be a non-negative number, or inf (infinite) or auto (automatic estimation). This is designed for properly stopping the extending from getting too long and saving computational resources. However, empirically, a maximum extending length value larger than 6000 would not be helpful for saving computational resources. This value would not be precise in controlling output size, especially when pre-group (followed by '-P'</td></tr>
+<td>Maximum extending length(s) derived from the seed(s). 
+A single value could be a non-negative number, or inf (infinite) or auto (automatic estimation). 
+This is designed for properly stopping the extending from getting too long and saving computational resources. 
+However, empirically, a maximum extending length value larger than 6000 would not be helpful for saving computational resources. 
+This value would not be precise in controlling output size, especially when pre-group (followed by '-P') is turn on.
+In the auto mode, the maximum extending length is estimated based on the sizes of the gap regions that not covered in
+the seed sequences. A sequence of a closely related species would be preferred for estimating a better maximum extending length value. 
+If you are using limited loci, e.g. rbcL gene as the seed for assembling the whole plastome (with extending length ca. 75000 >> 6000), 
+you should set maximum extending length to inf. 
+Should be a list of numbers/auto/no split by comma(s) on a multi-organelle mode, with the same list length to organelle_type (followed by '-F').
+Default: inf.</td></tr>
 <tr>
 <td nowrap="nowrap"><code>-k</code></td>
 <td nowrap="nowrap">int[,int]</td>
@@ -231,11 +279,22 @@ Default: SEQ_DB_PATH/*.fasta</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--genes</code></td>
 <td nowrap="nowrap">str</td>
-<td>Followed with a customized database (a fasta file or the base name of a blast database) containing or made of ONE set of protein coding genes and ribosomal RNAs extracted from ONE reference genome that you want to assemble. Should be a list of databases split by comma(s) on a multi-organelle mode, with the same list length to organelle_type (followed by '-F'</td></tr>
+<td>Followed with a customized database (a fasta file or the base name of a blast database) containing
+or made of ONE set of protein coding genes and ribosomal RNAs extracted from ONE reference genome that you want to assemble. 
+Should be a list of databases split by comma(s) on a multi-organelle mode, 
+with the same list length to organelle_type (followed by '-F'). 
+This is optional for any organelle mentioned in '-F' but required for 'anonym'. 
+By default, default database(s) in LBL_DB_PATH would be used contingent on the organelle types chosen (-F).
+The default value will become invalid when '--genes' or '--ex-genes' is used.</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--ex-genes</code></td>
 <td nowrap="nowrap">str</td>
-<td>This is optional and Not suggested, since non-target contigs could contribute information for better downstream coverage-based clustering. Followed with a customized database (a fasta file or the base name of a blast database) containing or made of protein coding genes and ribosomal RNAs extracted from reference genome(s) that you want to exclude. Could be a list of databases split by comma(s) but NOT required to have the same list length to organelle_type (followed by '-F'</td></tr>
+<td>This is optional and Not suggested, since non-target contigs could contribute information 
+for better downstream coverage-based clustering. Followed with a customized database 
+(a fasta file or the base name of a blast database) containing or made of protein coding genes and 
+ribosomal RNAs extracted from reference genome(s) that you want to exclude. Could be a list of databases split by comma(s) 
+but NOT required to have the same list length to organelle_type (followed by '-F'). 
+The default value will become invalid when '--genes' or '--ex-genes' is used.</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--disentangle-df</code></td>
 <td nowrap="nowrap">float</td>
@@ -267,11 +326,22 @@ Default: SEQ_DB_PATH/*.fasta</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--expected-max-size</code></td>
 <td nowrap="nowrap">str</td>
-<td>Expected maximum target genome size(s) for disentangling. Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, with the same list length to organelle_type (followed by '-F'</td></tr>
+<td>Expected maximum target genome size(s) for disentangling. 
+Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, with the same list length to organelle_type 
+(followed by '-F').
+Default: 
+<br>250000 (-F embplant_pt/fungus_mt), 
+<br>25000 (-F embplant_nr/animal_mt/fungus_nr), 
+<br>1000000 (-F embplant_mt/other_pt),
+<br>1000000,1000000,250000 (-F other_pt,embplant_mt,fungus_mt)
+</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--expected-min-size</code></td>
 <td nowrap="nowrap">str</td>
-<td>Expected minimum target genome size(s) for disentangling. Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, with the same list length to organelle_type (followed by '-F'</td></tr>
+<td>Expected minimum target genome size(s) for disentangling. 
+Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, 
+with the same list length to organelle_type (followed by '-F'). 
+Default: 10000 for all</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--reverse-lsc</code></td>
 <td nowrap="nowrap"></td>
@@ -403,7 +473,14 @@ A **detailed** introduction of all arguments can be found by:
 <tr>
 <td nowrap="nowrap"><code>-F</code></td>
 <td nowrap="nowrap">str</td>
-<td>This flag should be followed with embplant_pt (embryophyta plant plastome), other_pt (non-embryophyta plant plastome), embplant_mt (plant mitochondrion), embplant_nr (plant nuclear ribosomal RNA), animal_mt (animal mitochondrion), fungus_mt (fungus mitochondrion), fungus_nr (fungus nuclear ribosomal RNA), or embplant_mt,other_pt,fungus_mt (the combination of any of above organelle genomes split by comma(s), which might be computationally more intensive than separate runs), or anonym (uncertain organelle genome type, with customized gene database ('--genes'</td></tr>
+<td>This flag should be followed with embplant_pt (embryophyta plant plastome), 
+other_pt (non-embryophyta plant plastome), embplant_mt (plant mitochondrion), 
+embplant_nr (plant nuclear ribosomal RNA), animal_mt (animal mitochondrion), 
+fungus_mt (fungus mitochondrion), fungus_nr (fungus nuclear ribosomal RNA), 
+or embplant_mt,other_pt,fungus_mt (the combination of any of above organelle genomes split by comma(s), 
+which might be computationally more intensive than separate runs), 
+or anonym (uncertain organelle genome type). 
+The anonym should be used with customized seed and label databases ('-s' and '--genes'). </td></tr>
 <tr>
 <td nowrap="nowrap"><code>-g</code></td>
 <td nowrap="nowrap"></td>
@@ -423,15 +500,29 @@ A **detailed** introduction of all arguments can be found by:
 <tr>
 <td nowrap="nowrap"><code>--config-dir</code></td>
 <td nowrap="nowrap">str</td>
-<td>The directory where the configuration file and default databases were placed. The default value also can be changed by adding 'export GETORG_PATH=your_favor' to the shell script (e.g. ~/.bash_profile or ~/.bashrc) Default: " + GO_PATH</td></tr>
+<td>The directory where the configuration file and default databases were placed. 
+The default value also can be changed by adding 'export GETORG_PATH=your_favor' to the shell script (e.g. ~/.bash_profile or ~/.bashrc) 
+<br>Default: ~/.GetOrganelle</td></tr>
+<tr>
 <tr>
 <td nowrap="nowrap"><code>--genes</code></td>
 <td nowrap="nowrap">str</td>
-<td>Followed with a customized database (a fasta file or the base name of a blast database) containing or made of ONE set of protein coding genes and ribosomal RNAs extracted from ONE reference genome that you want to assemble. Should be a list of databases split by comma(s) on a multi-organelle mode, with the same list length to organelle_type (followed by '-F'</td></tr>
+<td>Followed with a customized database (a fasta file or the base name of a blast database) containing
+or made of ONE set of protein coding genes and ribosomal RNAs extracted from ONE reference genome that you want to assemble. 
+Should be a list of databases split by comma(s) on a multi-organelle mode, 
+with the same list length to organelle_type (followed by '-F'). 
+This is optional for any organelle mentioned in '-F' but required for 'anonym'. 
+By default, default database(s) in LBL_DB_PATH would be used contingent on the organelle types chosen (-F).
+The default value will become invalid when '--genes' or '--ex-genes' is used.</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--ex-genes</code></td>
 <td nowrap="nowrap">str</td>
-<td>This is optional and Not suggested, since non-target contigs could contribute information for better downstream coverage-based clustering. Followed with a customized database (a fasta file or the base name of a blast database) containing or made of protein coding genes and ribosomal RNAs extracted from reference genome(s) that you want to exclude. Could be a list of databases split by comma(s) but NOT required to have the same list length to organelle_type (followed by '-F'</td></tr>
+<td>This is optional and Not suggested, since non-target contigs could contribute information 
+for better downstream coverage-based clustering. Followed with a customized database 
+(a fasta file or the base name of a blast database) containing or made of protein coding genes and 
+ribosomal RNAs extracted from reference genome(s) that you want to exclude. Could be a list of databases split by comma(s) 
+but NOT required to have the same list length to organelle_type (followed by '-F'). 
+The default value will become invalid when '--genes' or '--ex-genes' is used.</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--no-slim</code></td>
 <td nowrap="nowrap"></td>
@@ -491,11 +582,22 @@ Default:
 <tr>
 <td nowrap="nowrap"><code>--expected-max-size</code></td>
 <td nowrap="nowrap">str</td>
-<td>Expected maximum target genome size(s) for disentangling. Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, with the same list length to organelle_type (followed by '-F'</td></tr>
+<td>Expected maximum target genome size(s) for disentangling. 
+Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, with the same list length to organelle_type 
+(followed by '-F').
+Default: 
+<br>250000 (-F embplant_pt/fungus_mt), 
+<br>25000 (-F embplant_nr/animal_mt/fungus_nr), 
+<br>1000000 (-F embplant_mt/other_pt),
+<br>1000000,1000000,250000 (-F other_pt,embplant_mt,fungus_mt)
+</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--expected-min-size</code></td>
-<td nowrap="nowrap">int</td>
-<td>Expected minimum target genome size(s) for disentangling. Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, with the same list length to organelle_type (followed by '-F'</td></tr>
+<td nowrap="nowrap">str</td>
+<td>Expected minimum target genome size(s) for disentangling. 
+Should be a list of INTEGER numbers split by comma(s) on a multi-organelle mode, 
+with the same list length to organelle_type (followed by '-F'). 
+Default: 10000 for all</td></tr>
 <tr>
 <td nowrap="nowrap"><code>--reverse-lsc</code></td>
 <td nowrap="nowrap"></td>
