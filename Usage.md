@@ -21,8 +21,8 @@ A **brief** introduction of frequently-used arguments can be found by:
 <table>
 <tbody>
 
-<tr>
 <div id="gor-b-options-1"></div>
+<tr>
 <td nowrap="nowrap"><code>-1</code></td>
 <td nowrap="nowrap">str</td>
 <td>Input file with forward paired-end reads (*.fq/.gz/.tar.gz).</td></tr>
