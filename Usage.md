@@ -7,7 +7,7 @@ The minimal recipe of assembling an organelle genome (e.g. chloroplast genome) f
 
     get_organelle_from_reads.py -1 forward.fq -2 reverse.fq -o plastome_output -R 15 -k 21,45,65,85,105 -F embplant_pt 
 
-A brief introduction of frequently-used arguments can be found by:
+A **brief** introduction of frequently-used arguments can be found by:
 
     get_organelle_from_reads.py -h
 
@@ -32,7 +32,7 @@ A brief introduction of frequently-used arguments can be found by:
 </tbody>
 </table>
 
-A detailed introduction of all arguments can be found by:
+A **detailed** introduction of all arguments can be found by:
 
     get_organelle_from_reads.py --help
 
