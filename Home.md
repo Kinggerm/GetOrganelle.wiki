@@ -27,6 +27,7 @@
 * [Example 4](https://github.com/Kinggerm/GetOrganelle/wiki/Example-4) - Animal mitogenome assembly using a real dataset.
 * [Example 5](https://github.com/Kinggerm/GetOrganelle/wiki/Example-5) - Fungal mitogenome assembly using a real dataset.
 
+## [Usage](https://github.com/Kinggerm/GetOrganelle/wiki/Usage)
 
 ## [Q&A](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ)
 

@@ -30,6 +30,8 @@
 * [Example 4 - Animal mito](https://github.com/Kinggerm/GetOrganelle/wiki/Example-4)
 * [Example 5 - Fungal mito](https://github.com/Kinggerm/GetOrganelle/wiki/Example-5)
 
+## [Usage](https://github.com/Kinggerm/GetOrganelle/wiki/Usage)
+
 ## [FAQ](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ)
 
 * [General](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#general)
