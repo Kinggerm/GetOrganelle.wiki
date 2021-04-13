@@ -3,7 +3,7 @@
   * [Is GetOrganelle a de novo assembler?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#given-that-get_organelle_from_readspy-takes-the-inputdefault-seedlabel-sequence-is-it-still-a-de-novo-assembler)
   * [How to assemble custom loci?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-assemble-custom-loci)
 - [Errors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#errors)
-  * [(ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)]()
+  * [(ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-died-with-signal-6-abrt-core-dumped)
 - [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
   * [How does the databases influence the final result?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-the-seed-database--s-and-label-database---genes-influence-the-final-result)
   * [How many reads shall I input?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-many-reads-shall-i-input)
@@ -130,16 +130,19 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
 If you are assembling plastome with IRs and get two *fasta files, 
 please see the [answer to the next question](#what-are-the-differences-of-complete1path_sequencefasta-and-complete2path_sequencefasta-output-files).
 
-Otherwise, those *path_sequence.fasta files are caused by other repeats, accounting for the assembling uncertainty.
+Otherwise, those *path_sequence.fasta files are caused by other repeats, accounting for the assembling uncertainties.
 As a de novo organelle genome assembler, GetOrganelle is exporting all possible configurations by default. 
+
 The Fig 2 of [GetOrganelle paper](https://doi.org/10.1186/s13059-020-02154-5) (attached below) expressed this "all possible configurations" idea.
 
-In this Fig 2 plastome case, the two symmetrical configurations (inside the green box) out of all six configurations are more likely to be the two real plastome structures.
+In this Fig 2 plastome case, the two symmetrical configurations (inside the green dashed-line box) out of all six configurations are more likely to be the two real plastome structures.
 The two *.fasta files with those two symmetrical configurations will be marked with `repeat_pattern1` in their file names, e.g. `embplant_pt.K105.complete.graph1.1.repeat_pattern1.path_sequence.fasta` and `embplant_pt.K105.complete.graph1.2.repeat_pattern1.path_sequence.fasta`.
 <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13059-020-02154-5/MediaObjects/13059_2020_2154_Fig2_HTML.png">
 
-In other cases, when there's no clue of what kind of configurations are more realistic, 
-you have to accept the uncertainty, or use other data sources, e.g. using library of read pairs or long reads spanning over the repeat regions for the repeat resolution.
+In other cases (animal mitochondrial genome or other organelle genome types), 
+when there's no clue of what kind of configurations are more realistic, 
+you have to keep the uncertainties (e.g. using the contigs of the `GFA` file for downstream analysis), 
+or use other data sources, e.g. using library of read pairs or long reads spanning over the repeat regions for the repeat resolution.
 
 ### What are the differences of complete*.1.path_sequence.fasta and complete*.2.path_sequence.fasta output files?
 
