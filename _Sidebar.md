@@ -32,6 +32,9 @@
 
 ## [Usage](https://github.com/Kinggerm/GetOrganelle/wiki/Usage)
 
+* [Main scripts](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#main-scripts)
+* [Utilities](https://github.com/Kinggerm/GetOrganelle/wiki/Usage#utilities)
+
 ## [FAQ](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ)
 
 * [General](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#general)
