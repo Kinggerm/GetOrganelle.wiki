@@ -1,6 +1,7 @@
 
 - [General](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#general)
-  * [Is GetOrganelle a de novo assembler?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#given-that-get_organelle_from_readspy-takes-the-inputdefault-seedlabel-sequence-is-it-still-a-de-novo-assembler)
+  * [Is GetOrganelle a de novo assembler?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#given-that-get_organelle_from_readspy-takes-an-input-or-default-seedlabel-sequence-is-it-still-a-de-novo-assembler)
+  * [How to assemble a target organelle genome using my own reference](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ/_edit#how-to-assemble-a-target-organelle-genome-using-my-own-reference)
   * [How to assemble custom loci?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-assemble-custom-loci)
 - [Errors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#errors)
   * [(ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-died-with-signal-6-abrt-core-dumped)
@@ -15,7 +16,7 @@
   * [Why "circular genome" for embplant_nr/fungus_nr?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-for-embplant_nrfungus_nr)
 ## General
 
-### Given that get_organelle_from_reads.py takes the input/default seed/label sequence, is it still a de novo assembler?
+### Given that get_organelle_from_reads.py takes an input (or default) seed/label sequence, is it still a de novo assembler?
 
 Yes, it is de novo. 
 
@@ -23,7 +24,43 @@ The input seed sequence is only being used as a starter for recruiting more over
 
 The label database is only being used to improve distinguishing among plastome/mitogenome/nuclear sequence in the assembly graph filtering and disentangling process.
 
-This is totally different from the typical genome-guided approaches where aligned reads are stitched into the new genome sequence and where the new genome is reconstructed based on the reference sequence. Here the organelle genome is totally de novo assembled from the actual recruited reads.
+This is totally different from the typical reference genome-guided approaches where aligned reads are stitched into the new genome sequence and where the new genome is reconstructed based on the reference sequence. Here the organelle genome is totally de novo assembled from the actual recruited reads.
+
+### How to assemble a target organelle genome using my own reference?
+
+Currently, GetOrganelle does NOT offer a reference-guided assembly (see the answer [above](#given-that-get_organelle_from_readspy-takes-an-input-or-default-seedlabel-sequence-is-it-still-a-de-novo-assembler)).
+
+Instead, you may input a closely related organelle genome as the seed database (`-s`) and label database (`--genes`). 
+Using a custom seed database will be helpful in many situations (e.g. too few initial seed, bad parameter estimation, high sequencing heterogeneity), however, using a custom label database NOT necessary/helpful unless the target organelle is too diverged from the default label database (e.g. animal/fungal mitogenome). 
+
+Although using custom databases is NOT typical for chloroplast genome assembly, let us use the chloroplast genome assembly as the example for ~~reverse psychology~~ fun:
+
+* If you want to use [NC_047400](https://www.ncbi.nlm.nih.gov/nuccore/NC_047400) and [NC_047059](https://www.ncbi.nlm.nih.gov/nuccore/NC_047059) as the **custom seed database**, what you need to do is simply download the fasta files from genbank, cat them into one fasta file (e.g. legume_cp.fasta), and run GetOrganelle:
+
+      cat NC_047400.fasta NC_047059.fasta > legume_cp.fasta
+      get_organelle_from_reads.py -1 forward.fq -2 reverse.fq -o plastome_output -R 15 -k 21,45,65,85,105 -F embplant_pt -s legume_cp.fasta
+
+* If you want to use a combination of [NC_047400](https://www.ncbi.nlm.nih.gov/nuccore/NC_047400), [NC_047059](https://www.ncbi.nlm.nih.gov/nuccore/NC_047059), and [NC_047060](https://www.ncbi.nlm.nih.gov/nuccore/NC_047060) as both the **custom seed database** and the **custom label database** :
+
+  1. Download the gb format files of NC_047400, NC_047059 and NC_047060.
+  2. Making the seed database. Convert the gb file into a fasta file. You definitely have tons of ways to do this, here is just one option
+
+          # pip install biopython  # you may need to install biopython for transeq.py
+          wget https://raw.githubusercontent.com/Kinggerm/PersonalUtilities/master/transeq.py
+          python transeq.py genbank fasta NC_047400.gb NC_047059.gb NC_047060.gb
+          cat NC_047400.fasta NC_047059.fasta NC_047060.fasta > legume_cp.seed.fasta
+    
+  3. Making the label database. Extract the cds from the gb file with sequence headers in the form of `>name type - any_other_info_without_space`, e.g. `>rbcL CDS - NC_047400--Chamaecrista_mimosoides`. You also have other choices, but I have a script designed for extracting genes from genbank-format organelle genome data available at https://github.com/Kinggerm/PersonalUtilities, which is mentioned in [Zhang et al. 2020](https://academic.oup.com/sysbio/article/69/4/613/5739458).
+
+          # pip install biopython  # you may need to install biopython for get_annotated_regions_from_gb.py
+          wget https://raw.githubusercontent.com/Kinggerm/PersonalUtilities/master/get_annotated_regions_from_gb.py
+          python get_annotated_regions_from_gb.py NC_047400.gb NC_047400.gb NC_047400.gb -o legume.cds -t CDS --mix
+          mv legume.cds/gene/gene.fasta legume_cp.label.fasta
+
+  4. run GetOrganelle using the seed database (NC_047400.seed.fasta) and label database (NC_047400.label.fasta)
+          
+          get_organelle_from_reads.py -1 forward.fq -2 reverse.fq -o plastome_output -R 15 -k 21,45,65,85,105 -F embplant_pt -s legume_cp.seed.fasta --genes legume_cp.label.fasta
+
 
 ### How to assemble custom loci?
 
