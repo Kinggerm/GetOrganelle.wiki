@@ -38,7 +38,7 @@ Although using custom databases is NOT typical for chloroplast genome assembly, 
 * If you want to use [NC_047400](https://www.ncbi.nlm.nih.gov/nuccore/NC_047400) and [NC_047059](https://www.ncbi.nlm.nih.gov/nuccore/NC_047059) as the **custom seed database**, what you need to do is simply download the fasta files from genbank, cat them into one fasta file (e.g. legume_cp.fasta), and run GetOrganelle:
 
       cat NC_047400.fasta NC_047059.fasta > legume_cp.fasta
-      get_organelle_from_reads.py -1 forward.fq -2 reverse.fq -o plastome_output -R 15 -k 21,45,65,85,105 -F embplant_pt -s legume_cp.fasta
+      get_organelle_from_reads.py -s legume_cp.fasta -1 forward.fq -2 reverse.fq -o plastome_output -R 15 -k 21,45,65,85,105 -F embplant_pt
 
 * If you want to use a combination of [NC_047400](https://www.ncbi.nlm.nih.gov/nuccore/NC_047400), [NC_047059](https://www.ncbi.nlm.nih.gov/nuccore/NC_047059), and [NC_047060](https://www.ncbi.nlm.nih.gov/nuccore/NC_047060) as both the **custom seed database** and the **custom label database** :
 
@@ -59,7 +59,7 @@ Although using custom databases is NOT typical for chloroplast genome assembly, 
 
   4. run GetOrganelle using the seed database (NC_047400.seed.fasta) and label database (NC_047400.label.fasta)
           
-          get_organelle_from_reads.py -1 forward.fq -2 reverse.fq -o plastome_output -R 15 -k 21,45,65,85,105 -F embplant_pt -s legume_cp.seed.fasta --genes legume_cp.label.fasta
+          get_organelle_from_reads.py -s legume_cp.seed.fasta --genes legume_cp.label.fasta -1 forward.fq -2 reverse.fq -o plastome_output -R 15 -k 21,45,65,85,105 -F embplant_pt
 
 
 ### How to assemble custom loci?
