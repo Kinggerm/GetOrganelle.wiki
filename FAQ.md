@@ -186,7 +186,7 @@ or use other data sources, e.g. using library of read pairs or long reads spanni
 
 ## What are the differences of complete*.1.path_sequence.fasta and complete*.2.path_sequence.fasta output files?
 
-If you are assembling plastome with IRs, the assembly result should be two equimolar isomeric sequences. Both of them are right and coexist in plant ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)). For publication, people tend to use just one of them. You can pick the configuration of which the SSC region is in the same direction with most of your data or outgroup, which makes downstream annotation/analysis easier.
+If you are assembling the plastome with IRs, the assembly result should be two equimolar isomeric sequences. Both of them are right and coexist in the plant ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)). For publication, people tend to use just one of them. You can pick the configuration of which the SSC region is in the same direction with most of your data or outgroup, which makes downstream annotation/analysis easier.
 
 _Fig 1. Typical Assembly Graph of a Plastome_ ([Issue 22](https://github.com/Kinggerm/GetOrganelle/issues/22)) 
 
@@ -216,10 +216,10 @@ Similar questions:
 The nuclear ribosomal DNAs generally formed tandem repeats in the following units: `-(ETS-18S-ITS1-5.8S-ITS2-28S-IGS)-`. 
 Ideally, if every two units are connected end-to-end, it can be represented by a circular sequence.
 Practically, short reads assemblies will be also circularized assembly graph if all these regions are concertedly evolved.
-This is how you get the "circular genome" in current GetOrganelle 1.7*.
+This is how you get the "circular genome" in the current GetOrganelle 1.7*.
 
 However, please keep in mind, in a large number of cases, IGS will not be completely concerted, creating complicated bubbles and knots in the assembly graph. 
-Even if concerted, IGS basically cannot be aligned to closely related species, therefore useless for many downstream analysis.
+Even if concerted, IGS basically cannot be aligned to closely related species, therefore useless for many downstream analyses.
 
 Besides, in a number of cases, ITS will not be completely concertedly evolved, creating complicated bubbles in the assembly graph.
 
