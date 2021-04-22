@@ -201,7 +201,7 @@ Similar questions:
 
 ## How does GetOrganelle choose the start point and strand for a circular genome?
 
-The general principles that GetOrganelle use to pick the start point (cutting point in a circular genome) is starting with the `orf-richest` strand of the `longest single copy contig`. Two modifications was made for `embplant_pt`: 1) the searching will expand to an entire continuous single copy region rather than just a single copy contig, namely the `longest single copy region`; 2) the strand will be the `orf-least` strand of that region.
+The general principle that GetOrganelle uses to pick the start point (cutting point in a circular genome) is starting with the `orf-richest` strand of the `longest single copy contig`. Two extra modifications were made for `embplant_pt`: 1) the searching will expand to an entire continuous single copy region rather than just a single copy contig, namely the `longest single copy region`; 2) the strand will be the `orf-least` strand of that region.
 
 If you have achieved a complete chloroplast genome with IRs but want to reverse the output LSC region, you may use 
 
