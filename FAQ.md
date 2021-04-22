@@ -205,7 +205,7 @@ The general principle that GetOrganelle uses to pick the start point (cutting po
 
 If you have achieved a complete chloroplast genome with IRs but want to reverse the output LSC region, you may use 
 
-    get_organelle_from_assembly.py --reverse-lsc --no-slim the_previous_output.gfa -o new_output
+    get_organelle_from_assembly.py --reverse-lsc --no-slim -g the_previous_output.gfa -o new_output
 
 Similar questions:
 
