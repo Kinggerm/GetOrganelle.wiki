@@ -30,8 +30,8 @@ Execute following curl commands to download a stable version (see more versions 
     # To dowload GetOrganelle using curl and decompress it. 
     # Supposing you download GetOrganelle to ~/Downloads
     cd ~/Downloads
-    curl -L https://github.com/Kinggerm/GetOrganelle/archive/1.7.3.5.tar.gz | tar zx
-    mv GetOrganelle-1.7.3.5 GetOrganelle
+    curl -L https://github.com/Kinggerm/GetOrganelle/archive/1.7.4.1.tar.gz | tar zx
+    mv GetOrganelle-1.7.4.1 GetOrganelle
     
     # If you want to use the binaries of dependencies (SPAdes, Bowtie2, Blast) from GetOrganelleDep
     cd GetOrganelle
