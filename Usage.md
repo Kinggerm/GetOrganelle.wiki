@@ -508,6 +508,8 @@ The basic recipe of assembling an organelle genome (e.g. chloroplast genome) fro
 
     get_organelle_from_assembly.py -g assembly_graph.gfa -o plastome_output -F embplant_pt 
 
+**Tips**: You may add `--min-depth KMER_DPETH_THRESHOLD` to throw away most shallow coverage contigs for a quick run. If it is still taking long time, kill it and restart it with a larger `KMER_DPETH_THRESHOLD`. When the quick run fiinshed, check the coverage of the target genome (the log file will tell you) if it is significantly deviated from the `KMER_DPETH_THRESHOLD`: if the output target genome has much larger, say 5 times larger, than the `KMER_DPETH_THRESHOLD`, the output should be generally free from the influence of the `KMER_DPETH_THRESHOLD`; if the output target genome has similar depth to the `KMER_DPETH_THRESHOLD` or there was no target genome found, try to reduce the `KMER_DPETH_THRESHOLD`.
+
 A **brief** introduction of frequently-used arguments can be found by:
 
     get_organelle_from_assembly.py -h
