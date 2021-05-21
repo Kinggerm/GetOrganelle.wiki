@@ -4,6 +4,7 @@
   * [How to assemble a target organelle genome using my own reference](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-assemble-a-target-organelle-genome-using-my-own-reference)
   * [How to assemble custom loci?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-assemble-custom-loci)
 - [Errors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#errors)
+  * [bowtie2 cannot be found](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#bowtie2-cannot-be-found)
   * [(ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-died-with-signal-6-abrt-core-dumped)
 - [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
   * [How does the databases influence the final result?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-the-seed-database--s-and-label-database---genes-influence-the-final-result)
