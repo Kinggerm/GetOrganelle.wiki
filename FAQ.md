@@ -224,7 +224,7 @@ Similar questions:
 
 * **What shall I do if the LSC region is in a reverse direction from a closely-related published chloroplast genome?**
 
-## Why does GetOrganelle generate a "circular genome" for embplant_nr/fungus_nr?
+## Why does GetOrganelle generate a "circular genome" (or not) for embplant_nr/fungus_nr?
 
 The nuclear ribosomal DNAs generally formed tandem repeats in the following units: `-(ETS-18S-ITS1-5.8S-ITS2-28S-IGS)-`. 
 Ideally, if every two units are connected end-to-end, it can be represented by a circular sequence.
