@@ -14,7 +14,7 @@
   * [Why are there so many *path_sequence.fasta files?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-are-there-so-many-path_sequencefasta-files)
   * [What are the differences between *1.path_sequence.fasta and *2.path_sequence.fasta?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-are-the-differences-of-complete1path_sequencefasta-and-complete2path_sequencefasta-output-files) 
   * [How does GetOrganelle choose the start point and strand for a circular genome?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-getorganelle-choose-the-start-point-and-strand-for-a-circular-genome)
-  * [Why "circular genome" for embplant_nr/fungus_nr?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-for-embplant_nrfungus_nr)
+  * [Why "circular genome" or "not circular genome" for embplant_nr/fungus_nr?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-for-embplant_nrfungus_nr)
 
 
 # General
@@ -78,6 +78,16 @@ Besides the usual GetOrganelle options, the relevant options you need for assemb
 
 # Errors
 
+## bowtie2 cannot be found
+
+Recently, after installing GetOrganelle using conda, some users may encountered the error `bowtie2 cannot be found`. Meanwhile, when they tested `bowtie2` in the terminal, they got similar error like:
+`/path-to/bin/bowtie2-align-s: error while loading shared libraries: libtbb.so.2: cannot open shared object file: No such file or directory`. Also see [issue 85](https://github.com/Kinggerm/GetOrganelle/issues/85).
+
+This was caused by the most recent version of TBB (v2021.1.1), you may solve this by:
+
+    conda install tbb=2020.2
+
+
 ## (ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)
 
 ```
@@ -110,7 +120,7 @@ When it comes to how many are required, there's no exact answer for all. Differe
 
 ## How to speed up GetOrganelle runs?
 
-While the default parameters are set preferring accuracy/success than computational efficiency, one may fine-tune the parameters below to significantly speed up the first run:
+Some users complain about the running speed of GetOrganelle comparing to NOVOPlasty. However, the default parameters are designed to prefer accuracy/success more than computational efficiency. One may fine-tune the parameters below to significantly speed up the first run while still maintaining a better accuracy and successful rate than NOVOPlasty:
   
   - `-R`, a smaller number of rounds (default: conditioning on `-F`) will reduce the extended (recruited) reads, therefore less (SPAdes) assembly time.
   - `--larger-auto-ws`, use this flag to generate a slightly larger word size and less extended reads, therefore less assembly time.
@@ -133,7 +143,7 @@ Besides, parameters for animal mitogenome assembly have not been fine-tuned well
 
 ## What should I do with incomplete result/"broken assembly graph"?
 
-Please use the recommended commands first and troubleshoot any `ERROR` (installation or running errors) before checking the instructions below.
+Please use the recommended commands first and troubleshoot any `ERROR` (installation or running errors) before checking the instructions below. For `embplant_nr`/`fungus_nr` assembly, please first refer to [here](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-for-embplant_nrfungus_nr) before trying to improve.
 
 1. If the assembly graph (*.fastg) is an [organelle-sufficient graph](https://github.com/Kinggerm/GetOrganelle/wiki/Terminology#organelle-sufficient-graph).
     
@@ -221,8 +231,8 @@ Ideally, if every two units are connected end-to-end, it can be represented by a
 Practically, short reads assemblies will be also circularized assembly graph if all these regions are concertedly evolved.
 This is how you get the "circular genome" in the current GetOrganelle 1.7*.
 
-However, please keep in mind, in a large number of cases, IGS will not be completely concerted, creating complicated bubbles and knots in the assembly graph. 
-Even if concerted, IGS basically cannot be aligned to closely related species, therefore useless for many downstream analyses.
+However, please keep in mind, in a large number of cases, IGS will not be completely concerted, creating complicated bubbles and knots in the assembly graph. In this commonly-seen case, GetOrganelle will not generate circular result, but linear scaffolds (ideally 1 scaffold with length 6~10 Kbp). 
+Actually, even if concerted ("circular genome" generated), IGS region can barely be aligned to closely related species, therefore useless for many downstream analyses.
 
 Besides, in a number of cases, ITS will not be completely concertedly evolved, creating complicated bubbles in the assembly graph.
 
