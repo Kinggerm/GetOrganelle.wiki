@@ -190,6 +190,8 @@ In this Fig 2 plastome case, the two symmetrical configurations (inside the gree
 The two *.fasta files with those two symmetrical configurations will be marked with `repeat_pattern1` in their file names, e.g. `embplant_pt.K105.complete.graph1.1.repeat_pattern1.path_sequence.fasta` and `embplant_pt.K105.complete.graph1.2.repeat_pattern1.path_sequence.fasta`.
 <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13059-020-02154-5/MediaObjects/13059_2020_2154_Fig2_HTML.png">
 
+Another solvable case comes from the SC and the IR region sharing short repeats, in that case, `repeat_pattern` may or may not be seen in the output fasta file names. The detailed solutions are described in [issue-86](https://github.com/Kinggerm/GetOrganelle/issues/86).
+
 In other cases (animal mitochondrial genome or other organelle genome types), 
 when there's no clue of what kind of configurations are more realistic, 
 you have to keep the uncertainties (e.g. using the contigs of the `GFA` file for downstream analysis), 
