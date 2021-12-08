@@ -164,7 +164,7 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
 2. If the assembly graph (*.fastg) is NOT an organelle-sufficient graph.
 
     2.1 If the graph is near complete (e.g. 1~4 contigs/scaffolds), try rerun `get_organelle_from_reads.py` with following parameter adjustments (helpfulness-decreasingly ranked; most helpful options are marked with ^):
-    * ^ reducing word size (`-w`) if your working environment could supply more memory. If no word size was given for the first run, it will be automatically estimated by the program and logged in the `get_org.log.txt`. This will more likely to be helpful when AW/AI seemed stable/barely-changed as rounds increase in the old run.
+    * ^ reducing word size (`-w`) if your working environment could supply more memory. If no word size was given for the first run, it will be automatically estimated by the program and logged in the `get_org.log.txt`, where you can find the value to start reducing. Reducing word size will more likely to be helpful when AW/AI seemed stable/barely-changed as rounds increase in the old run.
     * ^ increasing input reads (`--reduce-reads-for-coverage` or `--max-reads`) if reads were reduced by any of these two options.
     * ^ using a closely-related organelle genome as the seed (`-s`) if the target genome is animal mitogenome (highly recommended), or your reads quality is poor, or target coverage is highly uneven. For animal genome assembly or cases without closely-related seed, using the output of the previous run as the seed for a second run will be a good choice.
     * increasing rounds (`-R`). Suggested rounds are sufficient for most samples, unless your sample has extremely low coverage and the seed is highly divergent from the target.
