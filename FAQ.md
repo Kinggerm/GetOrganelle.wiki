@@ -174,7 +174,7 @@ Please use the recommended commands first and troubleshoot any `ERROR` (installa
     
     alternatively, (if you have sufficient computational resources) you can assembly the raw reads directly using SPAdes, then use `get_organelle_from_assembly.py` to extract the target organelle genome sequence.
     
-    2.2 If the graph is highly fragmented, you can still try above parameter adjustment (see 2.1) but the completeness chance will be very low. For easier downstream analysis, you could use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then manually extract the gap-containing "complete" organelle genome from the `Graph A'`.
+    2.2 If the graph is highly fragmented, you can still try above parameter adjustment (see 2.1) but the completeness chance will be very low. For easier downstream analysis, you could use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then use `get_organelle_from_assembly.py` to extract the gap-containing "complete" organelle genome from the `Graph A'`. You may also do above steps for multiple iterations and/or do manual graph checking/pruning in Bandage within steps.
 
 ## Why are there so many *path_sequence.fasta files?
 
