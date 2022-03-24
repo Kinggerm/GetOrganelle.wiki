@@ -7,7 +7,7 @@
   * [bowtie2 cannot be found](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#bowtie2-cannot-be-found)
   * [(ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-died-with-signal-6-abrt-core-dumped)
 - [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
-  * [How does the databases influence the final result?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-the-seed-database--s-and-label-database---genes-influence-the-final-result)
+  * [How do the databases influence the final result?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-the-seed-database--s-and-label-database---genes-influence-the-final-result)
   * [How many reads shall I input?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-many-reads-shall-i-input)
   * [How to speed up GetOrganelle runs?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-speed-up-getorganelle-runs)
 - [Output](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#output)
@@ -24,37 +24,37 @@
 
 Yes, it is de novo. 
 
-The input seed sequence is only being used as a starter for recruiting more overlapped reads. The recruited reads will further enrich themselves with more overlapped reads without the starter in the following extending rounds. Then all recruited reads will be de novo assembled into an assembly graph. 
+The input seed sequence is only used as a starter for recruiting more overlapped reads. The recruited reads will further enrich themselves with more overlapped reads without the starter in the following extending rounds. Then all recruited reads will be de novo assembled into an assembly graph. 
 
-The label database is only being used to improve distinguishing among plastome/mitogenome/nuclear sequence in the assembly graph filtering and disentangling process.
+The label database is only used to improve distinguishing among plastome/mitogenome/nuclear sequence in the assembly graph filtering and disentangling process.
 
-This is totally different from the typical reference genome-guided approaches where aligned reads are stitched into the new genome sequence and where the new genome is reconstructed based on the reference sequence. Here the organelle genome is totally de novo assembled from the actual recruited reads.
+It is totally different from the typical reference genome-guided approaches where aligned reads are stitched into the new genome sequence and where the new genome is reconstructed based on the reference sequence. Here the organelle genome is totally de novo assembled from the recruited actual reads.
 
 ## How to assemble a target organelle genome using my own reference?
 
 Currently, GetOrganelle does NOT offer a reference-guided assembly (see the answer [above](#given-that-get_organelle_from_readspy-takes-an-input-or-default-seedlabel-sequence-is-it-still-a-de-novo-assembler)).
 
 Instead, you may input a closely related organelle genome as the seed database (`-s`) and label database (`--genes`). 
-Using a custom seed database will be helpful in many situations (e.g. too few initial seed, bad parameter estimation, high sequencing heterogeneity), however, using a custom label database NOT necessary/helpful unless the target organelle is too diverged from the default label database (e.g. animal/fungal mitogenome). 
+Using a custom seed database will be helpful in many situations (e.g., too few initial seed reads, imperfect parameter estimation, high sequencing heterogeneity); however, using a custom label database is NOT necessary/helpful unless the target organelle is too diverged from the default label database (e.g., animal/fungal mitogenome). 
 
 Although using custom databases is NOT typical for chloroplast genome assembly, let us use the chloroplast genome assembly as the example for ~~reverse psychology~~ fun:
 
-* If you want to use [NC_047400](https://www.ncbi.nlm.nih.gov/nuccore/NC_047400) and [NC_047059](https://www.ncbi.nlm.nih.gov/nuccore/NC_047059) as the **custom seed database**, what you need to do is simply download the fasta files from genbank, cat them into one fasta file (e.g. legume_cp.fasta), and run GetOrganelle:
+* If you want to use [NC_047400](https://www.ncbi.nlm.nih.gov/nuccore/NC_047400) and [NC_047059](https://www.ncbi.nlm.nih.gov/nuccore/NC_047059) as the **custom seed database**, what you need to do is simply download the fasta files from Genbank, cat them into one fasta file (e.g., legume_cp.fasta), and run GetOrganelle:
 
       cat NC_047400.fasta NC_047059.fasta > legume_cp.fasta
       get_organelle_from_reads.py -s legume_cp.fasta -1 forward.fq -2 reverse.fq -o plastome_output -R 15 -k 21,45,65,85,105 -F embplant_pt
 
 * If you want to use a combination of [NC_047400](https://www.ncbi.nlm.nih.gov/nuccore/NC_047400), [NC_047059](https://www.ncbi.nlm.nih.gov/nuccore/NC_047059), and [NC_047060](https://www.ncbi.nlm.nih.gov/nuccore/NC_047060) as both the **custom seed database** and the **custom label database** :
 
-  1. Download the gb format files of NC_047400, NC_047059 and NC_047060.
-  2. Making the seed database. Convert the gb file into a fasta file. You definitely have tons of ways to do this, here is just one option
+  1. Download the gb format files of NC_047400, NC_047059, and NC_047060.
+  2. Making the seed database. Convert the gb file into a fasta file. You definitely have tons of ways to do this; here is just one option
 
           # pip install biopython  # you may need to install biopython for transeq.py
           wget https://raw.githubusercontent.com/Kinggerm/PersonalUtilities/master/transeq.py
           python transeq.py genbank fasta NC_047400.gb NC_047059.gb NC_047060.gb
           cat NC_047400.fasta NC_047059.fasta NC_047060.fasta > legume_cp.seed.fasta
     
-  3. Making the label database. Extract the cds from the gb file with sequence headers in the form of `>name type - any_other_info_without_space`, e.g. `>rbcL CDS - NC_047400--Chamaecrista_mimosoides`. You also have other choices, but I have a script designed for extracting genes from genbank-format organelle genome data available at https://github.com/Kinggerm/PersonalUtilities, which is mentioned in [Zhang et al. 2020](https://academic.oup.com/sysbio/article/69/4/613/5739458).
+  3. Making the label database. Extract the cds from the gb file with sequence headers in the form of `>name type - any_other_info_without_space`, e.g. `>rbcL CDS - NC_047400--Chamaecrista_mimosoides`. You also have other choices, but I have a script designed for extracting genes from Genbank-format organelle genome data available at https://github.com/Kinggerm/PersonalUtilities, which is mentioned in [Zhang et al. 2020](https://academic.oup.com/sysbio/article/69/4/613/5739458).
 
           # pip install biopython  # you may need to install biopython for get_annotated_regions_from_gb.py
           wget https://raw.githubusercontent.com/Kinggerm/PersonalUtilities/master/get_annotated_regions_from_gb.py
@@ -68,23 +68,23 @@ Although using custom databases is NOT typical for chloroplast genome assembly, 
 
 ## How to assemble custom loci?
 
-The idea of _mapping and extending_ could be applied to recruiting loci/subgenomes other than listed organelle types (`embplant_pt`, `embplant_mt`, etc). 
+The idea of _mapping and extending_ could be applied to recruiting loci/subgenomes other than listed organelle types (`embplant_pt`, `embplant_mt`, etc.). 
 Besides the usual GetOrganelle options, the relevant options you need for assembling custom loci are listed as follows:
 
-  - `-s seed.fasta` (required) Used for initial recruitment, the file `seed.fasta` could be one single sequence or a ton of sequences, preferably sequences from closely related taxa included. Ideally the result will be the set of the loci in `seed.fasta`. For example, you have five complete `rbcL` sequences and two complete `trnL_UAA` sequences in `seed.fasta`, the resulting assembly should be one `rbcL` and one `trnL_UAA`. There is no sequence header preference for `seed.fasta`. Masking the repeats with `N` could alleviate computational burden from irrelevant reads.
-  - `--genes label.fasta` (required) Used for labeling and filtering contigs from assembly, the file `label.fasta` could be similar or even the same to `seed.fasta`, except that the sequence headers are preferably like `>name type - any_other_info_without_space`, e.g. `>rbcL gene - Amborella_AJ506156_2`.
-  - `-F anonym` (recommended). # There may be some bugs in some versions, e.g. 1.7.3.3, which are now fixed in 1.7.3.5.
-  - `--max-extending-len 100` (conditional) Use this option to limit the read extending length approximately. The choice of the value (e.g. 100) largely depends on the gap/diverged bases you want GetOrganelle to fill in.
-  - `-P 0` (conditional) This should be chosen on ANY of the following cases, 1) your target has only one or a few copies compared to the nuclear genome, 2) all of your target loci have relatively short lengths (e.g. < 3000 bp).
+  - `-s seed.fasta` (required) Used for initial recruitment, the file `seed.fasta` could be one single sequence or a ton of sequences, preferably with sequences from closely related taxa included. Ideally, the result will be the set of the loci in `seed.fasta`. For example, if you have five complete `rbcL` sequences and two complete `trnL_UAA` sequences in `seed.fasta`, the resulting assembly should be one `rbcL` and one `trnL_UAA`. There is no sequence header preference for `seed.fasta`. Masking the repeats with `N` could alleviate the computational burden from irrelevant reads.
+  - `--genes label.fasta` (required) Used for labeling and filtering contigs from the assembly, the file `label.fasta` could be similar or even the same to `seed.fasta`, except that the sequence headers are preferably like `>name type - any_other_info_without_space`, e.g. `>rbcL gene - Amborella_AJ506156_2`.
+  - `-F anonym` (recommended). # There may be some bugs in some versions, e.g., 1.7.3.3, which are now fixed in 1.7.3.5.
+  - `--max-extending-len 100` (conditional) Use this option to limit the read extending length approximately. The value choice (e.g., 100) largely depends on the gap/diverged bases you want GetOrganelle to fill in.
+  - `-P 0` (conditional) This should be chosen on ANY of the following cases, 1) your target has only one or a few copies compared to the nuclear genome, 2) all of your target loci have relatively short lengths (e.g., < 3000 bp).
 
 # Errors
 
 ## bowtie2 cannot be found
 
-Recently, after installing GetOrganelle using conda, some users may encountered the error `bowtie2 cannot be found`. Meanwhile, when they tested `bowtie2` in the terminal, they got similar error like:
+Recently, after installing GetOrganelle using conda, some users may be encountered the error `bowtie2 cannot be found`. Meanwhile, when they tested `bowtie2` in the terminal, they got similar errors like:
 `/path-to/bin/bowtie2-align-s: error while loading shared libraries: libtbb.so.2: cannot open shared object file: No such file or directory`. Also see [issue 85](https://github.com/Kinggerm/GetOrganelle/issues/85).
 
-This was caused by the most recent version of TBB (v2021.1.1), you may solve this by:
+This was caused by the most recent version of TBB (v2021.1.1), for which you may solve this by:
 
     conda install tbb=2020.2
 
@@ -101,27 +101,27 @@ This was caused by the most recent version of TBB (v2021.1.1), you may solve thi
     (ERR): bowtie2-align died with signal 6 (ABRT) 
 ```
 This error was mainly caused by the corruption of the input reads file. 
-Please use `md5sum` or `shasum` to ensure the data integrity during every data transfer process. 
+Please use `md5sum` or `shasum` to ensure data integrity during every data transfer process. 
 If the original intact reads file(s) is missing, you may try to remove the garbled lines from the current corrupted file 
 and make it in the correct four-lines-per-sequence [FASTQ format](https://en.wikipedia.org/wiki/FASTQ_format).
 You can locate the garbled lines using `grep`, e.g `gunzip -c input.fq.gz | grep -n "A12345:678:BCDE9FGHI:0:1234:5678:90123"`
 
 # Input
 
-## How does the seed database (-s) and label database (--genes) influence the final result?
+## How do the seed database (-s) and label database (--genes) influence the final result?
 
-Since `get_organelle_from_reads.py` is conducting de novo assembly, the input seed/label database have little impact on the final assembly as long as 1) the assembled organelle genome is complete, 2) the assembled organelle genome is the same type (e.g. pt vs mt) to the input database, 3) the reads is not contaminated.
+Since `get_organelle_from_reads.py` is conducting de novo assembly, the input seed/label database have little impact on the final assembly as long as 1) the assembled organelle genome is complete, 2) the assembled organelle genome is the same type (e.g., pt vs. mt) to the input database, 3) the reads is not contaminated.
 
-However, the seed/label database will strongly influence the completeness chance when 1) the coverage is very low or low in some region, or 2) the target organelle genome has very high substitution rate (e.g. animal/fungal mitogenomes). In these cases, using custom databases will increase the assembly completeness chance.
+However, the seed/label database will strongly influence the completeness chance when 1) the coverage is very low or low in some regions, or 2) the target organelle genome has a very high substitution rate (e.g., animal/fungal mitogenomes). In these cases, using custom databases will increase the assembly completeness chance.
 
 ## How many reads shall I input?
 
-In short, input as many reads as you can and `get_organelle_from_reads.py` will automatically estimate the number of reads/read pairs to use, which could be controlled by flags `--max-reads` and `--reduce-reads-for-coverage`.
-When it comes to how many are required, there's no exact answer for all. Different samples have different target read percentages. The default values for `--max-reads` are generally sufficient for most samples.
+In short, input as many reads as you can, and `get_organelle_from_reads.py` will automatically estimate the number of reads/read pairs to use, which could be controlled by flags `--max-reads` and `--reduce-reads-for-coverage`.
+There's no exact answer for all when it comes to how many are required. Different samples have different target read percentages. However, the default values for `--max-reads` are generally sufficient for most samples.
 
 ## How to speed up GetOrganelle runs?
 
-Some users complain about the running speed of GetOrganelle comparing to NOVOPlasty. However, the default parameters are designed to prefer accuracy/success more than computational efficiency. One may fine-tune the parameters below to significantly speed up the first run while still maintaining a better accuracy and successful rate than NOVOPlasty:
+Some users complain about the running speed of GetOrganelle compared to NOVOPlasty. However, the default parameters prefer accuracy/success more than computational efficiency. Therefore, one may fine-tune the parameters below to significantly speed up the first run while still maintaining a better accuracy and success rate than NOVOPlasty:
   
   - `-R`, a smaller number of rounds (default: conditioning on `-F`) will reduce the extended (recruited) reads, therefore less (SPAdes) assembly time.
   - `--larger-auto-ws`, use this flag to generate a slightly larger word size and less extended reads, therefore less assembly time.
@@ -130,51 +130,51 @@ Some users complain about the running speed of GetOrganelle comparing to NOVOPla
   - `-M`, a larger mesh size (default: 2) will speed up the extending and reduce the extended reads
   - `--max-n-words`, a smaller maximum number of words (default: conditional on `-F`) will terminate the extending earlier in some cases, therefore less extended reads and assembly time.
   - `--ignore-k`, a larger threshold will skip more trivial slimming/disentangling runs.
-  - `--fast` is a short cut of using `-R 10 -t 4 -J 5 -M 7 --max-words 3E7 --larger-auto-ws --disentangle-time-limit 360`. Like the default, this mode is just an arbitrary choice with much less running time and lower successful rate (still high among available tools though).
+  - `--fast` is a short cut of using `-R 10 -t 4 -J 5 -M 7 --max-words 3E7 --larger-auto-ws --disentangle-time-limit 360`. As the default, this mode is an arbitrary choice with much less running time and a lower success rate (still high among available tools, though).
 
-or fine-tune the parameters combined with above tunings according to a previous run on the same or a similar dataset:
+or fine-tune parameters combined with bove tunings according to a previous run on the same or a similar dataset:
 
-  - `-w`, a larger word size (than the auto-estimated one) will generally speed up the entire run, by reducing the extended reads given a fixed number of rounds. 
+  - `-w`, a larger word size (than the auto-estimated one) will generally speed up the entire run by reducing the extended reads given a fixed number of rounds. 
 
-Given that there could be a trade-off between success and speed, above tunings may or may not reduce the successful rate. However, as long as the resulting assembly is successful (complete circular), GetOrganelle generally generates consistent assemblies ([Jin et al. 2020](https://doi.org/10.1186/s13059-020-02154-5)), which is great for those who want a quick sample scan. 
+Given that there could be a trade-off between success and speed, the above tunings may or may not reduce the success rate. However, as long as the resulting assembly is successful (complete circular), GetOrganelle generally generates consistent assemblies ([Jin et al. 2020](https://doi.org/10.1186/s13059-020-02154-5)), which is great for those who want a quick sample scan. 
 
-Besides, parameters for animal mitogenome assembly have not been fine-tuned well yet to maximize neither the successful rate nor the computational efficiency (e.g. the auto-estimated word size may be too small). We would appreciate your feedbacks on your empirical datasets.
+Besides, parameters for animal mitogenome assembly have not been fine-tuned well yet to maximize neither the successful rate nor the computational efficiency (e.g., the auto-estimated word size may be too small). We would appreciate your feedback on your empirical datasets.
 
 # Output
 
 ## What should I do with incomplete result/"broken assembly graph"?
 
-Please use the recommended commands first and troubleshoot any `ERROR` (installation or running errors) before checking the instructions below. For `embplant_nr`/`fungus_nr` assembly, please first refer to [here](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-for-embplant_nrfungus_nr) before trying to improve.
+Before checking the instructions below, please use the recommended commands first and troubleshoot any `ERROR` (installation or running errors). For `embplant_nr`/`fungus_nr` assembly, please first refer to [here](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-for-embplant_nrfungus_nr) before trying to improve.
 
 1. If the assembly graph (*.fastg) is an [organelle-sufficient graph](https://github.com/Kinggerm/GetOrganelle/wiki/Terminology#organelle-sufficient-graph).
     
-    Use Bandage to visualize the assembly graph (load both the *.fastg and *.csv) to confirm this. In this case, the assembled assembly graph contains the target genome sequence but GetOrganelle did not navigate the right path(s) for you. Generally you do **not** need to **adjust the parameters to rerun the same dataset**, but modify the assembly graph or look for other evidence for disentangling.
+    Use Bandage to visualize the assembly graph (load both the *.fastg and *.csv) to confirm this. The organelle-sufficient assembly graph contains the target genome sequence, but GetOrganelle did not navigate the right path(s) for you. Generally, you do **not** need to **adjust the parameters to rerun the same dataset**, but modify the assembly graph or look for other evidence for disentangling.
     
-    1.1 If the `WARNING` is `Disentangling timeout` and the organelle contigs in the graph is not inverted-repeat-rich, please increase the time limit e.g. `--disentangle-time-limit 7200`.
+    1.1 If the `WARNING` is `Disentangling timeout` and the organelle contigs in the graph are not inverted-repeat-rich, please increase the time limit, e.g. `--disentangle-time-limit 7200`.
     
-    1.2 If the graph is inverted-repeat-rich, please try to resolve the graph using extra evidence, e.g. mapping with long-insert-sized paired reads or long reads that could spin the repeat region.
+    1.2 If the graph is inverted-repeat-rich, please try to resolve the graph using additional evidence, e.g., mapping with long-insert-sized paired reads or long reads that could spin the repeat region.
 
-    1.3 If the graph has any contig that has extremely high coverage (e.g. 10 times the average) and GetOrganelle failed to estimate the multiplicity, you can try to increase the maximum kmer value (127 for SPAdes) or do the semi-manual disentanglement in Bandage (see [here](https://v.qq.com/x/page/g0602unrcsf.html) or [here](https://www.youtube.com/watch?v=cXUV7k-F26w)).
+    1.3 If the graph has any contig that has exceptionally high coverage (e.g., ten times the average) and GetOrganelle failed to estimate the multiplicity, you can try to increase the maximum kmer value (127 for SPAdes) or do the semi-manual disentanglement in Bandage (see [here](https://v.qq.com/x/page/g0602unrcsf.html) or [here](https://www.youtube.com/watch?v=cXUV7k-F26w)).
     
-    1.4 If the graph contains many parallel contigs, which may be caused by a mixture of multiple resources (contamination, horizontal transfer between different organelle genomes, or heteroplasmy). You need to do some semi-manual completion, e.g. manually remove some non-target contigs and then do the completion using `get_organelle_from_assembly.py`.
+    1.4 If the graph contains many parallel contigs, which may be caused by a mixture of multiple resources (contamination, horizontal transfer between different organelle genomes, or heteroplasmy). It would help if you did some semi-manual completion, e.g., manually remove some non-target contigs and then do the completion using `get_organelle_from_assembly.py`.
     * contamination. Tips: 1) two sets of complete plastome could be found; 2) graph networks around the IR boundaries.
-    * horizontal transfer between different organelle genomes. Tips: 1) comparing to the true target contig, the transferred contig usually has 1) different blast hit in the genbank nucl database; 2) the genes in the transferred contig are more likely to be pseudogenized; 3) the transferred sequence usually have rearrangements which leads to abnormal bridging between the true target contigs.
+    * horizontal transfer between different organelle genomes. Tips: 1) Compared to the true target contig, the transferred contig usually has 1) different blast hit in the Genbank nucl database; 2) the genes in the transferred contig are more likely to be pseudogenized; 3) the transferred sequence usually have rearrangements which leads to abnormal bridging between the true target contigs.
     * heteroplasmy.
     
-2. If the assembly graph (*.fastg) is NOT an organelle-sufficient graph.
+2. If the assembly graph (*.fastg) is NOT organelle-sufficient.
 
-    2.1 If the graph is near complete (e.g. 1~4 contigs/scaffolds), try rerun `get_organelle_from_reads.py` with following parameter adjustments (helpfulness-decreasingly ranked; most helpful options are marked with ^):
-    * ^ reducing word size (`-w`) if your working environment could supply more memory. If no word size was given for the first run, it will be automatically estimated by the program and logged in the `get_org.log.txt`, where you can find the value to start reducing. For example, if the estimated word size was 105, I will try a 95 next. A reasonable value is usually between 65 and 105. Reducing word size will more likely to be helpful when AW/AI seemed stable/barely-changed as rounds increase in the old run.
+    2.1 If the graph is near complete (e.g., 1~4 contigs/scaffolds), try rerun `get_organelle_from_reads.py` with the following parameter adjustments (helpfulness-decreasingly ranked; most helpful options are marked with ^):
+    * ^ reducing word size (`-w`) if your working environment could supply more memory. If no word size was given for the first run, it would be automatically estimated by the program and logged in the `get_org.log.txt`, where you can find the value to start reducing. For example, if the estimated word size was 105, I would try a 95 next. A reasonable value is usually between 65 and 105. Reducing word size will be more helpful when AW/AI seems stable/barely changed as rounds increase in the old run.
     * ^ increasing input reads (`--reduce-reads-for-coverage` or `--max-reads`) if reads were reduced by any of these two options.
-    * ^ using a closely-related organelle genome as the seed (`-s`) if the target genome is animal mitogenome (highly recommended), or your reads quality is poor, or target coverage is highly uneven. For animal genome assembly or cases without closely-related seed, using the output of the previous run as the seed for a second run will be a good choice.
-    * increasing rounds (`-R`). Suggested rounds are sufficient for most samples, unless your sample has extremely low coverage and the seed is highly divergent from the target.
+    * ^ using a closely-related organelle genome as the seed (`-s`) if the target genome is animal mitogenome (highly recommended), or the quality of the reads is poor, or target coverage is highly uneven. For animal genome assembly or cases without closely-related seed, using the output of the previous run as the seed for a second run will be a good choice.
+    * increasing rounds (`-R`). The suggested number of rounds is sufficient for most samples unless your sample has extremely shallow coverage and the seed is highly divergent from the target.
     * using wider and denser _k_-mer gradient (`-k`)
     * narrowing extending steps (`-J`/`-M`)
     * send the get_org.log.txt and the assembly graph (*.fastg or *.png with length/depth/name turned on) to us.
     
-    alternatively, (if you have sufficient computational resources) you can assembly the raw reads directly using SPAdes, then use `get_organelle_from_assembly.py` to extract the target organelle genome sequence.
+    alternatively (if you have sufficient computational resources), you can assemble the raw reads directly using SPAdes, then use `get_organelle_from_assembly.py` to extract the target organelle genome sequence.
     
-    2.2 If the graph is highly fragmented, you can still try above parameter adjustment (see 2.1) but the completeness chance will be very low. To achieve a circular sequence with gaps/overlaps (* does not bringing any new bases but just for easier downstream analysis), you can use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then use `get_organelle_from_assembly.py` to extract the gap-containing "complete" organelle genome from the `Graph A'`. [Manual graph checking/pruning](https://github.com/Kinggerm/GetOrganelle/issues/118#issuecomment-1000880356) using Bandage between above steps may help work out. You can also do above steps for multiple iterations.
+    2.2 If the graph is highly fragmented, you can still try the above parameter adjustment (see 2.1), but the completeness chance will be meager. To achieve a circular sequence with gaps/overlaps (* does not bring any new bases but just for more accessible downstream analysis), you can use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then use `get_organelle_from_assembly.py` to extract the gap-containing "complete" organelle genome from the `Graph A'`. [Manual graph checking/pruning](https://github.com/Kinggerm/GetOrganelle/issues/118#issuecomment-1000880356) using Bandage between above steps may help work out. You can also do the above steps for multiple iterations.
 
 ## Why are there so many *path_sequence.fasta files?
 
@@ -182,7 +182,7 @@ If you are assembling plastome with IRs and get two *fasta files,
 please see the [answer to the next question](#what-are-the-differences-of-complete1path_sequencefasta-and-complete2path_sequencefasta-output-files).
 
 Otherwise, those *path_sequence.fasta files are caused by other repeats, accounting for the assembling uncertainties.
-As a de novo organelle genome assembler, GetOrganelle is exporting all possible configurations by default. 
+As a de novo organelle genome assembler, GetOrganelle exports all possible configurations by default. 
 
 The Fig 2 of [GetOrganelle paper](https://doi.org/10.1186/s13059-020-02154-5) (attached below) expressed this "all possible configurations" idea.
 
@@ -190,16 +190,16 @@ In this Fig 2 plastome case, the two symmetrical configurations (inside the gree
 The two *.fasta files with those two symmetrical configurations will be marked with `repeat_pattern1` in their file names, e.g. `embplant_pt.K105.complete.graph1.1.repeat_pattern1.path_sequence.fasta` and `embplant_pt.K105.complete.graph1.2.repeat_pattern1.path_sequence.fasta`.
 <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13059-020-02154-5/MediaObjects/13059_2020_2154_Fig2_HTML.png">
 
-Another solvable case comes from the SC and the IR region sharing short repeats, in that case, `repeat_pattern` may or may not be seen in the output fasta file names. The detailed solutions are described in [issue-86](https://github.com/Kinggerm/GetOrganelle/issues/86).
+Another solvable case comes from the SC and the IR region sharing short repeats; in that case, `repeat_pattern` may or may not be seen in the output fasta file names. The detailed solutions are described in [issue-86](https://github.com/Kinggerm/GetOrganelle/issues/86).
 
 In other cases (animal mitochondrial genome or other organelle genome types), 
 when there's no clue of what kind of configurations are more realistic, 
-you have to keep the uncertainties (e.g. using the contigs of the `GFA` file for downstream analysis), 
-or use other data sources, e.g. using library of read pairs or long reads spanning over the repeat regions for the repeat resolution.
+you have to keep the uncertainties (e.g., using the contigs of the `GFA` file for downstream analysis), 
+or use other data sources, e.g., the library of read pairs or long reads spanning over the repeat regions for repeat resolution.
 
 ## What are the differences of complete*.1.path_sequence.fasta and complete*.2.path_sequence.fasta output files?
 
-If you are assembling the plastome with IRs, the assembly result should be two equimolar isomeric sequences. Both of them are right and coexist in the plant ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)). For publication, people tend to use just one of them. You can pick the configuration of which the SSC region is in the same direction with most of your data or outgroup, which makes downstream annotation/analysis easier.
+If you assemble the plastome with IRs, the assembly result should be two equimolar isomeric sequences. Both of them are right and coexist in the plant ([Palmer 1983](https://doi.org/10.1038%2F301092a0); [Walker et al. 2015](https://bsapubs.onlinelibrary.wiley.com/doi/full/10.3732/ajb.1500299)). For publication, people tend to use just one of them. You can pick the configuration of which the SSC region is in the same direction as most of your data or outgroup, which makes downstream annotation/analysis easier.
 
 _Fig 1. Typical Assembly Graph of a Plastome_ ([Issue 22](https://github.com/Kinggerm/GetOrganelle/issues/22)) 
 
@@ -209,12 +209,12 @@ Similar questions:
 
 * **What shall I do if there's "WARNING: Please check the final result to confirm whether they are simply flip-flop configurations"**([Issue 5](https://github.com/Kinggerm/GetOrganelle/issues/5#issuecomment-470568496)).
 
-* **Why the SSC/LSC region is different from assemblies from other source?**
+* **Why the SSC/LSC region is different from assemblies from another source?**
 
 
 ## How does GetOrganelle choose the start point and strand for a circular genome?
 
-The general principle that GetOrganelle uses to pick the start point (cutting point in a circular genome) is starting with the `orf-richest` strand of the `longest single copy contig`. Two extra modifications were made for `embplant_pt`: 1) the searching will expand to an entire continuous single copy region rather than just a single copy contig, namely the `longest single copy region`; 2) the strand will be the `orf-least` strand of that region.
+The general principle that GetOrganelle uses to pick the start point (cutting point in a circular genome) is starting with the `orf-richest` strand of the `longest single copy contig`. Besides, two extra modifications were made for `embplant_pt`: 1) the searching will expand to an entire continuous single copy region rather than just a single copy contig, namely the `longest single copy region`; 2) the strand will be the `orf-least` strand of that region.
 
 If you have achieved a complete chloroplast genome with IRs but want to reverse the output LSC region, you may use 
 
@@ -231,13 +231,12 @@ Similar questions:
 
 The nuclear ribosomal DNAs generally formed tandem repeats in the following units: `-(ETS-18S-ITS1-5.8S-ITS2-28S-IGS)-`. 
 Ideally, if every two units are connected end-to-end, it can be represented by a circular sequence.
-Practically, short reads assemblies will be also circularized assembly graph if all these regions are concertedly evolved.
-This is how you get the "circular genome" in the current GetOrganelle 1.7*.
+Practically, short reads will also generate a circularized assembly graph when all regions are concertedly evolved. Therefore you may get the "circular genome" in GetOrganelle 1.7*.
 
-However, please keep in mind, in a large number of cases, IGS will not be completely concerted, creating complicated bubbles and knots in the assembly graph. In this commonly-seen case, GetOrganelle will not generate circular result, but linear scaffolds (ideally 1 scaffold with length 6~10 Kbp). 
-Actually, even if concerted ("circular genome" generated), IGS region can barely be aligned to closely related species, therefore useless for many downstream analyses.
+However, please keep in mind that in many cases, IGS will not be completely concerted, creating complicated bubbles and knots in the assembly graph. Therefore, in this commonly-seen case, GetOrganelle will not generate circular results but linear scaffolds (ideally one scaffold with the length of 6~10 Kbp). 
+Even if concerted ("circular genome" generated), the IGS region can barely be aligned to closely related species, therefore useless for many downstream analyses.
 
-Besides, in a number of cases, ITS will not be completely concertedly evolved, creating complicated bubbles in the assembly graph.
+Besides, ITS will not be completely concertedly evolved in many cases, creating complicated bubbles in the assembly graph.
 
 
 ##
