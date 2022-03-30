@@ -214,7 +214,7 @@ Similar questions:
 
 ## How does GetOrganelle choose the start point and strand for a circular genome?
 
-Because most organelle genomes are double-stranded and circular, there is no way to define an explicit start and end for the circular sequence in a short-read-based de novo assembly, meaning that one may randomly reseed the start point (so-called "cut-and-paste") even switch the strand without changing the biological meaning of that sequence. 
+Because most organelle genomes are double-stranded and circular, there is no way to define an explicit start and end for the circular sequence in a short-read-based de novo assembly, meaning that one may randomly reseed the start point (so-called "cut-and-paste") even switch the strand without changing the biological meaning of that sequence. Nevertheless, people have a specific tradition of the start point and the strand for each organelle genome type. Please refer to a number of published annotated organelle genomes in your field.
 
 Currently, the general principle that GetOrganelle uses to pick the strand and the start point (cutting point in a circular genome) is starting with the `orf-richest` strand of the `longest single copy contig`. 
 
@@ -230,6 +230,8 @@ You may find your ideal result in one of the `new_output_1` and `new_output_2`.
 Similar questions:
 
 * **What shall I do if the LSC region is in a reverse direction from a closely-related published chloroplast genome?**
+* **Why is the start point of my assembled genome different from the reference/published organelle genome?**
+
 
 ## Why does GetOrganelle generate a "circular genome" (or not) for embplant_nr/fungus_nr?
 
