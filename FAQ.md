@@ -282,17 +282,17 @@ Besides, ITS will not be completely concertedly evolved in many cases, creating 
 
 ## What is the coverage of the assembly?
 
-The coverage of the assembly (`C`) was logged in the final block of the log file, such as:
+The coverage of the assembly (`C`) will be logged in the final block of the log file, such as:
 
     20YY-MM-DD HH:MM:SS,SSS - INFO: Average embplant_pt base-coverage = 234.5
 
-In short, 234.5x is what you need to report as the coverage of the assembly. 
+In short, 234.5x is what you need to report as the assembly coverage. 
 
 Yet still, there are a few more things people may want to know.
 
-1) The `total number of reads that GetOrganelle used for achieving the organelle genome` (`N`) was a little tricky. Please note that `N` is different from the exact number of reads to form the organelle genome (`O`, see point 4 below). GetOrganelle will do no, one or two rounds of data reducing depending on the estimated target coverage (to force no reducing, see `--max-reads` and `--reduce-reads-for-coverage`). The `N` after the first reducing process (or no reducing) was logged inside the block of `Pre-reading fastq` in the form of `Reads used = A1+A2`, where the sum of `A` numbers is the `N`, i.e., the number of reads for downstream analysis. If the sum is high enough than a given threshold, GetOrganelle will do a second reducing process. The `N` after the second reducing process was logged inside the block of `Checking seed reads and parameters` in the form of `Reads reduced to = B1+B2`, where the sum of `B` numbers is the `N`, i.e., the number of reads for downstream analysis. Therefore, the `N` is
+1) The `total number of reads that GetOrganelle used to achieve the organelle genome` (`N`) was a little tricky. Please note that `N` is different from the exact number of reads to form the organelle genome (`O`, see point 4 below). GetOrganelle will do no, one or two rounds of data reducing depending on the estimated target coverage (to force no reducing, see `--max-reads` and `--reduce-reads-for-coverage`). The `N` after the first reducing process (or no reducing) will be logged inside the block of `Pre-reading fastq` in the form of `Reads used = A1+A2`, where the sum of `A` numbers is the `N`, i.e., the number of reads for downstream analysis. If the sum is higher than a given threshold, GetOrganelle will do a second reducing process. The `N` after the second reducing process will be logged inside the block of `Checking seed reads and parameters` in the form of `Reads reduced to = B1+B2`, where the sum of `B` numbers is the `N`, i.e., the number of reads for downstream analysis. Therefore, the `N` is
     
-    sum(`B`), if `Reads reduced to = B1+B2` was observed in the block of `Checking seed reads and parameters`
+    sum(`B`), if `Reads reduced to = B1+B2` is observed in the block of `Checking seed reads and parameters`
 
     sum(`A`), otherwise
 
@@ -300,7 +300,7 @@ Yet still, there are a few more things people may want to know.
 
 3) The `percentage of the target organelle genome in the WGS data` (`P`) can be calculated as `P`=`S*C/(N*L)`, where `S` is the assembled organelle genome size, `C` is the coverage of the assembly as calculated above, `N` is the number of reads that GetOrganelle used as calculated above, `L` is the read length.
 
-4) There is no direct information for the `exact number of reads to form the organelle genome` (`O`) because the target organelle genome is a subset of the WGS sequencing and the assembly is resulting from an integrated extending+assembly+graph-filtering process. However, `O` can be approximately calculated as the portion of the target organelle genome in the used reads, i.e., `O`≈`P*N`=`S*C/L`.
+4) There is no direct information for the `exact number of reads to form the organelle genome` (`O`) because the target organelle genome is a subset of the WGS sequencing and the assembly results from an integrated extending+assembly+graph-filtering process. However, `O` can be approximately calculated as the portion of the target organelle genome in the used reads, i.e., `O`≈`P*N`=`S*C/L`.
 
 Similar questions:
 
