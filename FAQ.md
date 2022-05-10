@@ -18,6 +18,7 @@
   * [What are the differences between *1.path_sequence.fasta and *2.path_sequence.fasta?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-are-the-differences-of-complete1path_sequencefasta-and-complete2path_sequencefasta-output-files) 
   * [How does GetOrganelle choose the start point and strand for a circular genome?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-getorganelle-choose-the-start-point-and-strand-for-a-circular-genome)
   * [Why "circular genome" or "not circular genome" for embplant_nr/fungus_nr?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-or-not-for-embplant_nrfungus_nr)
+  * [What is the coverage of the assembly?](#what-is-the-coverage-of-the-assembly)
 
 
 # General
@@ -279,7 +280,22 @@ Even if concerted ("circular genome" generated), the IGS region can barely be al
 Besides, ITS will not be completely concertedly evolved in many cases, creating complicated bubbles in the assembly graph.
 
 
-##
+## What is the coverage of the assembly?
 
+The coverage of the assembly was logged in the final block of the log file, such as:
 
+    20YY-MM-DD HH:MM:SS,SSS - INFO: Average embplant_pt base-coverage = 234.5
 
+In short, 234.5x is what you need to report as the coverage of the assembly. Yet still, there are a few more things people need to know.
+
+1) The total number of reads that GetOrganelle used for achieving the organelle genome was a little tricky. GetOrganelle will do no, one or two rounds of data reducing depending on the estimated target coverage (to force no reducing, see `--max-reads` and `--reduce-reads-for-coverage`). The number of reads remains after the first reducing process (or no reducing) was logged inside the block of `Pre-reading fastq` in the form of `Reads used = A1+A2`, where the sum of `A` numbers is the number of reads for downstream analysis. If the sum is high enough than a given threshold, GetOrganelle will do a second reducing process. The number of reads remains after the second reducing process was logged inside the block of `Checking seed reads and parameters` in the form of `Reads reduced to = B1+B2`, where the sum of `B` numbers is the number of reads for downstream analysis. Therefore, the number of reads that GetOrganelle really used for the extending+assembling is
+    
+    sum(`B`), if `Reads reduced to = B1+B2` was observed in the block of `Checking seed reads and parameters`
+
+    sum(`A`), otherwise
+
+2) The `extended*.fq` file(s) in the output folder is just the intermediate file(s) that GetOrganelle passed to SPAdes, which still contains non-target reads. The number(s) of reads in `extended*.fq` file(s) should never be considered in answering `how many reads were used` questions.
+
+Similar questions:
+
+* **How many reads were used to conduct the organelle genome assembly**
