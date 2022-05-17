@@ -290,14 +290,14 @@ In short, 234.5x is what you need to report as the assembly coverage.
 
 Yet still, there are a few more things people may want to know.
 
-1. The `total number of reads that GetOrganelle used to achieve the organelle genome` (`N`) was a little tricky. Please note that `N` is different from the exact number of reads to form the organelle genome (`O`, see point 4 below). GetOrganelle will do no, one or two rounds of data reducing depending on the estimated target coverage (to force no reducing, see `--max-reads` and `--reduce-reads-for-coverage`). The `N` after the first reducing process (or no reducing) will be logged inside the block of `Pre-reading fastq` in the form of 
+1. The `total number of reads that GetOrganelle used to achieve the organelle genome` (`N`) was a little tricky. Please note that `N` will be <= the `number of raw reads`, and be >= the `exact number of reads to form the organelle genome` (`O`, see point 4 below). GetOrganelle will do no, one or two rounds of data reducing depending on the estimated target coverage (to force no reducing, see `--max-reads` and `--reduce-reads-for-coverage`). The `N` after the first reducing process (or no reducing) will be logged inside the block of `Pre-reading fastq` in the form of 
 
         20YY-MM-DD HH:MM:SS,SSS - INFO: Pre-reading fastq ...
         ...
         20YY-MM-DD HH:MM:SS,SSS - INFO: Reads used = A1+A2
         20YY-MM-DD HH:MM:SS,SSS - INFO: Pre-reading fastq finished.
 
-    , where the sum of `A` numbers is the `N`, i.e., the number of reads for downstream analysis. If the sum is higher than a given threshold, GetOrganelle will do a second reducing process. The `N` after the second reducing process will be logged inside the block of `Checking seed reads and parameters` in the form of 
+    , where the sum of `A` numbers is the `N`, i.e., the number of reads for downstream analysis. If the estimated target coverage is still larger than a given threshold, GetOrganelle will do a second reducing process. The updated `N` after the second reducing process will be logged inside the block of `Checking seed reads and parameters` in the form of 
 
        20YY-MM-DD HH:MM:SS,SSS - INFO: Checking seed reads and parameters ...
        ...
