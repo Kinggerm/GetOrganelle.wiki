@@ -5,7 +5,7 @@
   * [How to assemble custom loci?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-assemble-custom-loci)
 - [Errors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#errors)
   * [bowtie2 cannot be found](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#bowtie2-cannot-be-found)
-  * [(ERR): bowtie2-align died/exited](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-died-exited)
+  * [(ERR): bowtie2-align died/exited](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-diedexited)
   * [MemoryError](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#memoryerror)
 - [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
   * [What is a good word size value?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-is-a-good-word-size-value)
