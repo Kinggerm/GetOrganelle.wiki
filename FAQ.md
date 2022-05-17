@@ -5,7 +5,7 @@
   * [How to assemble custom loci?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-to-assemble-custom-loci)
 - [Errors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#errors)
   * [bowtie2 cannot be found](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#bowtie2-cannot-be-found)
-  * [(ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-died-with-signal-6-abrt-core-dumped)
+  * [(ERR): bowtie2-align died/exited](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-died-exited)
   * [MemoryError](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#memoryerror)
 - [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
   * [What is a good word size value?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-is-a-good-word-size-value)
@@ -92,7 +92,7 @@ This was caused by the most recent version of TBB (v2021.1.1), for which you may
     conda install tbb=2020.2
 
 
-## (ERR): bowtie2-align died with signal 6 (ABRT) (core dumped)
+## (ERR): bowtie2-align died/exited
 
 ```
     2021-04-13 11:47:46,760 - ERROR: 
@@ -101,9 +101,9 @@ This was caused by the most recent version of TBB (v2021.1.1), for which you may
     Time loading mirror index: 00:00:00
     Error: Read A12345:678:BCDE9FGHI:0:1234:5678:90123 1:N:0:TTAATTAA+CCGGCGGC has more quality values than read characters.
     terminate called after throwing an instance of 'int'
-    (ERR): bowtie2-align died with signal 6 (ABRT) 
+    (ERR): bowtie2-align died with signal 6 (ABRT) # or (ERR): bowtie2-align exited with value ##
 ```
-This error was mainly caused by the corruption of the input reads file. 
+This `Read .. has more quality values than read characters` error of Bowtie2 was mainly caused by the corruption of the input reads file. 
 Please use `md5sum` or `shasum` to ensure data integrity during every data transfer process. 
 If the original intact reads file(s) is missing, you may try to remove the garbled lines from the current corrupted file 
 and make it in the correct four-lines-per-sequence [FASTQ format](https://en.wikipedia.org/wiki/FASTQ_format).
