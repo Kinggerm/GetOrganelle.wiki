@@ -205,9 +205,9 @@ Before checking the instructions below, please use the recommended commands firs
     * increasing rounds (`-R`). The suggested number of rounds is sufficient for most samples unless your sample has extremely shallow coverage and the seed is highly divergent from the target.
     * using wider and denser _k_-mer gradient (`-k`)
     * narrowing extending steps (`-J`/`-M`)
-    * send the get_org.log.txt and the assembly graph (*.fastg or *.png with length/depth/name turned on) to us.
+    * looking for help at [Discussion](https://github.com/Kinggerm/GetOrganelle/discussions) with the get_org.log.txt and the assembly graph (*.fastg or *.png with length/depth/name turned on) attached.
     
-    alternatively (if you have sufficient computational resources), you can assemble the raw reads directly using SPAdes, then use `get_organelle_from_assembly.py` to extract the target organelle genome sequence.
+    Besides parameter fine-tuning, there are other two different approaches to try: you may try using the script [make_batch_for_iteratively_mapping_assembling.py](https://github.com/Kinggerm/GetOrganelle/blob/master/Utilities/make_batch_for_iteratively_mapping_assembling.py) to generate a bash file to run iteratively Bowtie2-mapping and SPAdes-assembling; alternatively (if you have sufficient computational resources), you can assemble the raw reads directly using SPAdes, then use `get_organelle_from_assembly.py` to extract the target organelle genome sequence.
     
     2.2 If the graph is highly fragmented, you can still try the above parameter adjustment (see 2.1), but the completeness chance will be meager. To achieve a circular sequence with gaps/overlaps (* does not bring any new bases but just for more accessible downstream analysis), you can use `join_spades_fastg_by_blast.py` to modify the `assembly_graph.fastg.extend-*.fastg` file (`Graph A`), insert gaps in-between contigs, and created a gap-containing organelle-sufficient graph (`Graph A'`) with a reference genome, then use `get_organelle_from_assembly.py` to extract the gap-containing "complete" organelle genome from the `Graph A'`. [Manual graph checking/pruning](https://github.com/Kinggerm/GetOrganelle/issues/118#issuecomment-1000880356) using Bandage between above steps may help work out. You can also do the above steps for multiple iterations.
 
