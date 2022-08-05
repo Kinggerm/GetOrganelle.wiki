@@ -17,7 +17,7 @@ To get the latest stable version of GetOrganelle from the `bioconda` channel or 
 
     conda install -c bioconda getorganelle
 
-To get an older version of GetOrganelle, such as `1.6.4`:
+If you got stuck at `Solving Environment` on conda, see [my reply](https://github.com/Kinggerm/GetOrganelle/issues/183#issuecomment-1206872363) or directly jump to [solutions from StackOverflow](https://stackoverflow.com/questions/63734508/stuck-at-solving-environment-on-anaconda). To get an older version of GetOrganelle, such as `1.6.4`:
 
     conda install -c bioconda getorganelle=1.6.4
     
