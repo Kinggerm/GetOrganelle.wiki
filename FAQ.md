@@ -274,7 +274,7 @@ The nuclear ribosomal DNAs generally formed tandem repeats in the following unit
 Ideally, if every two units are connected end-to-end, it can be represented by a circular sequence.
 Practically, short reads will also generate a circularized assembly graph when all regions are concertedly evolved. Therefore you may get the "circular genome" in GetOrganelle 1.7*.
 
-However, please keep in mind that in many cases, IGS will not be completely concerted, creating complicated bubbles and knots in the assembly graph. Therefore, in this commonly-seen case, GetOrganelle will not generate circular results but linear scaffolds (ideally one scaffold with the length of 6~10 Kbp). 
+However, please keep in mind that in many cases, IGS will not be completely concerted, creating complicated bubbles and knots in the assembly graph. Therefore, in this commonly-seen case, GetOrganelle will generate multiple different circular sequences or will not generate circular results but linear scaffolds (ideally one scaffold with the length of 6~10 Kbp). 
 Even if concerted ("circular genome" generated), the IGS region can barely be aligned to closely related species, therefore useless for many downstream analyses.
 
 Besides, ITS will not be completely concertedly evolved in many cases, creating complicated bubbles in the assembly graph.
