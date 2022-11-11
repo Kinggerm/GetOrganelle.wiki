@@ -57,11 +57,10 @@ Although using custom databases is NOT typical for chloroplast genome assembly, 
           python transeq.py genbank fasta NC_047400.gb NC_047059.gb NC_047060.gb
           cat NC_047400.fasta NC_047059.fasta NC_047060.fasta > legume_cp.seed.fasta
     
-  3. Making the label database. Extract the cds from the gb file with sequence headers in the form of `>name type - any_other_info_without_space`, e.g. `>rbcL CDS - NC_047400--Chamaecrista_mimosoides`. You also have other choices, but I have a script designed for extracting genes from Genbank-format organelle genome data available at https://github.com/Kinggerm/PersonalUtilities, which is mentioned in [Zhang et al. 2020](https://academic.oup.com/sysbio/article/69/4/613/5739458).
+  3. Making the label database. Extract the cds from the gb file with sequence headers in the form of `>name type - any_other_info_without_space`, e.g. `>rbcL CDS - NC_047400--Chamaecrista_mimosoides`. You may do it by yourself or use the GetOrganelle script get_annotated_regions_from_gb.py, a script designed for extracting genes from Genbank-format organelle genome data (previously available at https://github.com/Kinggerm/PersonalUtilities and mentioned in [Zhang et al. 2020](https://academic.oup.com/sysbio/article/69/4/613/5739458)).
 
-          # pip install biopython  # you may need to install biopython for get_annotated_regions_from_gb.py
-          wget https://raw.githubusercontent.com/Kinggerm/PersonalUtilities/master/get_annotated_regions_from_gb.py
-          python get_annotated_regions_from_gb.py NC_047400.gb NC_047400.gb NC_047400.gb -o legume.cds -t CDS --mix
+          # pip install biopython  # biopython is additionally needed for this script
+          get_annotated_regions_from_gb.py NC_047400.gb NC_047400.gb NC_047400.gb -o legume.cds -t CDS --mix
           mv legume.cds/gene/gene.fasta legume_cp.label.fasta
 
   4. run GetOrganelle using the seed database (NC_047400.seed.fasta) and label database (NC_047400.label.fasta)
