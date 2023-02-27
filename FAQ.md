@@ -318,6 +318,8 @@ Yet still, there are a few more things people may want to know.
 
 4) There is no direct information for the `exact number of reads to form the organelle genome` (`O`) because the target organelle genome is a subset of the WGS sequencing and the assembly results from an integrated extending+assembly+graph-filtering process. However, `O` can be approximately calculated as the portion of the target organelle genome in the used reads, i.e., `O`≈`P*N`=`S*C/L`.
 
+5) To generate the coverage plot, you may use `evaluate_assembly_using_mapping.py -f complete_circular_assembly.fasta -1 extended_1.fq -2 extended_2.fq -o output_dir -c yes --draw`. See more options by `evaluate_assembly_using_mapping.py -h`.
+
 Similar questions:
 
 * **How many reads were used to conduct the organelle genome assembly**
