@@ -19,6 +19,7 @@
   * [How does GetOrganelle choose the start point and strand for a circular genome?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-getorganelle-choose-the-start-point-and-strand-for-a-circular-genome)
   * [Why "circular genome" or "not circular genome" for embplant_nr/fungus_nr?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#why-does-getorganelle-generate-a-circular-genome-or-not-for-embplant_nrfungus_nr)
   * [What is the coverage of the assembly?](#what-is-the-coverage-of-the-assembly)
+  * [How to generate the coverage plot across the assembled organelle genome?](#how-to-generate-the-coverage-plot-across-the-assembled-organelle-genome)
 
 
 # General
@@ -318,9 +319,29 @@ Yet still, there are a few more things people may want to know.
 
 4) There is no direct information for the `exact number of reads to form the organelle genome` (`O`) because the target organelle genome is a subset of the WGS sequencing and the assembly results from an integrated extending+assembly+graph-filtering process. However, `O` can be approximately calculated as the portion of the target organelle genome in the used reads, i.e., `O`≈`P*N`=`S*C/L`.
 
-5) To generate the coverage plot, you may use `evaluate_assembly_using_mapping.py -f complete_circular_assembly.fasta -1 extended_1.fq -2 extended_2.fq -o output_dir -c yes --draw`. See more options by `evaluate_assembly_using_mapping.py -h`.
-
 Similar questions:
 
 * **How many reads were used to conduct the organelle genome assembly**
 * **What is the percentage of the organelle genome in the WGS data**
+
+## How to generate the coverage plot across the assembled organelle genome?
+
+To generate the coverage plot, you may use 
+
+```
+evaluate_assembly_using_mapping.py -f complete_circular_assembly.fasta -1 extended_1.fq -2 extended_2.fq -o output_dir -c yes --draw
+```
+
+For example, give data [SRR5602592](https://www.ncbi.nlm.nih.gov/sra/SRR5602592) and its assembled chloroplast genome [embplant_pt.K127.complete.graph1.1.path_sequence.fasta](https://github.com/Kinggerm/GetOrganelleComparison/blob/master/res/GetOrganelle-plastome/auto--SRR5602592-plastome/embplant_pt.K127.complete.graph1.1.path_sequence.fasta), using the following command can yield the example plot.
+
+```
+evaluate_assembly_using_mapping.py -1 SRR5602592_1.fastq.gz -2 SRR5602592_2.fastq.gz -o auto--SRR5602592-plastome--evaluated -f embplant_pt.K127.complete.graph1.1.path_sequence.fasta -t 1 --continue --draw --plot-title SRR5602592-GetOrganelle --plot-subtitle "Arguments: -R 10 -t 1 -k 21,55,91,127     Result status: circular genome"
+```
+
+<img src="https://github.com/Kinggerm/GetOrganelleComparison/blob/master/eval/GetOrganelle-plastome-eval/auto--SRR5602592-plastome--evaluated/mapping.png" width="800">
+
+Find more examples in the [benchmark tests](https://github.com/Kinggerm/GetOrganelleComparison/). Also, see more options using 
+
+```
+evaluate_assembly_using_mapping.py -h
+```
