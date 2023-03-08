@@ -332,7 +332,7 @@ To generate the coverage plot, you may use
 evaluate_assembly_using_mapping.py -f assembly.fasta -1 extended_1.fq -2 extended_2.fq -o output_dir -c yes --draw
 ```
 
-For example, give data [SRR5602592](https://www.ncbi.nlm.nih.gov/sra/SRR5602592) and its assembled chloroplast genome [embplant_pt.K127.complete.graph1.1.path_sequence.fasta](https://github.com/Kinggerm/GetOrganelleComparison/blob/master/res/GetOrganelle-plastome/auto--SRR5602592-plastome/embplant_pt.K127.complete.graph1.1.path_sequence.fasta), using the following command can yield the example plot. In this example, the original reads were used for mapping. However, using the extended_*.fq data would produce a similar result with a faster processing time.
+For example, given reads file [SRR5602592](https://www.ncbi.nlm.nih.gov/sra/SRR5602592) and its assembled chloroplast genome [embplant_pt.K127.complete.graph1.1.path_sequence.fasta](https://github.com/Kinggerm/GetOrganelleComparison/blob/master/res/GetOrganelle-plastome/auto--SRR5602592-plastome/embplant_pt.K127.complete.graph1.1.path_sequence.fasta), using the following command can yield the example plot. In this example, the original reads were used for mapping. However, using the extended_*.fq data would produce a similar result with a faster processing time.
 
 ```
 evaluate_assembly_using_mapping.py -1 SRR5602592_1.fastq.gz -2 SRR5602592_2.fastq.gz -o auto--SRR5602592-plastome--evaluated -f embplant_pt.K127.complete.graph1.1.path_sequence.fasta -t 1 --continue --draw --plot-title SRR5602592-GetOrganelle --plot-subtitle "Arguments: -R 10 -t 1 -k 21,55,91,127     Result status: circular genome"
