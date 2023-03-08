@@ -286,7 +286,7 @@ The coverage of the assembly (`C`) will be logged in the final block of the log 
 
     20YY-MM-DD HH:MM:SS,SSS - INFO: Average embplant_pt base-coverage = 234.5
 
-In short, 234.5x is what you need to report as the assembly coverage. 
+In short, 234.5x is what you need to report as the assembly coverage. This is actually the commonly-used `base coverage`, which is derived from the k-mer coverage contained in the final assembly graph using the formula `C`=`Ck*L/(L−k+1)`, where `Ck` is the k-mer coverage, `k` is the kmer size, `L` is the read length (also see [velvet manual p14](https://www.animalgenome.org/bioinfo/resources/manuals/velvet.pdf)).
 
 Yet still, there are a few more things people may want to know.
 
