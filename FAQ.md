@@ -7,7 +7,7 @@
   * [bowtie2 cannot be found](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#bowtie2-cannot-be-found)
   * [(ERR): bowtie2-align died/exited](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-diedexited)
   * [MemoryError](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#memoryerror)
-  * [SPAdesErrors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#spades-errors)
+  * [SPAdes errors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#spades-errors)
 - [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
   * [What is a good word size value?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-is-a-good-word-size-value)
   * [How do the databases influence the final result?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-the-seed-database--s-and-label-database---genes-influence-the-final-result)
@@ -134,7 +134,7 @@ The current solution for most SPAdes-issue users is [installing SPAdes from the 
 
 Similar symptoms:
 
-* **WARNING: Pre-assembling failed. The estimations for embplant_pt-hitting base-coverage and word size may be misleading.**
+* **WARNING: Pre-assembling failed**
 * **WARNING: Assembling exited halfway**
 * **ERROR: Assembling failed**
 * **ERROR: Error with running SPAdes**
