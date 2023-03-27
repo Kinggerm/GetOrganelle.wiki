@@ -7,7 +7,7 @@
   * [bowtie2 cannot be found](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#bowtie2-cannot-be-found)
   * [(ERR): bowtie2-align died/exited](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#err-bowtie2-align-diedexited)
   * [MemoryError](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#memoryerror)
-  * [SPAdesErrors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#spadeserrors)
+  * [SPAdesErrors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#spades-errors)
 - [Input](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#input)
   * [What is a good word size value?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#what-is-a-good-word-size-value)
   * [How do the databases influence the final result?](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#how-does-the-seed-database--s-and-label-database---genes-influence-the-final-result)
@@ -126,7 +126,7 @@ else if this is caused during SPAdes assembly, you have to consider
   - use fewer reads with caution (can potentially reduce the success rate of completeness and accuracy)
   - increase the available memory of the running environment
 
-# SPAdes errors
+## SPAdes errors
 
 SPAdes is known to be not compliant with conda partially because the developers do not want to, and it is environmentally sensitive. I don't know if there is a list of which versions of SPAdes and what environments are compatible.
 
