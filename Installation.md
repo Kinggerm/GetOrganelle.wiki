@@ -21,7 +21,9 @@ If you got stuck at `Solving Environment` on conda, see [my reply](https://githu
 
     conda install -c bioconda getorganelle=1.6.4
     
-Although older versions like 1.6.4/1.7.1 will be more stable, but we encourage you to keep updated. GetOrganelle was actively updated with new features, but new bugs too. So if you catch one, please do not be surprised and report it to us. We usually have quick response to bugs.
+Although older versions like 1.6.4/1.7.1 will be more stable, but we encourage you to keep updated. GetOrganelle was actively updated with new features, but new bugs too. So if you catch one, please do not be surprised and report it to us. We usually have a quick response to bugs.
+
+If you encountered [assembly errors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#spades-errors), such as `ERROR: Assembling failed`, please uninstall `spades` from conda environment and [install SPAdes from source](https://github.com/ablab/spades#installation). Alternatively, downgrading spades in conda may also work for some users depending the environment.
 
 ### Option 2. Using the setup.py
 
@@ -55,6 +57,8 @@ install [pip](https://pip.pypa.io/en/stable/installing/) and then install downlo
 Alternatively, if you have Python library setuptools installed (`sudo apt install -y python-setuptools` or `sudo yum install -y python-setuptools`), you can install GetOrganelle with `cd GetOrganelle && python setup.py install`. 
     
 For some fresh linux systems, after above commands you still cannot execute `get_organelle_from_reads.py` in a new terminal directly, meaning `~/.local/bin` was not added to the $PATH, you have to manually add `~/.local/bin` by executing `echo "PATH=~/.local/bin:\$PATH" >> ~/.bashrc`. For fresh MacOS environment with similar situation, for example, if you installed GetOrganelle with `Python 3.6` and find scripts not in the $PATH, please execute `echo "PATH=/Library/Frameworks/Python.framework/Versions/3.6/bin:\$PATH" >> ~/.zprofile`.
+
+If you encountered [assembly errors](https://github.com/Kinggerm/GetOrganelle/wiki/FAQ#spades-errors), such as `ERROR: Assembling failed`, please try to [install SPAdes from source](https://github.com/ablab/spades#installation).
     
 ### Option 3. In situ configuration
 
