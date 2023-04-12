@@ -40,7 +40,7 @@ It is totally different from the typical reference genome-guided approaches wher
 Currently, GetOrganelle does NOT offer a reference-guided assembly (see the answer [above](#given-that-get_organelle_from_readspy-takes-an-input-or-default-seedlabel-sequence-is-it-still-a-de-novo-assembler)).
 
 Instead, you may input a closely related organelle genome as the seed database (`-s`) and label database (`--genes`). 
-Using a custom seed database will be helpful in many situations (e.g., too few initial seed reads, imperfect parameter estimation, high sequencing heterogeneity); however, using a custom label database is NOT necessary/helpful unless the target organelle is too diverged from the default label database (e.g., animal/fungal mitogenome). 
+Using a custom seed database will be helpful in many situations (e.g., too few initial seed reads, imperfect parameter estimation, high sequencing heterogeneity); however, using a custom label database is NOT necessary/helpful unless 1) the target organelle is too diverged from the default label database (e.g., animal/fungal mitogenome), or other special purposes. 
 
 Although using custom databases is NOT typical for chloroplast genome assembly, let us use the chloroplast genome assembly as the example for ~~reverse psychology~~ fun:
 
