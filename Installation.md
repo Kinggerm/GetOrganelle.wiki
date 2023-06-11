@@ -146,7 +146,7 @@ optional DEPENDENCIES | Bandage, pigz (used by SPAdes)
 Required libs & dependencies:
 
 * **Bowtie2**  used for recruiting seed reads.
-* **SPAdes**  used for assembly (>=3.9,<=3.13.0).
+* **SPAdes**  used for assembly (>=3.9).
 * **BLAST+**  used for labeling contig tags.
 * **numpy**  used for calculating contig multiplicity.
 * **scipy**  used for calculating contig multiplicity.
