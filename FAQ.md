@@ -81,6 +81,8 @@ Besides the usual GetOrganelle options, the relevant options you need for assemb
   - `--max-extending-len 100` (conditional) Use this option to limit the read extending length approximately. The value choice (e.g., 100) largely depends on the gap/diverged bases you want GetOrganelle to fill in.
   - `-P 0` (conditional) This should be chosen on ANY of the following cases, 1) your target has only one or a few copies compared to the nuclear genome, 2) all of your target loci have relatively short lengths (e.g., < 3000 bp).
 
+Relevant posts: [Discussion309](https://github.com/Kinggerm/GetOrganelle/discussions/309)
+
 # Errors
 
 ## bowtie2 cannot be found
