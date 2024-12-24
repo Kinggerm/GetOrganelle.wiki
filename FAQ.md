@@ -170,7 +170,8 @@ However, the seed/label database will strongly influence the completeness chance
 ## How many reads shall I input?
 
 In short, input as many reads as you can, and `get_organelle_from_reads.py` will automatically estimate the number of reads/read pairs to use, which could be controlled by flags `--max-reads` and `--reduce-reads-for-coverage`.
-There's no exact answer for all when it comes to how many are required. Different samples have different target read percentages. However, the default values for `--max-reads` are generally sufficient for most samples.
+Although the default values for `--max-reads` are generally sufficient for most samples, there are cases where an increased/decreased number of reads can help complete the assembly.
+There's no exact answer regarding how many are required. Different samples have different target read percentages. However, the last occurrence of the `Reads used` line in the log can help determine what value to start with.
 
 ## How to speed up GetOrganelle runs?
 
