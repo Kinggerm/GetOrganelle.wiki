@@ -259,6 +259,8 @@ _Fig 1. Typical Assembly Graph of a Plastome_ ([Issue 22](https://github.com/Kin
 
 <img src="https://user-images.githubusercontent.com/8598031/66938755-5c7bca80-f074-11e9-9f88-7cf414fa16de.png" width="400" height="400">
 
+In practise, some people will do a quick and rough multi-sequence alignment using 1, 2, and a few other seqs that you will be using, to determine using 1 or 2 in the downstream analysis.
+
 Similar questions: 
 
 * **What shall I do if there's "WARNING: Please check the final result to confirm whether they are simply flip-flop configurations"**([Issue 5](https://github.com/Kinggerm/GetOrganelle/issues/5#issuecomment-470568496)).
